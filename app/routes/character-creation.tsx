@@ -1,6 +1,7 @@
 import type { Route } from "./+types/home";
 import { Link } from "react-router";
 import { OnThisPage } from "../components/OnThisPage";
+import { B, BI, BIU, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
   return [{ title: "Character Creation - Bizarre Adventure" }];
@@ -37,18 +38,24 @@ export default function CharacterCreation() {
       <div className="mx-auto max-w-7xl px-10">
         <div className="min-w-0 [&_p]:mb-5 [&_p]:whitespace-pre-line [&_li]:whitespace-pre-line [&_ul]:mb-6 [&_ul]:grid [&_ul]:gap-3 [&_ul]:pl-5 [&_li::marker]:text-brand [&_ul_ul]:mt-3">
       <p>
-        Stats determine the dice pool for their uses, and are different for Users and Stands.
-        Each Stat has a rank from E to A, with niche instances of Ø (Always Failure), ∞ (10d6), and S (Special/Other, is not an A+)
-
-        Stats cost points, and the total amount for Point Buys scales with the setting chosen.
-        These pay for User Stats, Stand Stats, Abilities, and Properties.
-
-        The smaller pool (left) is used for Users.
-        The larger pool (right) is used for Stands.
-
+        <U>Stats</U> determine the dice pool for their uses, and are different for Users and Stands.
+        Each Stat has a rank from <B>E</B> to <B>A</B>, with niche instances of <B>Ø</B> (Always Failure), <B>∞</B> (10d6), and <B>S</B> (Special/Other, is not an A+)
+        <br />
+        <br />
+        Stats cost <B>points</B>, and the total amount for Point Buys scales with the setting chosen.
+        These pay for <U>User Stats</U>, <U>Stand Stats</U>, <U>Abilities</U>, and <U>Properties</U>.
+        <br />
+        <br />
+        The <I>smaller</I> pool (<B>left</B>) is used for Users.
+        <br />
+        The <I>larger</I> pool (<B>right</B>) is used for Stands.
+        <br />
+        <br />
         Most games run on a Medium-range setting.
-        1-2 points can be moved from one pool to the other.
-        Some settings invert them, using the large pool for Users and small pool for Stands.
+        <br />
+        <B>1-2</B> points can be moved from one pool to the other.
+        <br />
+        Some settings <I>invert</I> them, using the large pool for Users and small pool for Stands.
       </p>
       <h3 id="point-buy-tiers" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Point buy tiers</h3>
       <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[minmax(7rem,0.7fr)_minmax(7rem,1fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[1fr_1fr]" aria-label="Point buy tiers">
@@ -70,23 +77,24 @@ export default function CharacterCreation() {
           className="mb-4 block w-full max-w-sm border-4 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-80 lg:max-w-none"
         />
         <p>
-          Every character has personality traits, history, and a philosophy.
+          Every character has <U>personality traits</U>, <U>history</U>, and a <U>philosophy</U>.
           The Moxie Advantage focuses on this section for its references.
-
-          A backstory, traits, bubble map, art, anything you can point at.
+          <br />
+          <br />
+          A backstory, traits, bubble map, art, anything you can <B>point</B> at.
           One can put in as much or as little detail as they desire.
           A more detailed Bio will have more chances to justify the Advantage.
-          The Bio grows with the character themselves, as events unfold...
+          The Bio <I>grows</I> with the character themselves, as events unfold...
         </p>
         <div className="clear-both" />
       </div>
       <h3 id="user-stats" className="mt-12 scroll-mt-24 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">User Stats</h3>
       <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[2rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[2rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="User stat ranks">
-        <li><span>E</span><strong>1d6 · 1 point</strong><span>Very weak, possibly handicapped.</span></li>
-        <li><span>D</span><strong>2d6 · 2 points</strong><span>Substandard, lacking in that area.</span></li>
-        <li><span>C</span><strong>3d6 · 3 points</strong><span>Healthy, but nothing spectacular.</span></li>
-        <li><span>B</span><strong>4d6 · 4 points</strong><span>Adept, and it shows.</span></li>
-        <li><span>A</span><strong>5d6 · 5 points</strong><span>Talented, in a league of their own.</span></li>
+        <li><B>E</B><span><B>1</B>d6 · 1 point</span><span>Very weak, possibly handicapped.</span></li>
+        <li><B>D</B><span><B>2</B>d6 · 2 points</span><span>Substandard, lacking in that area.</span></li>
+        <li><B>C</B><span><B>3</B>d6 · 3 points</span><span>Healthy, but nothing spectacular.</span></li>
+        <li><B>B</B><span><B>4</B>d6 · 4 points</span><span>Adept, and it shows.</span></li>
+        <li><B>A</B><span><B>5</B>d6 · 5 points</span><span>Talented, in a league of their own.</span></li>
       </ul>
       <ul className="list-none !grid-cols-1 !pl-0">
         <li className="flex items-start gap-4">
@@ -96,11 +104,11 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Body - Physical fitness. Stamina, strength, & control.
+            <B>Body</B> - <U>Physical fitness</U>. Stamina, strength, & control.
             <br />
-            High Body - Lisa Lisa, Forever, Tarkus
+            <I>High Body - Lisa Lisa, Forever, Tarkus</I>
             <br />
-            Low Body - Reimi, Coco Jumbo, Emporio
+            <I>Low Body - Reimi, Coco Jumbo, Emporio</I>
           </span>
         </li>
         <li className="flex items-start gap-4">
@@ -110,11 +118,11 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Wit - Quick & lateral thinking. Acuity, reflex, & intuition.
+            <B>Wit</B> - <U>Quick & lateral thinking</U>. Acuity, reflex, & intuition.
             <br />
-            High Wit - Joseph, D'Arby, Jolyne
+            <I>High Wit - Joseph, D'Arby, Jolyne</I>
             <br />
-            Low Wit - Whammu, Mista, Foo Fighters
+            <I>Low Wit - Whammu, Mista, Foo Fighters</I>
           </span>
         </li>
         <li className="flex items-start gap-4">
@@ -124,11 +132,11 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Reason - Deep & critical thinking. Judgment, education, & deduction.
+            <B>Reason</B> - <U>Deep & critical thinking</U>. Judgment, education, & deduction.
             <br />
-            High Reason - Risotto, Gyro, Gappy
+            <I>High Reason - Risotto, Gyro, Gappy</I>
             <br />
-            Low Reason - Okuyasu, Narancia, Arabia Fats
+            <I>Low Reason - Okuyasu, Narancia, Arabia Fats</I>
           </span>
         </li>
         <li className="flex items-start gap-4">
@@ -138,11 +146,11 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Menacing - Force of personality. Manipulation, empathy, & fabulousness.
+            <B>Menacing</B> - <U>Force of personality</U>. Manipulation, empathy, & fabulousness.
             <br />
-            High Menacing - DIO, Josuke, Bucciarati
+            <I>High Menacing - DIO, Josuke, Bucciarati</I>
             <br />
-            Low Menacing - Joshu, Shigechi, Abbacchio
+            <I>Low Menacing - Joshu, Shigechi, Abbacchio</I>
           </span>
         </li>
         <li className="flex items-start gap-4">
@@ -152,11 +160,11 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Pluck - Fighting spirit. Resolve, inspiration, & composure.
+            <B>Pluck</B> - <U>Fighting spirit</U>. Resolve, inspiration, & composure.
             <br />
-            High Pluck - Jonathan, Giorno, Pesci
+            <I>High Pluck - Jonathan, Giorno, Pesci</I>
             <br />
-            Low Pluck - Hol Horse, Akira, Ghiaccio
+            <I>Low Pluck - Hol Horse, Akira, Ghiaccio</I>
           </span>
         </li>
         <li className="flex items-start gap-4">
@@ -166,42 +174,25 @@ export default function CharacterCreation() {
             className="w-24 shrink-0 border-4 border-black sm:w-32"
           />
           <span>
-            Luck - Narrative bargaining chips. Can be burnt for various nudges.
+            <B>Luck</B> - <U>Narrative bargaining chips</U>. Can be burnt for various nudges.
             <br />
-            High Luck - Dio Brando, Joestar Family, Diavolo
+            <I>High Luck - Dio Brando, Joestar Family, Diavolo</I>
             <br />
-            Low Luck - Danny, Masazo, Doppio
+            <I>Low Luck - Danny, Masazo, Doppio</I>
           </span>
         </li>
       </ul>
       <h3 id="stand-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Stand Stats</h3>
       <div>
-        <ul>
-          <li>
-            E:  1d6 Dice (1 Point) - Depressingly low, could barely crush a soda can.
-          </li>
-          <li>
-            D: 2d6 Dice (2 Points) - Okay, could carry a heavy load.
-          </li>
-          <li>
-            C: 3d6 Dice (3 Points) - Average, able to do grave harm in the right scenario.
-          </li>
-          <li>
-            B: 4d6 Dice (4 Points) - Dangerous, about as lethal as a gun.
-          </li>
-          <li>
-            A: 5d6 Dice (5 Points) - Astonishing, could tear through layers of steel.
-          </li>
-          <li>
-            Ø: Automatic Failure (0) (-1 Point) - Non-existent, unable to perform action.
-          </li>
-          <li>
-            ∞: 10d6 Dice (13 Points) - Off the charts, capable of the impossible.
-          </li>
-          <li>
-            SPECIAL: (Variable) - Reserved for deviations that defy numerical measure or can shift. 
-            Represented as S (X), X being the Point Cost. e.g. S (3) for a 3 Point cost.
-          </li>
+        <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[4.75rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="Stand stat ranks">
+          <li><B>E</B><span><B>1</B>d6 (1 point)</span><span>Depressingly low, could barely crush a soda can.</span></li>
+          <li><B>D</B><span><B>2</B>d6 (2 points)</span><span>Okay, could carry a heavy load.</span></li>
+          <li><B>C</B><span><B>3</B>d6 (3 points)</span><span>Average, able to do grave harm in the right scenario.</span></li>
+          <li><B>B</B><span><B>4</B>d6 (4 points)</span><span>Dangerous, about as lethal as a gun.</span></li>
+          <li><B>A</B><span><B>5</B>d6 (5 points)</span><span>Astonishing, could tear through layers of steel.</span></li>
+          <li><B>Ø</B><span><B>Automatic Failure (0)</B> (-1 point)</span><span>Non-existent, unable to perform action.</span></li>
+          <li><B>∞</B><span><B>10</B>d6 (13 points)</span><span>Off the charts, capable of the impossible.</span></li>
+          <li><B>SPECIAL</B><span>(Variable)</span><span>Reserved for <B>deviations</B> that defy numerical measure or can shift. Represented as S (X), <B>X</B> being the Point Cost. <I>e.g. S (<B>3</B>) for a 3 Point cost.</I></span></li>
         </ul>
 
         <ul className="list-none !grid-cols-1 !pl-0">
@@ -212,11 +203,11 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Power - The Stand's destructive potential & defense bypassing.
+              <B>Power</B> - The Stand's <B>destructive potential</B> & defense bypassing.
               <br />
-              High Power - Cream, Killer Queen, Green Day
+              <I>High Power - Cream, Killer Queen, Green Day</I>
               <br />
-              Low Power - C-Moon, Pearl Jam, California King Bed
+              <I>Low Power - C-Moon, Pearl Jam, California King Bed</I>
             </span>
           </li>
           <li className="flex items-start gap-4">
@@ -226,11 +217,11 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Speed - The Stand's alacrity & activation rate.
+              <B>Speed</B> - The Stand's <B>alacrity</B> & activation rate.
               <br />
-              High Speed - Silver Chariot, Black Sabbath, Ball Breaker
+              <I>High Speed - Silver Chariot, Black Sabbath, Ball Breaker</I>
               <br />
-              Low Speed - Empress, Grateful Dead, Survivor
+              <I>Low Speed - Empress, Grateful Dead, Survivor</I>
             </span>
           </li>
           <li className="flex items-start gap-4">
@@ -240,11 +231,11 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Range - The Stand's maximum effective distance from the User.
+              <B>Range</B> - The Stand's maximum effective <B>distance</B> from the User.
               <br />
-              High Range - Lovers, Harvest, Highway Star
+              <I>High Range - Lovers, Harvest, Highway Star</I>
               <br />
-              Low Range - Anubis, Cheap Trick, Diver Down
+              <I>Low Range - Anubis, Cheap Trick, Diver Down</I>
             </span>
           </li>
           <li className="flex items-start gap-4">
@@ -254,11 +245,11 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Durability - The Stand's resistance & manifestation duration.
+              <B>Durability</B> - The Stand's <B>resistance</B> & manifestation duration.
               <br />
-              High Durability - Strength, Notorious B.I.G, 20th Century Boy
+              <I>High Durability - Strength, Notorious B.I.G, 20th Century Boy</I>
               <br />
-              Low Durability - Purple Haze, King Crimson, Tubular Bells
+              <I>Low Durability - Purple Haze, King Crimson, Tubular Bells</I>
             </span>
           </li>
           <li className="flex items-start gap-4">
@@ -268,11 +259,11 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Precision - The Stand's accuracy & ability focus.
+              <B>Precision</B> - The Stand's <B>accuracy</B> & ability focus.
               <br />
-              High Precision - Emperor, Moody Blues, Awaking III Leaves
+              <I>High Precision - Emperor, Moody Blues, Awaking III Leaves</I>
               <br />
-              Low Precision - Mandom, Sheer Heart Attack, Wonder Of U
+              <I>Low Precision - Mandom, Sheer Heart Attack, Wonder Of U</I>
             </span>
           </li>
           <li className="flex items-start gap-4">
@@ -282,17 +273,18 @@ export default function CharacterCreation() {
               className="w-24 shrink-0 border-4 border-black sm:w-32"
             />
             <span>
-              Learning - The Stand's hidden potential & ability flexibility, can be burnt.
+              <B>Learning</B> - The Stand's hidden <B>potential</B> & ability flexibility, can be burnt.
               <br />
-              High Learning - Tusk Act 1, Gold Experience, Stone Free
+              <I>High Learning - Tusk Act 1, Gold Experience, Stone Free</I>
               <br />
-              Low Learning - Tusk Act 3, Hermit Purple, Rolling Stones
+              <I>Low Learning - Tusk Act 3, Hermit Purple, Rolling Stones</I>
             </span>
           </li>
         </ul>
-        <p>
-          Luck, Learning and Range measure in Ranks, not Dice.
-          Ø/E/D/C/B/A/∞ = 0/1/2/3/4/5/15 Ranks.
+        <p className="text-center">
+          <U><B>Luck</B>, <B>Learning</B> and <B>Range</B></U> measure in Ranks, not Dice.
+          <br />
+          <B>Ø/E/D/C/B/A/∞</B> = <B>0/1/2/3/4/5/15</B> Ranks.
         </p>
       </div>
       <h3 id="rank-burns" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Rank Burns</h3>

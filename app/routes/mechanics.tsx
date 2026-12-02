@@ -1,39 +1,7 @@
-import type { ReactNode } from "react";
 import type { Route } from "./+types/home";
 import { Link } from "react-router";
 import { OnThisPage } from "../components/OnThisPage";
-
-const B = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold">{children}</span>
-);
-
-const I = ({ children }: { children: ReactNode }) => (
-  <span className="italic">{children}</span>
-);
-
-const U = ({ children }: { children: ReactNode }) => (
-  <span className="underline">{children}</span>
-);
-
-const BI = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold italic">{children}</span>
-);
-
-const IU = ({ children }: { children: ReactNode }) => (
-  <span className="italic underline">{children}</span>
-);
-
-const BU = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold underline">{children}</span>
-);
-
-const BIU = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold italic underline">{children}</span>
-);
-
-const BlueLink = ({ children }: { children: ReactNode }) => (
-  <span className="text-link-blue underline italic">{children}</span>
-);
+import { B, BI, BIU, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
   return [{ title: "Mechanics - Bizarre Adventure" }];

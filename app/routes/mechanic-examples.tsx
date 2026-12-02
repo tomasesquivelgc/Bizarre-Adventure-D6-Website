@@ -1,29 +1,5 @@
-import type { ReactNode } from "react";
 import type { Route } from "./+types/mechanic-examples";
-
-const B = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold">{children}</span>
-);
-
-const I = ({ children }: { children: ReactNode }) => (
-  <span className="italic">{children}</span>
-);
-
-const U = ({ children }: { children: ReactNode }) => (
-  <span className="underline">{children}</span>
-);
-
-const BI = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold italic">{children}</span>
-);
-
-const IU = ({ children }: { children: ReactNode }) => (
-  <span className="italic underline">{children}</span>
-);
-
-const BU = ({ children }: { children: ReactNode }) => (
-  <span className="font-bold underline">{children}</span>
-);
+import { B, BI, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
   return [{ title: "Mechanic Examples - Bizarre Adventure" }];
