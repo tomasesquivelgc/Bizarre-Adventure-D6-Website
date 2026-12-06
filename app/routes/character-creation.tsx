@@ -74,7 +74,7 @@ export default function CharacterCreation() {
         <img
           src="/character_creation/bios.webp"
           alt="Two manga panels contrasting a glamorous pose with a disheveled one"
-          className="mb-4 block w-full max-w-sm border-4 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-80 lg:max-w-none"
+          className="mb-4 block w-full max-w-sm border-3 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-80 lg:max-w-none"
         />
         <p>
           Every character has <U>personality traits</U>, <U>history</U>, and a <U>philosophy</U>.
@@ -101,7 +101,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/body.webp"
             alt="Kakyoin punching through an opponent"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-pink-300 sm:w-32"
           />
           <span>
             <B>Body</B> - <U>Physical fitness</U>. Stamina, strength, & control.
@@ -115,7 +115,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/wit.webp"
             alt="Kakyoin lowering his sunglasses"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-blue-300 sm:w-32"
           />
           <span>
             <B>Wit</B> - <U>Quick & lateral thinking</U>. Acuity, reflex, & intuition.
@@ -129,7 +129,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/reason.webp"
             alt="An arm with Baby Stand written on it"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-emerald-500 sm:w-32"
           />
           <span>
             <B>Reason</B> - <U>Deep & critical thinking</U>. Judgment, education, & deduction.
@@ -143,7 +143,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/menacing.webp"
             alt="Kakyoin with a cherry on his tongue"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-purple-700 sm:w-32"
           />
           <span>
             <B>Menacing</B> - <U>Force of personality</U>. Manipulation, empathy, & fabulousness.
@@ -157,7 +157,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/pluck.webp"
             alt="A bloodied Kakyoin glaring forward"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-orange-600 sm:w-32"
           />
           <span>
             <B>Pluck</B> - <U>Fighting spirit</U>. Resolve, inspiration, & composure.
@@ -171,7 +171,7 @@ export default function CharacterCreation() {
           <img
             src="/character_creation/luck.webp"
             alt="Kakyoin playing a video game"
-            className="w-24 shrink-0 border-4 border-black sm:w-32"
+            className="w-24 shrink-0 border-3 border-amber-300 sm:w-32"
           />
           <span>
             <B>Luck</B> - <U>Narrative bargaining chips</U>. Can be burnt for various nudges.
@@ -200,7 +200,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/power.webp"
               alt="Green emeralds bursting outward"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-red-600 sm:w-32"
             />
             <span>
               <B>Power</B> - The Stand's <B>destructive potential</B> & defense bypassing.
@@ -214,7 +214,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/speed.webp"
               alt="A stand firing a spread of projectiles"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-blue-400 sm:w-32"
             />
             <span>
               <B>Speed</B> - The Stand's <B>alacrity</B> & activation rate.
@@ -228,7 +228,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/range.webp"
               alt="Highway Star racing alongside a car"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-yellow-400 sm:w-32"
             />
             <span>
               <B>Range</B> - The Stand's maximum effective <B>distance</B> from the User.
@@ -242,7 +242,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/durability.webp"
               alt="A heavily armored stand bracing itself"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-black sm:w-32"
             />
             <span>
               <B>Durability</B> - The Stand's <B>resistance</B> & manifestation duration.
@@ -256,7 +256,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/precision.webp"
               alt="Emerald shards striking a bright point"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-violet-300 sm:w-32"
             />
             <span>
               <B>Precision</B> - The Stand's <B>accuracy</B> & ability focus.
@@ -270,7 +270,7 @@ export default function CharacterCreation() {
             <img
               src="/character_creation/learning.webp"
               alt="A silhouette moving through a glowing grid"
-              className="w-24 shrink-0 border-4 border-black sm:w-32"
+              className="w-24 shrink-0 border-3 border-gray-400 sm:w-32"
             />
             <span>
               <B>Learning</B> - The Stand's hidden <B>potential</B> & ability flexibility, can be burnt.
@@ -282,101 +282,101 @@ export default function CharacterCreation() {
           </li>
         </ul>
         <p className="text-center">
-          <U><B>Luck</B>, <B>Learning</B> and <B>Range</B></U> measure in Ranks, not Dice.
+          <U><BI>Luck</BI>, <BI>Learning</BI> and <BI>Range</BI></U> measure in Ranks, not Dice.
           <br />
           <B>Ø/E/D/C/B/A/∞</B> = <B>0/1/2/3/4/5/15</B> Ranks.
         </p>
       </div>
       <h3 id="rank-burns" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Rank Burns</h3>
       <p className="!mb-0">
-        The Luck & Learning Ranks are a consumable resource for boons.
+        The <U>Luck</U> & <U>Learning</U> Ranks are a consumable resource for boons.
         <br />
-        Luck burns are usually <span className="underline">temporary</span>, restored after the session ends.
+        <B>Luck</B> burns are usually <U>temporary</U>, restored after the session ends.
         <br />
-        <span className="underline">Learning</span> burns are a mix of <span className="underline">permanent and temporary</span> reductions.
+        <BU>Learning</BU> burns are a mix of <U>permanent</U> and <U>temporary</U> reductions.
         <br />
-        Permanent Rank Burns end at 0 Ranks, a grade of <span className="underline">Ø</span> preventing more perma-burns.
+        <U>Permanent</U> Rank Burns end at <B>0</B> Ranks, a grade of <U>Ø</U> preventing more perma-burns.
         <br />
-        <span className="underline">Temporary</span> Rank Burns use the <span className="underline">original</span> rank, rather than the reduced one.
+        <U>Temporary</U> Rank Burns use the <I>original</I> rank, rather than the reduced one.
         <br />
-        Even after perma-burning from an A to a Ø, those 5 ranks still exist for temp burns.
+        Even after perma-burning from an <B>A</B> to a <B>Ø</B>, those 5 ranks still exist for temp burns.
       </p>
       <p className="!mb-0 mt-5">
-        Adapt is exclusive to Stand-Users, all other Learning uses are <span className="underline">universal</span>.
+        <B>Adapt</B> is exclusive to Stand-Users, all other Learning uses are <U>universal</U>.
         <br />
-        If a <span className="underline">Learning Burn</span> is <span className="underline">permanent</span>, add Advantages = Ranks Burnt to its Intro Scene.
+        If a <U>Learning Burn</U> is <I>permanent</I>, add Advantages = Ranks Burnt to its Intro Scene.
       </p>
-      <h4 id="luckBurn" className="mt-5 scroll-mt-24 text-base font-normal italic">Luck Burn</h4>
+      <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Luck Burn</h4>
       <p className="!mb-0">
-        Feint (-1 Temp) - <span className="underline">Edit your Action/Reaction after hearing the enemy&apos;s</span>, <span className="underline">pre-roll</span>.
+        <B>Feint</B> (-<B>1</B> Temp) - <B>Edit</B> your Action/Reaction <I>after</I> <U>hearing the enemy&apos;s</U>, <U>pre-roll</U>.
         <br />
-        <span className="italic">Instead of going for the left hook, I&apos;ll read their block and trip instead…</span>
+        <I>Instead of going for the left hook, I&apos;ll read their block and trip instead…</I>
         <br />
-        Fudge (-2 Temp) - Add a free <span className="underline">Advantage</span>, <span className="underline">pre-roll</span>.
+        <B>Fudge</B> (-<B>2</B> Temp) - Add a free <IU>Advantage</IU>, <U>pre-roll</U>.
         <br />
-        <span className="italic">Fingers crossed. Cannot go over the total Advantage max of +3.</span>
+        <I>Fingers crossed. Cannot go over the total Advantage max of +3.</I>
         <br />
-        Flashback (-3 Temp) - The Narrator &quot;<span className="underline">forgot</span>&quot; a detail you choose and retcons it in.
+        <B>Flashback</B> (-<B>3</B> Temp) - The Narrator &quot;<B>forgot</B>&quot; a detail you choose and retcons it in.
         <br />
-        <span className="italic">Maybe there <span className="underline">were</span> bullets in the gun... Maybe you <span className="underline">did</span> have a trap buried…</span>
+        <I>Maybe there <U>were</U> bullets in the gun... Maybe you <U>did</U> have a trap buried…</I>
         <br />
-        Mulligan (-4 Temp) - Add a free <span className="underline">Advantage</span>, <span className="underline">post-roll</span>.
+        <B>Mulligan</B> (-<B>4</B> Temp) - Add a free <U>Advantage</U>, <B>post-roll</B>.
         <br />
-        <span className="italic">A little spice when nobody&apos;s looking… Advantage max of +3 still applies.</span>
+        <I>A little spice when nobody&apos;s looking… Advantage max of <B>+3</B> still applies.</I>
         <br />
-        Persist (-2 Perm) - Try another Action/Reaction after a failed one <span className="underline">post-roll</span>, <span className="underline">as if it tied</span>.
+        <B>Persist</B> (-<B>2</B> Perm) - <B>Try another</B> Action/Reaction <I>after</I> a <U>failed one</U> <B>post-roll</B>, as if it tied.
         <br />
-        <span className="italic">Consequences of the initial fumble may change the scenario for the worse, but no hit.</span>
+        <I>Consequences of the initial fumble may change the scenario for the worse, but no hit.</I>
         <br />
-        Gambit (1/2) - Luck Cost of anything = 0 if successful.
+        <B>Gambit</B> (<B>1/2</B>) - <I>Luck Cost</I> of anything = <B>0</B> if successful.
         <br />
-        See prior section on <Link to="/mechanics#gambits" className="text-link-blue underline">Gambits</Link> for more details
+        <I>See prior section on <Link to="/mechanics#gambits" className="text-link-blue underline">Gambits</Link> for more details.</I>
       </p>
-      <h4 id="learningBurn" className="mt-5 scroll-mt-24 text-base font-normal italic">Learning Burn</h4>
+      <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Learning Burn</h4>
       <p className="!mb-0">
-        Loophole (-1 Perm) - Unlocks a new aspect of the main ability, adding a <span className="underline">new line</span>.
+        <B>Loophole</B> (-<B>1</B> Perm) - Unlocks a new <B>aspect</B> of the main Ability, adding a <U>new line</U>.
         <br />
-        <span className="italic">These are rules or clauses added to existing abilities, answering niche &quot;what-ifs&quot;.</span>
+        These are rules or clauses added to existing abilities, answering niche &quot;what-ifs&quot;.
         <br />
-        <span className="italic">e.g. Crazy Diamond can decide the piece that attracts during reconstruction.</span>
+        <I>e.g. Crazy Diamond can decide the piece that attracts during reconstruction.</I>
         <br />
-        Improvisation (-2 Perm) - The user creates a <span className="underline">minor</span> Ability or Property.
+        <B>Improvisation</B> (-<B>2</B> Perm) - The user creates a <B>minor</B> Ability or Property.
         <br />
-        <span className="italic">e.g. Magician Red&apos;s life-sensing fire or Star Finger.</span>
+        <I>e.g. Magician Red&apos;s life-sensing fire or Star Finger.</I>
         <br />
-        Invention (-3 Perm) - The user develops a <span className="underline">major</span> Ability.
+        <B>Invention</B> (-<B>3</B> Perm) - The user develops a <B>major</B> Ability.
         <br />
-        <span className="italic">e.g. Gold Experience&apos;s Life Shot or Organ Transplant.</span>
+        <I>e.g. Gold Experience&apos;s Life Shot or Organ Transplant.</I>
         <br />
-        Evolution (-4 Perm) - The user creates a <span className="underline">new mode or form</span>.
+        <B>Evolution</B> (-<B>4</B> Perm) - The user creates a <B>new</B> mode or form.
         <br />
-        <span className="italic">e.g. Go Beyond or Heavy Weather.</span>
+        <I>e.g. Go Beyond or Heavy Weather.</I>
         <br />
-        Adaptive ___ (-X+2 Temp) - <span className="underline">Any of the above</span>, but it goes away after the session ends.
+        <B>Adaptive</B> ___ (<B>-X+2</B> Temp) - Any of the above, but it goes away after the session ends.
         <br />
-        <span className="underline">Stand Users only. An Adaptive Invention would cost 5 Temp instead of 3 Permanent.</span>
+        <I><U>Stand Users only.</U> An Adaptive Invention would cost 5 Temp instead of 3 Permanent.</I>
       </p>
       <h3 id="range-learning-ranks" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Range/Learning Ranks</h3>
       <div>
         <img
           src="/character_creation/range_learning_ranks.webp"
           alt="A stand stat radar chart marked with power, speed, range, durability, precision, and potential"
-          className="mx-auto mb-4 block w-40 border-4 border-black md:float-right md:mx-0 md:mb-2 md:ml-4 md:w-48"
+          className="mx-auto mb-4 block w-40 border-3 border-black md:float-right md:mx-0 md:mb-2 md:ml-4 md:w-48"
         />
         <p className="!mb-0">
-          E: 1 Rank ~ 2 Meters or below
+          <B>E</B>: 1 Rank ~ 2 Meters or below
           <br />
-          D: 2 Ranks ~ 6M
+          <B>D</B>: 2 Ranks ~ 6M
           <br />
-          C: 3 Ranks ~ 15 M
+          <B>C</B>: 3 Ranks ~ 15 M
           <br />
-          B: 4 Ranks ~ 45 M
+          <B>B</B>: 4 Ranks ~ 45 M
           <br />
-          A: 5 Ranks ~ 100 M or above
+          <B>A</B>: 5 Ranks ~ 100 M or above
           <br />
-          <span className="underline">Ø</span>: 0 Ranks ~ 0 M
+          <B>Ø</B>: 0 Ranks ~ 0 M
           <br />
-          <span className="underline">∞: 15 Ranks/Infinite Ranks ~ No Maximum Range Limit</span>
+          <B>∞</B>: 15 Ranks/Infinite Ranks ~ No Maximum Range Limit
           <br />
           Tiles are 2 meters each. 10 meters = 5 Tiles, while Movement is ~8-12 Tiles.
         </p>
@@ -384,20 +384,25 @@ export default function CharacterCreation() {
       </div>
       <h3 id="properties" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Properties</h3>
       <p className="!mb-0">
-        Some Stands have unique <span className="underline">physiologies or affinities</span>, neither ability nor type.
+        Some Stands have unique <B>physiologies</B> or <B>affinities</B>, neither ability nor type.
         <br />
-        These Properties open the door to otherwise unrealistic actions.
+        These <B>Properties</B> open the door to otherwise unrealistic actions.
         <br />
-        They typically cost 1 - 3 points.
+        They typically cost <B>1 - 3</B> points.
       </p>
       <div className="mt-4">
-        <p className="!mb-0 text-right italic underline">Property Costs</p>
-        <p className="!mb-0 text-right">1 Point - An unrelated gift or attribute.</p>
-        <p className="!mb-0 text-center italic">e.g. Highway Star&apos;s scent tracking, Dark Blue Moon&apos;s swimming.</p>
-        <p className="!mb-0 text-right">2 Points - Supports the main Ability.</p>
-        <p className="!mb-0 text-center italic">e.g. Love Deluxe&apos;s growth, Silver Chariot&apos;s armor shed, Aerosmith&apos;s radar.</p>
-        <p className="!mb-0 text-right">3 Points - Hallmark attribute, strong synergy.</p>
-        <p className="!mb-0 text-center italic">e.g. Justice&apos;s fog form, Hierophant Green&apos;s barriers.</p>
+        <h4 className="mb-0! text-right italic underline text-lg">Property Costs</h4>
+        <p className="mb-0! text-right"><B>1 Point</B> - An unrelated gift or attribute.
+        <br />
+        <I>e.g. Highway Star&apos;s scent tracking, Dark Blue Moon&apos;s swimming.</I>
+        <br />
+        <B>2 Points</B> - Supports the main Ability.
+        <br />
+        <I>e.g. Love Deluxe&apos;s growth, Silver Chariot&apos;s armor shed, Aerosmith&apos;s radar.</I>
+        <br />
+        <B>3 Points</B> - Hallmark attribute, strong synergy.
+        <br />
+        <I>e.g. Justice&apos;s fog form, Hierophant Green&apos;s barriers.</I></p>
       </div>
       <h3 id="abilities" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Abilities</h3>
       <div>
@@ -407,15 +412,15 @@ export default function CharacterCreation() {
           className="mb-4 block w-full max-w-sm border-4 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-72 lg:max-w-none"
         />
         <p className="!mb-0">
-          Stands have a unique <span className="underline">Ability</span>, which bends reality to its will.
+          Stands have a unique <U>Ability</U>, which bends reality to its will.
           <br />
-          An ideal Ability is esoteric, being very <span className="underline">versatile or hyperspecific</span>.
+          An <U>ideal</U> Ability is esoteric, being very <U>versatile</U> <I>or</I> <U>hyperspecific</U>.
           <br />
-          Abilities are closer to <span className="underline">laws</span> than special attacks.
+          Abilities are closer to <I>laws</I> than special attacks.
           <br />
           They can&apos;t be resisted with mere force or willpower.
           <br />
-          Most Stands cannot even be <span className="underline">approached</span> safely before solving their power&apos;s mystery.
+          Most Stands cannot even be <I>approached</I> safely before solving their power&apos;s mystery.
         </p>
         <div className="clear-both" />
       </div>
@@ -423,209 +428,252 @@ export default function CharacterCreation() {
         <img
           src="/character_creation/abilities_2.webp"
           alt="A green-haired man kneeling in a forest beside a tiny house"
-          className="mb-4 block w-44 border-4 border-black lg:float-left lg:mb-3 lg:mr-4 lg:w-52"
+          className="mb-4 block w-44 border-3 border-green-800 lg:float-left lg:mb-3 lg:mr-4 lg:w-52"
         />
         <p className="!mb-0">
-          Pricing is based on flexibility & power, which is up to Narrator discretion.
+          <B>Pricing</B> is based on flexibility & power, which is up to Narrator discretion.
           <br />
-          <span className="underline">Activation requirements, limits, and drawbacks</span> will lower an Ability&apos;s cost.
+          <U>Activation requirements</U>, <U>limits</U>, and <U>drawbacks</U> will <B>lower</B> an Ability&apos;s cost.
           <br />
-          Users <span className="italic">intuitively know</span> in a high-powered Stand/Ability, equal flaws must exist.
+          Users <I>intuitively know</I> in a high-powered Stand/Ability, equal flaws must exist.
           <br />
-          Some Abilities/Properties are actively detrimental, <span className="italic underline">adding extra points</span> instead.
+          Some Abilities/Properties are actively <B>detrimental</B>, <U>adding extra points</U> instead.
         </p>
         <p className="!mb-0 mt-5">
-          Player Stands should be limited to 6 Point abilities & <span className="underline">below</span>.
+          Player Stands should be limited to 6 Point abilities & <U>below</U>.
           <br />
           If multiple Abilities/Properties exist, limit the sum to ~8 points.
           <br />
           This limit doesn&apos;t apply to anything gained from <Link to="#learningBurn" className="text-link-blue underline">Learning Burn</Link>.
           <br />
-          Non-Stand Sources have a broader ability cap (5 single/10 total)
+          Non-Stand Sources have a broader ability cap (<B>5</B> single/<B>10</B> total)
         </p>
         <div className="clear-both" />
       </div>
-      <p>Ability Costs</p>
+      <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Ability Costs</h4>
       <ul>
         <li>
-          &lt;0Points - Massive trade-off, unviable in most situations.
-          e.g. Superfly's occupant restraint, Cheap Trick, Gucci Bag Stand.
+          <B>&lt;0 Points</B> - Massive trade-off, unviable in most situations.
+          <br />
+          <I>e.g. Superfly's occupant restraint, Cheap Trick, Gucci Bag Stand.</I>
         </li>
         <li>
-          1 Point - One-note, secondary to an actual ability.
-          e.g. Star Finger, Stroheim's machine gun, Fun Fun Fun's puppeteering.
+          <B>1 Point</B> - One-note, secondary to an actual ability.
+          <br />
+          <I>e.g. Star Finger, Stroheim's machine gun, Fun Fun Fun's puppeteering.</I>
         </li>
         <li>
-          2 Points - Gimmicky, but still has room to be creatively exploited.
-          e.g. Magician Red's life-sensor, Echoes Act 1's sounds, Santana's Meat Invade.
-        </li>
-        <li>
-          3 Points - Niche, made useful with the User's quick thinking.
+          <B>3 Points</B> - Niche, made useful with the User's quick thinking.
+          <br />
           e.g. Moody Blues' rebroadcasting, The Hand's eraser, Life Magnetism Overdrive.
         </li>
         <li>
-          4 Points - Versatile, & a viable tool in most situations.
-          e.g. Sticky Finger's zippers, Killer Queen's primary ability, Tusk Act 3's spin.
+          <B> 4 Points</B> - Versatile, & a viable tool in most situations.
+          <br />
+          <I>e.g. Sticky Finger's zippers, Killer Queen's primary ability, Tusk Act 3's spin.</I>
         </li>
         <li>
-          5 Points - Very flexible, often giving several good options. 
-          e.g. Crazy Diamond's reconstruction, Stone Free's strings, Nut King Call's bolts.
+          <B>5 Points</B> - Very flexible, often giving several good options. 
+          <br />
+          <I>e.g. Crazy Diamond's reconstruction, Stone Free's strings, Nut King Call's bolts.</I>
         </li>
         <li>
-          6 Points - Superior capabilities, & a multitude of applications.
-          e.g. Soft & Wet's plunder, Echoes Act 2's SFX, Cream Starter's spray.
+          <B>6 Points</B> - Superior capabilities, & a multitude of applications.
+          <br />
+          <I>e.g. Soft & Wet's plunder, Echoes Act 2's SFX, Cream Starter's spray.</I>
         </li>
         <li>
-          7 Points - Overpowered, disrupting the balance between Stand Abilities.
-          e.g. Heaven's Door's commands, Whitesnake's ability, King Crimson's ability.
+          <B>7 Points</B> - Overpowered, disrupting the balance between Stand Abilities.
+          <br />
+          <I>e.g. Heaven's Door's commands, Whitesnake's ability, King Crimson's ability.</I>
         </li>
         <li>
-          8 Points - Game-breakers, absurd in their capabilities & freedom.
-          e.g. The World's ability, D4C's ability, Tusk's final ability.
+          <B>8 Points</B> - Game-breakers, absurd in their capabilities & freedom.
+          <br />
+          <I>e.g. The World's ability, D4C's ability, Tusk's final ability.</I>
         </li>
         <li>
-          9+ Points - No. 
-          e.g. MiH's ability, GER's ability, TWOH's ability.
+          <B>9+</B> Points - No. 
+          <br />
+          <I>e.g. MiH's ability, GER's ability, TWOH's ability.</I>
         </li>
       </ul>
-      <h3 id="stand-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Stand Types</h3>
-      <p>
-        Stands fall into a mix of these archetypes.
+      <h3 id="stand-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Stand Types</h3>
+      <p className="!mb-0 text-center">
+        Stands fall into a mix of these <U>archetypes</U>.
       </p>
       <ul>
         <li>
-          <h3>Natural 👊</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Natural</U> 👊</h4>
+          <p className="!mb-0 text-center">
             A standard Stand type, with a majorly human or animal physiology with limbs.
-            e.g. Star Platinum, Hierophant Green, Grateful Dead, Clash.
+            <br />
+            <I>e.g. Star Platinum, Hierophant Green, Grateful Dead, Clash.</I>
           </p>
         </li>
         <li>
-          <h3>Artificial 👾</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
+          <p className="!mb-0 text-center">
             As opposed to Natural, these Stands have a more abstract or mechanical body.
-            e.g. Hermit Purple, Ratt, Aerosmith, Manhattan Transfer.
+            <br />
+            <I>e.g. Hermit Purple, Ratt, Aerosmith, Manhattan Transfer.</I>
           </p>
         </li>
         <li>
-          <h3>Object 🎁</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
+          <p className="!mb-0 text-center">
             Tools with the Ability tied to them, which can be summoned & withdrawn at will.
-            These Stands are known to survive past even the User's death.
-            e.g. Emperor, Thoth, Cream Starter, Beach Boy.
+            <br />
+            <I>These Stands are known to survive past even the User's death.</I>
+            <br />
+            <I>e.g. Emperor, Thoth, Cream Starter, Beach Boy.</I>
           </p>
         </li>
         <li>
-          <h3>Bound 🔗</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
+          <p className="!mb-0 text-center">
             A Stand Ability that assimilates itself into another physical, tangible thing at will.
+            <br />
             Non-users can interact with it, as it's not a pure Stand-type manifestation.
             The enhanced substance is generally manipulable, & cannot be withdrawn.
-            e.g. The Fool, Super Fly, Strength, Les Feuilles.
+            <br />
+            <I>e.g. The Fool, Super Fly, Strength, Les Feuilles.</I>
           </p>
         </li>
         <li>
-          <h3>Wearable 🥽</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
+          <p className="!mb-0 text-center">
             Stands worn by the User, often as a suit or accessory. 
+            <br />
             These Stands, as with Object Stands, are usually immobile.
             Others can wear the Stand, though Range restricts distance from the User.
-            e.g. Oasis, White Album, Catch The Rainbow, Mandom.
+            <br />
+            <I>e.g. Oasis, White Album, Catch The Rainbow, Mandom.</I>
           </p>
         </li>
         <li>
-          <h3>Swarm 🦠</h3>
-          <p>
-            Cost: 1 Stand Point
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
+          <p className="!mb-0 text-center"  >
+            <B>Cost:</B> 1 Stand Point
+            <br />
             Swarm Stands are a conglomerate of units, operated by the User at once.
+            <br />
             Power & Durability stats are for the swarm as a whole, partial groups have lower stats.
+            <br />
             Single-unit death does not harm the User, only substantial amounts of lost units do.
-            e.g. Harvest, Bad Company, Pearl Jam, Metallica, Sex Pistols.
+            <br />
+            <I>e.g. Harvest, Bad Company, Pearl Jam, Metallica, Sex Pistols.</I>
           </p>
         </li>
         <li>
-          <h3>Integrated ⚙️</h3>
-          <p>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
+          <p className="!mb-0 text-center">
+            <B>Cost:</B> +2 Stand Points
+            <br />
             Adds: +2 Stand Points
             These Stands have no or minimal manifestation.
             Integrated Abilities are applied to the User directly, without a punchghost.
             Durability & Range are often of lesser use without a Stand body.
-            e.g. Khnum, Stray Cat, Mr. President, Tatoo You!, Oh! Lonesome Me.
+            <br />
+            <I>e.g. Khnum, Stray Cat, Mr. President, Tatoo You!, Oh! Lonesome Me.</I>
           </p>
         </li>
         <li>
-          <h3>Automatic 📡</h3>
-          <p>
-            Cost: Loss of control
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
+          <p className="!mb-0 text-center">
+            <B>Cost:</B> Loss of control
+            <br />
             Stands with scripted behavior, instead of having the User in direct command.
+            <br />
             The manifestation itself typically has no range leash.
+            <br />
             Range still applies to the Ability, relative to the target's distance from the Stand.
+            <br />
             Precision is often of lesser use, as Automatics choose targets based on a condition.
-            e.g. Black Sabbath, Marilyn Manson, Born This Way.
+            <br />
+            <I>e.g. Black Sabbath, Marilyn Manson, Born This Way.</I>
           </p>
         </li>
         <li>
-          <h3>Detached 🔕</h3>
-          <p>
-            Cost: Stand desync
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
+          <p className="!mb-0 text-center">
+            <B>Cost:</B> Stand desync
+            <br />
             Stands that do not synchronize senses or injuries with their User.
+            <br />
             Detached Stands are vulnerable to Stand Breaks, which is an abstract Hit to the User.
+            <br />
             When a Stand Break happens, its manifestation and ability are forcibly deactivated.
+            <br />
             Most Detached Bound types can rebind to their medium of choice after a Stand Break.
+            <br />
             Other types with simple manifestations can respawn with time and/or concentration.
-            e.g. Highway Star, Sheer Heart Attack, Baby Face
+            <br />
+            <I>e.g. Highway Star, Sheer Heart Attack, Baby Face.</I>
           </p>
         </li>
         <li>
-          <h3>Independent 👺</h3>
-          <p>
-            Cost: Learning Costs Double (2/4/6/8/10)
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
+          <p className="!mb-0 text-center">
+            <B>Cost:</B> Learning Costs Double (2/4/6/8/10)
+            <br />
             Stands capable of sentient thought & action, having a mind of their own.
-            These Stands get User Stats, excluding Luck & Body. (Wit/Reason/Menacing/Pluck)
+            <br />
             The Pool given for these stats is (Learning Ranks * 3), to a maximum of 15 Points.
+            <br />
             A Stand can still have personality traits and instincts without being Independent.
-            e.g. Cheap Trick, Paisley Park, Anubis, Wonder Of U.
+            <br />
+            <I>e.g. Cheap Trick, Paisley Park, Anubis, Wonder Of U.</I>
           </p>
         </li>
         <li>
-          <h3>Act 🎭 </h3>
-          <p>
-            Cost: Minimum Learning B, Lower Point Pools
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h4>
+          <p className="text-center w-full block !mb-0"><B>Cost:</B> Minimum Learning B, Lower Point Pools</p>
+          <p className="mb-0! text-center">
             Stands that have alternative forms, each with their own stats & related abilities.
             These Stands start at Act 1, gaining new Acts as the character develops.
             Once a new Act exists, the Stand can slide between them at will.
-
+            <br />
+            <br />
             Each Act burns 2 Learning Ranks, so a full 3-Act Stand must manage its burns.
             Act 1 would have an A for temporary Learning burns, with Act 2 at C and Act 3 at E.
             Burning temporary ranks as one Act burns them for all Acts.
             For permanent burns, the latest Act is used.
-
+            <br />
+            <br />
             If it is a 2-Act Stand, Acts 1 & 2 each have 3/4ths the base point pool, rounded down.
             For a 3-Act Stand, each of the Acts has 2/3rds, rounded down.
             Learning & Ability are paid for after the deduction. 
             Learning is priced at the new Act's grade, and can't be increased.
-
-            e.g. Act 1 has a B Learning and Act 2 burns to a D, both have [3P] Abilities, 21 base PB.
-            At a pool of (21P * 3/4) = 15P, Act 1 has (15P - [4P (B Learning) + 3P (Ability)] = 8P left.
-            Act 2 has (15P - [2P (D Learning) + 3P (Ability)] = 10P left.
-
-            The PCs may create the Acts, but the Narrator usually decides their activation.
-            Rule of thumb; Act 1 in Earlygame, Act 2 when starting Midgame, and Act 3 Lategame.
-
-            Act 4 is rare, due to game-breaking potential.
-            Act 4s get 4/3rds of the normal Stand Pool, and only appear in the Endgame.
-            This Act must be achieved through alternate means, other than Learning Burn.
-
-            e.g. Echoes, Tusk.
+            <br />
+            <br />
+            <I>e.g. Act 1 has a B Learning and Act 2 burns to a D, both have [3P] Abilities, 21 base PB.</I>
+            <I>At a pool of (21P * 3/4) = 15P, Act 1 has (15P - [4P (B Learning) + 3P (Ability)] = 8P left.</I>
+            <I>Act 2 has (15P - [2P (D Learning) + 3P (Ability)] = 10P left.</I>
+            <br />
+            <br />
+            <I>The PCs may create the Acts, but the Narrator usually decides their activation.</I>
+            <I>Rule of thumb; Act 1 in Earlygame, Act 2 when starting Midgame, and Act 3 Lategame.</I>
+            <br />
+            <br />
+            <I>Act 4 is rare, due to game-breaking potential.</I>
+            <br />
+            <I>Act 4s get 4/3rds of the normal Stand Pool, and only appear in the Endgame.</I>
+            <br />
+            <I>This Act must be achieved through alternate means, other than Learning Burn.</I>
+            <br />
+            <I>e.g. Echoes, Tusk.</I>
           </p>
         </li>
         <li>
-          <h3>Other 💡</h3>
-          <p>
-            Cost: Variable
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h4>
+          <p className="text-center w-full block !mb-0"><B>Cost:</B> Variable</p>
+          <p className="mb-0! text-center">
+            <B>Cost:</B> Variable
+            <br />
             Niche Types that often only apply to one or two Stands, or no prior precedent.
-            e.g. Range-Irrelevant, Sub-Stands, Combined, Harmful, Shared, Posthumous,
-            Room, Wounds, Beyonds, Requiem, Mass Hysterias, Homebrewed Types.
+            <br />
+            <I>e.g. Range-Irrelevant, Sub-Stands, Combined, Harmful, Shared, Posthumous, Room, Wounds, Beyonds, Requiem, Mass Hysterias, Homebrewed Types.</I>
           </p>
         </li>
       </ul>
