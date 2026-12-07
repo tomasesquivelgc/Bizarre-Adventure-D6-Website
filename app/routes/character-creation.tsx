@@ -512,7 +512,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
           <p className="!mb-0 text-center">
             As opposed to Natural, these Stands have a more <B>abstract or mechanical body</B>.
             <br />
@@ -520,7 +520,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
           <p className="!mb-0 text-center">
             <B>Tools</B> with the Ability tied to them, which can be <I>summoned & withdrawn</I> at will.
             <br />
@@ -530,7 +530,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
           <p className="!mb-0 text-center">
             A Stand Ability that <B>assimilates</B> itself into another physical, tangible thing at will.
             <br />
@@ -541,7 +541,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
           <p className="!mb-0 text-center">
             Stands <B>worn</B> by the User, often as a suit or accessory. 
             <br />
@@ -578,7 +578,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
           <p className="!mb-0 text-center">
             Cost: <B>Loss of control</B>
             <br />
@@ -594,7 +594,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
           <p className="!mb-0 text-center">
             Cost: <B>Stand desync</B>
             <br />
@@ -612,7 +612,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
           <p className="!mb-0 text-center">
             Cost: <B>Learning Costs Double (2/4/6/8/10)</B>
             <br />
@@ -628,7 +628,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h4>
           <p className="mb-0! text-center">
             Cost: <B>Minimum Learning B, Lower Point Pools</B>
             <br />
@@ -668,7 +668,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h5>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h4>
           <p className="mb-0! text-center">
             Cost: <B>Variable</B>
             <br />
@@ -678,7 +678,7 @@ export default function CharacterCreation() {
           </p>
         </li>
       </ul>
-      <h2 id="alternative-character-options" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">「Alternative Character Options」</h2>
+      <h3 id="alternative-character-options" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl underline max-md:mt-10 text-center font-medium">Alternative Character Options</h3>
       <p>
         Rather than a Stand, you have another boon to fight on-par with Stand Users. 
         The Source uses the same Stats as Stands, and a Special Ability priced the same way.
@@ -693,20 +693,23 @@ export default function CharacterCreation() {
         Alternative User Types are Freak, Alien, Ghost, Rock Human, & Pillar Man.
         Alternative Sources are Hamon, Vampire, Spin, Armed Phenomenon, & Cyborg.
       </p>
-      <h2 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">「Alternative User Types」</h2>
+      <h3 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">Alternative User Types</h3>
       <ul>
       <li>
-        <h3>Freak 😛</h3>
-        <p>
-          Cost: 1-3 User
+        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Freak</U> 😛</h4>
+        <p className="!mb-0 text-center">
+          Cost: <B>1-3 User</B>
+          <br />
           Someone with anomalous powers that defy explanation, not tied to a Power Source.
           Traits that are just strange do not need to be paid for, they can be included in a Bio.
           e.g. Bruford's Danse Macab-Hair, Mrs. Robinson's bugs, Diavolo's dual souls.
         </p>
       </li>
       <li>
-        <h3>Ghost 👻</h3>
-        <p>
+        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Ghost</U> 👻</h4>
+        <p className="!mb-0 text-center">
+          Cost: <B>2 User</B>
+          <br />
           A spirit of the dead, tied to the mortal world by an unfulfilled purpose.
           They typically keep whatever injury caused their death as a mark.
           Ghosts must follow certain Rules.
@@ -723,9 +726,10 @@ export default function CharacterCreation() {
         </ul>
       </li>
       <li>
-        <h3>Alien 🛸</h3>
-        <p>
-          Cost: 2 User
+        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Alien</U> 🛸</h4>
+        <p className="!mb-0 text-center">
+          Cost: <B>2 User</B>
+          <br />
           A shapeshifting extraterrestrial, hailing from the Magellanic Clouds and lost on Earth.
 
           These beings can Shapeshift into any non-complex object, of equal or lesser mass.
@@ -737,9 +741,10 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h3>Rock Human 🗿</h3>
-        <p>
-          Cost: 1 User
+        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Rock Human</U> 🗿</h4>
+        <p className="!mb-0 text-center">
+          Cost: <B>1 User</B>
+          <br />
           A counterpart to Homo Sapiens, in tune with nature and attracted to "sacred ground".
           Rock Form is used for months-long hibernation, resisting extreme conditions.
           After hibernating, the Rock Human can stay awake for an equal amount of time.
@@ -753,9 +758,10 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h3>Pillar Man 🕺</h3>
-        <p>
-          Cost: 4 User/4 Stand, Vampire, GM Approval Required
+        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Pillar Man</U> 🕺</h4>
+        <p className="!mb-0 text-center">
+          Cost: <B>4 User/4 Stand, Vampire, GM Approval Required</B>
+          <br />
           A mesoamerican ultra-vampire, members of the bygone Tribe Of Darkness.
 
           Higher Being grants double the organ systems from Range ranks, and superior minds.
@@ -771,8 +777,8 @@ export default function CharacterCreation() {
         </p>
       </li>
       </ul>
-      <h2 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">「Alternative Power sources」</h2>
-      <h3>Hamon Warrior 🌊</h3>
+      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">「Alternative Power sources」</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon Warrior</U> 🌊</h4>
       <p>
         An ancient breathing technique, Hamon is drawn from the User's vital energy. 
         A Hamon User must maintain a consistent rhythm of breathing to use Hamon.
@@ -810,7 +816,7 @@ export default function CharacterCreation() {
         Range = The conduction of the Hamon, from flesh-only to steel bars to the intangible.
         Learning = Lung capacity. Temporarily burnt when the Basic Abilities are used.
       </p>
-      <h3>Vampire 🧛</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U> 🧛</h4>
       <p>
         A former human who came in contact with a Stone Mask, and rejected their humanity.
         Through brain acupuncture, these people have unlocked their inner potential.
@@ -849,7 +855,7 @@ export default function CharacterCreation() {
         Range = The bodily control of the vampire, number of systems in voluntary command.
         Learning = Vampiric essence. Temporarily burnt for Basic Abilities.
       </p>
-      <h3>Spin Master 💫</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin Master</U> 💫</h4>
       <p>
         Spin is drawn from the User's life energy as a battery, much like Hamon.
         However, certain objects infused with Spin can maintain the charge indefinitely.
@@ -888,7 +894,7 @@ export default function CharacterCreation() {
         Range = The Device's inertia and ability to maintain Spin in unfavorable conditions.
         Learning = Vision. Both temporarily and permanently burnt. 
       </p>
-      <h3>Armed Phenomenon ☣️</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U> ☣️</h4>
       <p>
         A lifeform infected with a Parasite, gaining power in exchange for a doomed future.
 
@@ -929,7 +935,7 @@ export default function CharacterCreation() {
         Range = The parasite's evolution. Used for their point buy.
         Learning = The parasite's adaptability. Burnt for instant regeneration and adaptation.
       </p>
-      <h3>Cyborg 🤖</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U> 🤖</h4>
       <p>
         A mechanized being, surpassing their limits with the power of science.
 
@@ -962,15 +968,15 @@ export default function CharacterCreation() {
         Range = How advanced the Cyborg's Experimental Upgrades are.
         Learning = Resources. How quickly a Cyborg can surpass their limits.
       </p>
-      <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Alternative Source Range Stats</h3>
+      <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
       <ul>
         <li>
-          <h3 id="hamon">Hamon</h3>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon</U></h4>
           <p>Range sets the limits of the Hamon Warrior's conduction.
-This affects what mediums can hold a charge of their Hamon, not just stop or pass.
-Matter above Rank C also requires a specialized Overdrive to be used as a medium.
-Regular Hamon cannot interact with B/A/∞ Ranked materials.
-</p>
+            This affects what mediums can hold a charge of their Hamon, not just stop or pass.
+            Matter above Rank C also requires a specialized Overdrive to be used as a medium.
+            Regular Hamon cannot interact with B/A/∞ Ranked materials.
+          </p>
           <ul>
             <li>Ø: Self only</li>
             <li>E: Organic matter (Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</li>
@@ -982,19 +988,19 @@ Regular Hamon cannot interact with B/A/∞ Ranked materials.
           </ul>
         </li>
         <li>
-          <h3 id="vampire">Vampire</h3>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U></h4>
           <p>Each rank in Range adds one organ system the Vampire controls beyond Circulatory.
-A vampire must have control of each section that involves their Function(s).
-The optional organ systems are; 
-Muscular (voluntary & reflex)
-Skeletal (bones & teeth)
-Nervous (sensory & autonomic)
-Immune (white blood cells & lymphatics)
-Endocrine (various hormones)
-Integumentary (skin, nails, hair, intracellular matrix)
-Respiratory-Spinal (gas exchange & pH)
-Digestive-Renal (food & fluid processing)
-</p>
+            A vampire must have control of each section that involves their Function(s).
+            The optional organ systems are; 
+            Muscular (voluntary & reflex)
+            Skeletal (bones & teeth)
+            Nervous (sensory & autonomic)
+            Immune (white blood cells & lymphatics)
+            Endocrine (various hormones)
+            Integumentary (skin, nails, hair, intracellular matrix)
+            Respiratory-Spinal (gas exchange & pH)
+            Digestive-Renal (food & fluid processing)
+            </p>
           <ul>
             <li>Ø: No special bodily control</li>
             <li>E: Circulatory System only</li>
@@ -1007,7 +1013,7 @@ Digestive-Renal (food & fluid processing)
         </li>
         <p>Doubled for Pillar Men (0/2/4/6/8/Infinite)</p>
         <li>
-          <h3>Spin</h3>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin</U></h4>
           <p>Range determines what level of resistance the Device will maintain perpetual energy.
 Against forces above its rank, it'll succumb to entropy alone, needing sustained Spin.
 As a non-Learning Stat, Golden Spin can be used to increase Range as well.
@@ -1028,7 +1034,7 @@ Low-power high-range Devices could be a single needle escaping a black hole.
           </ul>
         </li>
         <li>
-          <h3>Armed Phenomenon</h3>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U></h4>
           <p>Range ranks add to the sapience of the Parasite, deciding how high a Point Buy it gets.
 It can be divided among the Parasite's User Stats as desired.
 Higher Parasite stats may prove a detriment, as they increase its influence.
@@ -1045,7 +1051,7 @@ It could also be a boon, covering the User's weak points or adding to their stre
           </ul>
         </li>
         <li>
-          <h3>Cyborg</h3>
+          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U></h4>
           <p>Determines the sophistication of the Cyborg's mechanical frame.
 This is the point value any given Experimental Upgrade can start at.
 </p>
