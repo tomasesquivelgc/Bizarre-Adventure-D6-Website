@@ -451,7 +451,7 @@ export default function CharacterCreation() {
         <div className="clear-both" />
       </div>
       <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Ability Costs</h4>
-      <ul>
+      <ul className="!mb-0 pl-0!">
         <li>
           <B>&lt;0 Points</B> - Massive trade-off, unviable in most situations.
           <br />
@@ -506,86 +506,85 @@ export default function CharacterCreation() {
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Natural</U> 👊</h4>
           <p className="!mb-0 text-center">
-            A standard Stand type, with a majorly human or animal physiology with limbs.
+            A standard Stand type, with a majorly <B>human or animal</B> physiology with limbs.
             <br />
             <I>e.g. Star Platinum, Hierophant Green, Grateful Dead, Clash.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h5>
           <p className="!mb-0 text-center">
-            As opposed to Natural, these Stands have a more abstract or mechanical body.
+            As opposed to Natural, these Stands have a more <B>abstract or mechanical body</B>.
             <br />
             <I>e.g. Hermit Purple, Ratt, Aerosmith, Manhattan Transfer.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h5>
           <p className="!mb-0 text-center">
-            Tools with the Ability tied to them, which can be summoned & withdrawn at will.
+            <B>Tools</B> with the Ability tied to them, which can be <I>summoned & withdrawn</I> at will.
             <br />
-            <I>These Stands are known to survive past even the User's death.</I>
+            These Stands are known to survive past even the User's death.
             <br />
             <I>e.g. Emperor, Thoth, Cream Starter, Beach Boy.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h5>
           <p className="!mb-0 text-center">
-            A Stand Ability that assimilates itself into another physical, tangible thing at will.
+            A Stand Ability that <B>assimilates</B> itself into another physical, tangible thing at will.
             <br />
-            Non-users can interact with it, as it's not a pure Stand-type manifestation.
-            The enhanced substance is generally manipulable, & cannot be withdrawn.
+            <I>Non-users</I> <U>can</U> interact with it, as it's not a pure Stand-type manifestation.
+            The enhanced substance is generally <IU>manipulable</IU>, & <I>cannot</I> be withdrawn.
             <br />
             <I>e.g. The Fool, Super Fly, Strength, Les Feuilles.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h5>
           <p className="!mb-0 text-center">
-            Stands worn by the User, often as a suit or accessory. 
+            Stands <B>worn</B> by the User, often as a suit or accessory. 
             <br />
-            These Stands, as with Object Stands, are usually immobile.
-            Others can wear the Stand, though Range restricts distance from the User.
+            These Stands, as with Object Stands, are usually <U>immobile</U>.
+            Others can wear the Stand, though <U>Range</U> restricts distance from the User.
             <br />
             <I>e.g. Oasis, White Album, Catch The Rainbow, Mandom.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
+          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
           <p className="!mb-0 text-center"  >
-            <B>Cost:</B> 1 Stand Point
+            Cost: <B>1 Stand Point</B>
             <br />
-            Swarm Stands are a conglomerate of units, operated by the User at once.
+            Swarm Stands are a <B>conglomerate</B> of units, operated by the User at once.
             <br />
-            Power & Durability stats are for the swarm as a whole, partial groups have lower stats.
+            Power & Durability stats are for the swarm as a <B>whole</B>, partial groups have lower stats.
             <br />
-            Single-unit death does not harm the User, only substantial amounts of lost units do.
+            Single-unit death does <U>not</U> harm the User, only <U>substantial</U> amounts of lost units do.
             <br />
             <I>e.g. Harvest, Bad Company, Pearl Jam, Metallica, Sex Pistols.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
+          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
           <p className="!mb-0 text-center">
-            <B>Cost:</B> +2 Stand Points
+            Adds: <B>+2 Stand Points</B>
             <br />
-            Adds: +2 Stand Points
-            These Stands have no or minimal manifestation.
-            Integrated Abilities are applied to the User directly, without a punchghost.
+            These Stands have <B>no</B> or <B>minimal</B> manifestation.
+            Integrated Abilities are applied to the User <U>directly</U>, without a punchghost.
             Durability & Range are often of lesser use without a Stand body.
             <br />
             <I>e.g. Khnum, Stray Cat, Mr. President, Tatoo You!, Oh! Lonesome Me.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h5>
           <p className="!mb-0 text-center">
-            <B>Cost:</B> Loss of control
+            Cost: <B>Loss of control</B>
             <br />
-            Stands with scripted behavior, instead of having the User in direct command.
+            Stands with <B>scripted behavior</B>, instead of having the User in direct command.
             <br />
-            The manifestation itself typically has no range leash.
+            The manifestation itself typically has <B>no</B> range leash.
             <br />
             Range still applies to the Ability, relative to the target's distance from the Stand.
             <br />
@@ -595,17 +594,17 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h5>
           <p className="!mb-0 text-center">
-            <B>Cost:</B> Stand desync
+            Cost: <B>Stand desync</B>
             <br />
-            Stands that do not synchronize senses or injuries with their User.
+            Stands that do <BU>not</BU> synchronize <I>senses</I> or <I>injuries</I> with their User.
             <br />
-            Detached Stands are vulnerable to Stand Breaks, which is an abstract Hit to the User.
+            Detached Stands are vulnerable to <BIU>Stand Breaks</BIU>, which is an abstract Hit to the User.
             <br />
-            When a Stand Break happens, its manifestation and ability are forcibly deactivated.
+            When a <U>Stand Break</U> happens, its manifestation and ability are forcibly deactivated.
             <br />
-            Most Detached Bound types can rebind to their medium of choice after a Stand Break.
+            Most Detached <BU>Bound</BU> types can rebind to their medium of choice after a Stand Break.
             <br />
             Other types with simple manifestations can respawn with time and/or concentration.
             <br />
@@ -613,65 +612,67 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h5>
           <p className="!mb-0 text-center">
-            <B>Cost:</B> Learning Costs Double (2/4/6/8/10)
+            Cost: <B>Learning Costs Double (2/4/6/8/10)</B>
             <br />
-            Stands capable of sentient thought & action, having a mind of their own.
+            Stands capable of <B>sentient</B> thought & action, having a mind of their own.
             <br />
-            The Pool given for these stats is (Learning Ranks * 3), to a maximum of 15 Points.
+            These Stands get <IU>User Stats</IU>, <U>excluding</U> Luck & Body. (Wit/Reason/Menacing/Pluck)
             <br />
-            A Stand can still have personality traits and instincts without being Independent.
+            The Pool given for these stats is <B>(Learning Ranks * 3)</B>, to a maximum of <B>15 Points</B>.
+            <br />
+            A Stand can still have personality traits and instincts <I>without</I> being Independent.
             <br />
             <I>e.g. Cheap Trick, Paisley Park, Anubis, Wonder Of U.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h4>
-          <p className="text-center w-full block !mb-0"><B>Cost:</B> Minimum Learning B, Lower Point Pools</p>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h5>
           <p className="mb-0! text-center">
-            Stands that have alternative forms, each with their own stats & related abilities.
-            These Stands start at Act 1, gaining new Acts as the character develops.
-            Once a new Act exists, the Stand can slide between them at will.
+            Cost: <B>Minimum Learning B, Lower Point Pools</B>
+            <br />
+            Stands that have <B>alternative forms</B>, each with their own stats & related abilities.
+            These Stands start at <B>Act 1</B>, gaining new <B>Acts</B> as the character develops.
+            Once a new Act exists, the Stand can <U>slide</U> between them at will.
             <br />
             <br />
-            Each Act burns 2 Learning Ranks, so a full 3-Act Stand must manage its burns.
-            Act 1 would have an A for temporary Learning burns, with Act 2 at C and Act 3 at E.
+            Each Act burns <B>2</B> <IU>Learning Ranks</IU>, so a full <IU>3-Act</IU> Stand must manage its burns.
+            <I>Act 1</I> would have an A for temporary Learning burns, with <I>Act 2</I> at C and <I>Act 3</I> at E.
             Burning temporary ranks as one Act burns them for all Acts.
-            For permanent burns, the latest Act is used.
+            For <U>permanent</U> burns, the latest Act is used.
             <br />
             <br />
-            If it is a 2-Act Stand, Acts 1 & 2 each have 3/4ths the base point pool, rounded down.
-            For a 3-Act Stand, each of the Acts has 2/3rds, rounded down.
-            Learning & Ability are paid for after the deduction. 
+            If it is a <U>2-Act</U> Stand, Acts 1 & 2 each have <B>3/4</B>ths the base <U>Point Pool</U>, rounded down.
+            For a <U>3-Act</U> Stand, each of the Acts has <B>2/3</B>rds, rounded down.
+            <U>Learning</U> & <U>Ability</U> are paid for <BU>after</BU> the deduction. 
             Learning is priced at the new Act's grade, and can't be increased.
             <br />
             <br />
-            <I>e.g. Act 1 has a B Learning and Act 2 burns to a D, both have [3P] Abilities, 21 base PB.</I>
-            <I>At a pool of (21P * 3/4) = 15P, Act 1 has (15P - [4P (B Learning) + 3P (Ability)] = 8P left.</I>
-            <I>Act 2 has (15P - [2P (D Learning) + 3P (Ability)] = 10P left.</I>
+            <I>e.g. Act 1 has a <B>B</B> Learning and Act 2 burns to a <B>D</B>, both have <B>[3P]</B> Abilities, 21 base PB.
+            At a pool of (21P * 3/4) = <B>15</B>P, Act 1 has (<B>15</B>P - [<B>4</B>P (B Learning) + <B>3</B>P (Ability)] = <B>8</B>P left.
+            Act 2 has (<B>15</B>P - [<B>2</B>P (D Learning) + <B>3</B>P (Ability)] = <B>10</B>P left.</I>
             <br />
             <br />
-            <I>The PCs may create the Acts, but the Narrator usually decides their activation.</I>
-            <I>Rule of thumb; Act 1 in Earlygame, Act 2 when starting Midgame, and Act 3 Lategame.</I>
+            The PCs may <I>create</I> the Acts, but the Narrator usually decides their <U>activation</U>.
+            Rule of thumb; <I>Act 1</I> in Earlygame, <I>Act 2</I> when starting Midgame, and <I>Act 3</I> Lategame.
             <br />
             <br />
-            <I>Act 4 is rare, due to game-breaking potential.</I>
+            Act <B>4</B> is rare, due to game-breaking potential.
             <br />
-            <I>Act 4s get 4/3rds of the normal Stand Pool, and only appear in the Endgame.</I>
+            Act 4s get <B>4/3</B>rds of the normal Stand Pool, and only appear in the Endgame.
             <br />
-            <I>This Act must be achieved through alternate means, other than Learning Burn.</I>
+            This Act must be achieved through <U>alternate means</U>, other than Learning Burn.
             <br />
             <I>e.g. Echoes, Tusk.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h4>
-          <p className="text-center w-full block !mb-0"><B>Cost:</B> Variable</p>
+          <h5 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h5>
           <p className="mb-0! text-center">
-            <B>Cost:</B> Variable
+            Cost: <B>Variable</B>
             <br />
-            Niche Types that often only apply to one or two Stands, or no prior precedent.
+            <B>Niche</B> Types that often only apply to one or two Stands, or no prior precedent.
             <br />
             <I>e.g. Range-Irrelevant, Sub-Stands, Combined, Harmful, Shared, Posthumous, Room, Wounds, Beyonds, Requiem, Mass Hysterias, Homebrewed Types.</I>
           </p>
