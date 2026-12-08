@@ -29,7 +29,7 @@ export default function CharacterCreation() {
       <OnThisPage
         sections={sections}
         ariaLabel="Character creation sections"
-        className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:w-[11.25rem] lg:overflow-y-auto [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
+        className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:w-45 lg:overflow-y-auto [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
       />
       <main id="character-content" className="mx-auto md:w-gr-big bg-bg pb-16 leading-[1.7]">
         <div className="w-full bg-bg-brown px-10">
@@ -96,7 +96,7 @@ export default function CharacterCreation() {
         <li><B>B</B><span><B>4</B>d6 · 4 points</span><span>Adept, and it shows.</span></li>
         <li><B>A</B><span><B>5</B>d6 · 5 points</span><span>Talented, in a league of their own.</span></li>
       </ul>
-      <ul className="list-none !grid-cols-1 !pl-0">
+      <ul className="list-none grid-cols-1! pl-0!">
         <li className="flex items-start gap-4">
           <img
             src="/character_creation/body.webp"
@@ -195,7 +195,7 @@ export default function CharacterCreation() {
           <li><B>SPECIAL</B><span>(Variable)</span><span>Reserved for <B>deviations</B> that defy numerical measure or can shift. Represented as S (X), <B>X</B> being the Point Cost. <I>e.g. S (<B>3</B>) for a 3 Point cost.</I></span></li>
         </ul>
 
-        <ul className="list-none !grid-cols-1 !pl-0">
+        <ul className="list-none grid-cols-1! pl-0!">
           <li className="flex items-start gap-4">
             <img
               src="/character_creation/power.webp"
@@ -288,7 +288,7 @@ export default function CharacterCreation() {
         </p>
       </div>
       <h3 id="rank-burns" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Rank Burns</h3>
-      <p className="!mb-0">
+      <p className="mb-0!">
         The <U>Luck</U> & <U>Learning</U> Ranks are a consumable resource for boons.
         <br />
         <B>Luck</B> burns are usually <U>temporary</U>, restored after the session ends.
@@ -301,13 +301,13 @@ export default function CharacterCreation() {
         <br />
         Even after perma-burning from an <B>A</B> to a <B>Ø</B>, those 5 ranks still exist for temp burns.
       </p>
-      <p className="!mb-0 mt-5">
+      <p className="mb-0! mt-5">
         <B>Adapt</B> is exclusive to Stand-Users, all other Learning uses are <U>universal</U>.
         <br />
         If a <U>Learning Burn</U> is <I>permanent</I>, add Advantages = Ranks Burnt to its Intro Scene.
       </p>
       <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Luck Burn</h4>
-      <p className="!mb-0">
+      <p className="mb-0!">
         <B>Feint</B> (-<B>1</B> Temp) - <B>Edit</B> your Action/Reaction <I>after</I> <U>hearing the enemy&apos;s</U>, <U>pre-roll</U>.
         <br />
         <I>Instead of going for the left hook, I&apos;ll read their block and trip instead…</I>
@@ -333,7 +333,7 @@ export default function CharacterCreation() {
         <I>See prior section on <Link to="/mechanics#gambits" className="text-link-blue underline">Gambits</Link> for more details.</I>
       </p>
       <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Learning Burn</h4>
-      <p className="!mb-0">
+      <p className="mb-0!">
         <B>Loophole</B> (-<B>1</B> Perm) - Unlocks a new <B>aspect</B> of the main Ability, adding a <U>new line</U>.
         <br />
         These are rules or clauses added to existing abilities, answering niche &quot;what-ifs&quot;.
@@ -363,7 +363,7 @@ export default function CharacterCreation() {
           alt="A stand stat radar chart marked with power, speed, range, durability, precision, and potential"
           className="mx-auto mb-4 block w-40 border-3 border-black md:float-right md:mx-0 md:mb-2 md:ml-4 md:w-48"
         />
-        <p className="!mb-0">
+        <p className="mb-0!">
           <B>E</B>: 1 Rank ~ 2 Meters or below
           <br />
           <B>D</B>: 2 Ranks ~ 6M
@@ -383,7 +383,7 @@ export default function CharacterCreation() {
         <div className="clear-both" />
       </div>
       <h3 id="properties" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Properties</h3>
-      <p className="!mb-0">
+      <p className="mb-0!">
         Some Stands have unique <B>physiologies</B> or <B>affinities</B>, neither ability nor type.
         <br />
         These <B>Properties</B> open the door to otherwise unrealistic actions.
@@ -411,7 +411,7 @@ export default function CharacterCreation() {
           alt="A cluster of stands, including a white-armored figure and a purple creature"
           className="mb-4 block w-full max-w-sm border-4 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-72 lg:max-w-none"
         />
-        <p className="!mb-0">
+        <p className="mb-0!">
           Stands have a unique <U>Ability</U>, which bends reality to its will.
           <br />
           An <U>ideal</U> Ability is esoteric, being very <U>versatile</U> <I>or</I> <U>hyperspecific</U>.
@@ -430,7 +430,7 @@ export default function CharacterCreation() {
           alt="A green-haired man kneeling in a forest beside a tiny house"
           className="mb-4 block w-44 border-3 border-green-800 lg:float-left lg:mb-3 lg:mr-4 lg:w-52"
         />
-        <p className="!mb-0">
+        <p className="mb-0!">
           <B>Pricing</B> is based on flexibility & power, which is up to Narrator discretion.
           <br />
           <U>Activation requirements</U>, <U>limits</U>, and <U>drawbacks</U> will <B>lower</B> an Ability&apos;s cost.
@@ -439,7 +439,7 @@ export default function CharacterCreation() {
           <br />
           Some Abilities/Properties are actively <B>detrimental</B>, <U>adding extra points</U> instead.
         </p>
-        <p className="!mb-0 mt-5">
+        <p className="mb-0! mt-5">
           Player Stands should be limited to 6 Point abilities & <U>below</U>.
           <br />
           If multiple Abilities/Properties exist, limit the sum to ~8 points.
@@ -451,7 +451,7 @@ export default function CharacterCreation() {
         <div className="clear-both" />
       </div>
       <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Ability Costs</h4>
-      <ul className="!mb-0 pl-0!">
+      <ul className="mb-0! pl-0!">
         <li>
           <B>&lt;0 Points</B> - Massive trade-off, unviable in most situations.
           <br />
@@ -499,13 +499,13 @@ export default function CharacterCreation() {
         </li>
       </ul>
       <h3 id="stand-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Stand Types</h3>
-      <p className="!mb-0 text-center">
+      <p className="mb-0! text-center">
         Stands fall into a mix of these <U>archetypes</U>.
       </p>
       <ul>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Natural</U> 👊</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             A standard Stand type, with a majorly <B>human or animal</B> physiology with limbs.
             <br />
             <I>e.g. Star Platinum, Hierophant Green, Grateful Dead, Clash.</I>
@@ -513,7 +513,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             As opposed to Natural, these Stands have a more <B>abstract or mechanical body</B>.
             <br />
             <I>e.g. Hermit Purple, Ratt, Aerosmith, Manhattan Transfer.</I>
@@ -521,7 +521,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             <B>Tools</B> with the Ability tied to them, which can be <I>summoned & withdrawn</I> at will.
             <br />
             These Stands are known to survive past even the User's death.
@@ -531,7 +531,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             A Stand Ability that <B>assimilates</B> itself into another physical, tangible thing at will.
             <br />
             <I>Non-users</I> <U>can</U> interact with it, as it's not a pure Stand-type manifestation.
@@ -542,7 +542,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             Stands <B>worn</B> by the User, often as a suit or accessory. 
             <br />
             These Stands, as with Object Stands, are usually <U>immobile</U>.
@@ -553,7 +553,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
-          <p className="!mb-0 text-center"  >
+          <p className="mb-0! text-center"  >
             Cost: <B>1 Stand Point</B>
             <br />
             Swarm Stands are a <B>conglomerate</B> of units, operated by the User at once.
@@ -567,7 +567,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             Adds: <B>+2 Stand Points</B>
             <br />
             These Stands have <B>no</B> or <B>minimal</B> manifestation.
@@ -579,7 +579,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             Cost: <B>Loss of control</B>
             <br />
             Stands with <B>scripted behavior</B>, instead of having the User in direct command.
@@ -595,7 +595,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             Cost: <B>Stand desync</B>
             <br />
             Stands that do <BU>not</BU> synchronize <I>senses</I> or <I>injuries</I> with their User.
@@ -613,7 +613,7 @@ export default function CharacterCreation() {
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
-          <p className="!mb-0 text-center">
+          <p className="mb-0! text-center">
             Cost: <B>Learning Costs Double (2/4/6/8/10)</B>
             <br />
             Stands capable of <B>sentient</B> thought & action, having a mind of their own.
@@ -680,16 +680,19 @@ export default function CharacterCreation() {
       </ul>
       <h3 id="alternative-character-options" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl underline max-md:mt-10 text-center font-medium">Alternative Character Options</h3>
       <p>
-        Rather than a Stand, you have another boon to fight on-par with Stand Users. 
-        The Source uses the same Stats as Stands, and a Special Ability priced the same way.
-
-        Learning gains Source-specific burns in place of a Stand User's Adapt.
+        Rather than a Stand, you have <U>another boon</U> to fight on-par with Stand Users. 
+        The <B>Source</B> uses the same <I>Stats</I> as Stands, and a <I>Special Ability</I> priced the same way.
+        <br />
+        <br />
+        <B></B>Learning gains Source-specific burns in place of a Stand User's Adapt.
         Range isn't strictly distance, but remains a non-rollable limit definer.
-
+        <br />
+        <br />
         Alternative User Types would be a simple exchange of User Pool for its benefits.
         Multiple Power Sources draw from the same point pool & ability cap.
         It is recommended that Narrators allow other power types to see Stands, for balance.
-
+        <br />
+        <br />
         Alternative User Types are Freak, Alien, Ghost, Rock Human, & Pillar Man.
         Alternative Sources are Hamon, Vampire, Spin, Armed Phenomenon, & Cyborg.
       </p>
@@ -697,7 +700,7 @@ export default function CharacterCreation() {
       <ul>
       <li>
         <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Freak</U> 😛</h4>
-        <p className="!mb-0 text-center">
+        <p className="mb-0! text-center">
           Cost: <B>1-3 User</B>
           <br />
           Someone with anomalous powers that defy explanation, not tied to a Power Source.
@@ -727,7 +730,7 @@ export default function CharacterCreation() {
       </li>
       <li>
         <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Alien</U> 🛸</h4>
-        <p className="!mb-0 text-center">
+        <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
           A shapeshifting extraterrestrial, hailing from the Magellanic Clouds and lost on Earth.
@@ -742,7 +745,7 @@ export default function CharacterCreation() {
       </li>
       <li>
         <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Rock Human</U> 🗿</h4>
-        <p className="!mb-0 text-center">
+        <p className="mb-0! text-center">
           Cost: <B>1 User</B>
           <br />
           A counterpart to Homo Sapiens, in tune with nature and attracted to "sacred ground".
@@ -759,7 +762,7 @@ export default function CharacterCreation() {
       </li>
       <li>
         <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Pillar Man</U> 🕺</h4>
-        <p className="!mb-0 text-center">
+        <p className="mb-0! text-center">
           Cost: <B>4 User/4 Stand, Vampire, GM Approval Required</B>
           <br />
           A mesoamerican ultra-vampire, members of the bygone Tribe Of Darkness.
@@ -777,7 +780,7 @@ export default function CharacterCreation() {
         </p>
       </li>
       </ul>
-      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">「Alternative Power sources」</h3>
+      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">Alternative Power sourcegts</h3>
       <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon Warrior</U> 🌊</h4>
       <p>
         An ancient breathing technique, Hamon is drawn from the User's vital energy. 
