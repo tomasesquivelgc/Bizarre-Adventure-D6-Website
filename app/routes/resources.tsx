@@ -13,7 +13,7 @@ export default function Resources() {
       </div>
       <div className="page-content mx-auto flex w-full flex-col gap-10 px-4 pt-8 md:px-[9%]">
 
-        <div className="grid gap-6 md:grid-cols-2 max-md:grid-cols-1">
+        <div className="grid grid-cols-1 gap-6">
           <section id="example-user" className="content-panel min-w-0 overflow-hidden rounded-[0.875rem] border border-fg/14 bg-bg-lt/58">
           <h3 className="border-b border-fg/12 bg-bg-hl/55 px-5 py-4 text-xl font-[650] tracking-[-0.01em] underline text-center">Example User</h3>
           <div className="p-5 max-md:p-4 [&_h3]:my-2 [&_h3]:mt-6 [&_h3]:text-base [&_h3]:font-bold [&_h3:first-child]:mt-0">
@@ -86,38 +86,39 @@ export default function Resources() {
         <li>Precision: [1]</li>
         <li>Durability: [3]</li>
       </ul>
-      <a href="https://www.youtube.com/watch?v=tW5FP5bhvGI" className="underline">Wendell Reference</a>
+      <a href="https://www.youtube.com/watch?v=tW5FP5bhvGI" className="underline" target="_blank" rel="noopener noreferrer">Wendell Reference</a>
           </div>
           </section>
         </div>
 
         <section id="additional-links" className="scroll-mt-24">
       <h3 className="border-t border-fg/18 pt-4 text-xl font-[650] tracking-[-0.01em] underline text-center">Additional Links</h3>
-      <div className="grid gap-4 md:grid-cols-2 max-md:grid-cols-1">
+      <div className="grid grid-cols-1 gap-4">
       <section className="content-panel rounded-[0.875rem] border border-fg/14 bg-bg-lt/58 p-5 max-md:p-4 [&_h3]:mt-0">
       <h4 className="italic text-lg underline mt-0">For Character Sheets</h4>
       <ul className="pl-0!">
-        <li><a href="https://foundryvtt.com/packages/bizarre-adventures-d6" className="underline">TheMexicutioner's BAD6 Foundry Module</a></li>
-        <li><p>Roll20 Macros, sheet in HTML and CSS parts (use both, may need Legacy Sanitization)</p></li>
-        <li><a href="https://drive.google.com/file/d/1BJPijg-zzR3QeQHBig4c8_-RtaCgXWS3/view?usp=sharing" className="underline">Footsoldier51's Fillable PDF BAD6 Sheets </a></li>
-        <li><a href="https://docs.google.com/spreadsheets/d/14KSh2OI6QcOm9B1KQXAmW1mbRSOp-uhnuezUZT38FKo/edit#gid=92064862" className="underline">Kyoto Grand's Sheet Template</a> + <a href="https://pastebin.com/SPq5PSbf" className="underline">Text Sheet</a> + <a href="https://drive.google.com/drive/folders/1qgpGJxO7GWf6WjX85Rt1yo-I0EzA8bqj" className="underline">Araki's Character Profile</a></li>
+        <li><a href="https://foundryvtt.com/packages/bizarre-adventures-d6" className="underline" target="_blank" rel="noopener noreferrer">TheMexicutioner's BAD6 Foundry Module</a></li>
+        <li><BU>Roll20</BU> <a href="https://docs.google.com/document/d/1cxNqBL1qF5_52NtNuxSaBL8cpJpsVhko0jqGyMPCVjI/view" className="underline" target="_blank" rel="noopener noreferrer">Macros</a>
+        , sheet in <a href="https://pastebin.com/yQW4XTgt" className="underline" target="_blank" rel="noopener noreferrer">HTML</a> and <a href="https://pastebin.com/GWzTcUFW" className="underline" target="_blank" rel="noopener noreferrer">CSS</a> parts (use both, may need Legacy Sanitization)</li>
+        <li><a href="https://drive.google.com/file/d/1BJPijg-zzR3QeQHBig4c8_-RtaCgXWS3/view?usp=sharing" className="underline" target="_blank" rel="noopener noreferrer">Footsoldier51's Fillable PDF BAD6 Sheets </a></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/14KSh2OI6QcOm9B1KQXAmW1mbRSOp-uhnuezUZT38FKo/edit#gid=92064862" className="underline" target="_blank" rel="noopener noreferrer">Kyoto Grand's Sheet Template</a> + <a href="https://pastebin.com/SPq5PSbf" className="underline" target="_blank" rel="noopener noreferrer">Text Sheet</a> + <a href="https://drive.google.com/drive/folders/1qgpGJxO7GWf6WjX85Rt1yo-I0EzA8bqj" className="underline" target="_blank" rel="noopener noreferrer">Araki's Character Profile</a></li>
       </ul>
       </section>
       <section className="content-panel rounded-[0.875rem] border border-fg/14 bg-bg-lt/58 p-5 max-md:p-4 [&_h3]:mt-0">
       <h4 className="italic text-lg underline mt-0">For Making Tokens</h4>
       <ul className="pl-0!">
         <li>
-          <a href="https://www.rptools.net/toolbox/token-tool/" className="underline">TokenTool</a>
-          <p>(For placing borders on the images)</p>
+          <a href="https://www.rptools.net/toolbox/token-tool/" className="underline" target="_blank" rel="noopener noreferrer">TokenTool </a>
+          (For placing borders on the images)
         </li>
         <li>
-          <a href="http://29691o.rgr.jp/jojo/jojoface1100.swf" className="underline">JoJo Face Maker v1.1</a>
-           (Open With
-          <a href="https://drive.google.com/file/d/11vlfpopzkz8JQUvLly8ez0wpUq-zT4vW/view?usp=share_link" className="underline">Flash Player Projector</a>)
+          <a href="http://29691o.rgr.jp/jojo/jojoface1100.swf" className="underline" target="_blank" rel="noopener noreferrer">JoJo Face Maker v1.1</a>
+          (Open With
+          <a href="https://drive.google.com/file/d/11vlfpopzkz8JQUvLly8ez0wpUq-zT4vW/view?usp=share_link" className="underline" target="_blank" rel="noopener noreferrer">Flash Player Projector</a>)
         </li>
-        <li><a href="https://picrew.me/en/secret_image_maker/oMFMJLK7N8bd7Myl" className="underline">JoJo Picrew Face Maker</a></li>
+        <li><a href="https://picrew.me/en/secret_image_maker/oMFMJLK7N8bd7Myl" className="underline" target="_blank" rel="noopener noreferrer">JoJo Picrew Face Maker</a></li>
         <li>
-          <a href="https://drive.google.com/file/d/1ieA96lPYrikwiwhFy3PiK4Rphz2z1rL5/view" className="underline">Fire Emblem Portrait Maker</a>
+          <a href="https://drive.google.com/file/d/1ieA96lPYrikwiwhFy3PiK4Rphz2z1rL5/view" className="underline" target="_blank" rel="noopener noreferrer">Fire Emblem Portrait Maker</a>
            (For a different style of sprites)
         </li>
       </ul>
@@ -126,15 +127,15 @@ export default function Resources() {
       <h4 className="italic text-lg underline mt-0">For making Maps</h4>
       <ul className="pl-0!">
         <li>
-          <a href="https://www.mapeditor.org/" className="underline">Tiled</a>
+          <a href="https://www.mapeditor.org/" className="underline" target="_blank" rel="noopener noreferrer">Tiled</a>
            (Map creator, set Tile Size Width and Height to 70x70 for easy Roll20 scaling)
         </li>
         <li>
-          <a href="https://drive.google.com/file/d/1Hrpa8dF8HUQDIoeOvDo2JHRj0RX6RjDe/view?usp=sharing" className="underline">Gib's' 70x70 Tileset Dump</a>
+          <a href="https://drive.google.com/file/d/1Hrpa8dF8HUQDIoeOvDo2JHRj0RX6RjDe/view?usp=sharing" className="underline" target="_blank" rel="noopener noreferrer">Gib's' 70x70 Tileset Dump</a>
            (Resized for Roll20, updated 1/7/25)
         </li>
         <li>
-          <a href="https://drive.google.com/open?id=1ZEqRnKQrGTA1x0r8koOMwQTEw_-HhSk2" className="underline">Gib's Map Pack</a>
+          <a href="https://drive.google.com/open?id=1ZEqRnKQrGTA1x0r8koOMwQTEw_-HhSk2" className="underline" target="_blank" rel="noopener noreferrer">Gib's Map Pack</a>
            (Old set of maps made with the power of tileset bootlegging)
         </li>
       </ul>
@@ -143,19 +144,19 @@ export default function Resources() {
       <h4 className="italic text-lg underline mt-0">For creating Graphics</h4>
       <ul className="pl-0!">
         <li>
-          <a href="https://spooky-ghostwriter.tumblr.com/jojo/standmaker" className="underline">Stand Graph Creator</a>
+          <a href="https://spooky-ghostwriter.tumblr.com/jojo/standmaker" className="underline" target="_blank" rel="noopener noreferrer">Stand Graph Creator</a>
            (The cool spinny Stat Wheel)
         </li>
         <li>
-          <a href="https://www.gjtorikian.com/Earthbound-Battle-Backgrounds-JS/" className="underline">Earthbound Background Generator</a>
+          <a href="https://www.gjtorikian.com/Earthbound-Battle-Backgrounds-JS/" className="underline" target="_blank" rel="noopener noreferrer">Earthbound Background Generator</a>
            (Empty space filler, View Image makes still png)
         </li>
         <li>
-          <a href="https://waifu2x.booru.pics/" className="underline">Waifu2X.booru</a>
+          <a href="https://waifu2x.booru.pics/" className="underline" target="_blank" rel="noopener noreferrer">Waifu2X.booru</a>
            (For upscaling small images like said .png)
         </li>
         <li>
-          <a href="https://www.remove.bg/" className="underline">remove.bg</a>
+          <a href="https://www.remove.bg/" className="underline" target="_blank" rel="noopener noreferrer">remove.bg</a>
            (Background remover for props)
         </li>
       </ul>
@@ -164,11 +165,11 @@ export default function Resources() {
       <h4 className="italic text-lg underline mt-0">For sharing Music</h4>
       <ul className="pl-0!">
         <li>
-          <a href="https://www.watch2gether.com/?lang=en" className="underline">Watch2Gether </a>
+          <a href="https://www.watch2gether.com/?lang=en" className="underline" target="_blank" rel="noopener noreferrer">Watch2Gether </a>
           (Youtube streaming chat room)
         </li>
         <li>
-          <a href="" className="underline">Gib's Roll20 Playlists</a>
+          <a href="https://www.youtube.com/channel/UCzHvH5HjsZ0_flepIs2wHzQ/playlists?view=50&shelf_id=1" className="underline">Gib's Roll20 Playlists</a>
           (Extended music sorted by mood)
         </li>
       </ul>
@@ -176,9 +177,9 @@ export default function Resources() {
       <section className="content-panel rounded-[0.875rem] border border-fg/14 bg-bg-lt/58 p-5 max-md:p-4 [&_h3]:mt-0">
       <h4 className="italic text-lg underline mt-0">For writing/other</h4>
       <ul className="pl-0!">
-        <li><a href="https://jojowiki.com/" className="underline">JoJoWiki</a> + <a href="https://drive.google.com/file/d/1xbYYSvLYmyKGw4XJAv8gFRuzN_5vWIeT/view?usp=sharing" className="underline">Manga in Theory and Practice</a></li>
-        <li><a href="https://jojotier.tumblr.com/post/174168747643/sams-guide-to-making-batshit-crazy" className="underline">Guide to Batshit Crazy Fan Stands</a> + <a href="https://docs.google.com/document/d/1mWPWwLNJfGN-IgMShFgdmuV9L6P5YRk6cJCu8yLS_gM/View" className="underline">Making JoJo Fights JoJo EX</a> + <a href="https://stand-stand.tumblr.com/" className="underline">Stand-Stand</a></li>
-        <li><a href="https://www.reddit.com/r/TabletopCrusaders/" className="underline">r/TabletopCrusaders</a> + <a href="https://www.reddit.com/r/StardustCrusaders/comments/44emrn/jojos_bizarre_loteria_13/czpttvg/?context=3" className="underline">SB's Design Analysis </a></li>
+        <li><a href="https://jojowiki.com/" className="underline" target="_blank" rel="noopener noreferrer">JoJoWiki</a> + <a href="https://drive.google.com/file/d/1xbYYSvLYmyKGw4XJAv8gFRuzN_5vWIeT/view?usp=sharing" className="underline" target="_blank" rel="noopener noreferrer">Manga in Theory and Practice</a></li>
+        <li><a href="https://jojotier.tumblr.com/post/174168747643/sams-guide-to-making-batshit-crazy" className="underline" target="_blank" rel="noopener noreferrer">Guide to Batshit Crazy Fan Stands</a> + <a href="https://docs.google.com/document/d/1mWPWwLNJfGN-IgMShFgdmuV9L6P5YRk6cJCu8yLS_gM/View" className="underline" target="_blank" rel="noopener noreferrer">Making JoJo Fights JoJo EX</a> + <a href="https://stand-stand.tumblr.com/" className="underline" target="_blank" rel="noopener noreferrer">Stand-Stand</a></li>
+        <li><a href="https://www.reddit.com/r/TabletopCrusaders/" className="underline" target="_blank" rel="noopener noreferrer">r/TabletopCrusaders</a> + <a href="https://www.reddit.com/r/StardustCrusaders/comments/44emrn/jojos_bizarre_loteria_13/czpttvg/?context=3" className="underline" target="_blank" rel="noopener noreferrer">SB's Design Analysis </a></li>
       </ul>
       </section>
       </div>
@@ -186,7 +187,8 @@ export default function Resources() {
       <p>
         Created by Gibbous
         Based on the Bizarre Adventures D10/D100 systems and Wushu
-        Special thanks to my playtesting group and /r/TabletopCrusaders
+        <br />
+        <I>"Special thanks to my playtesting group and /r/TabletopCrusaders"</I>
       </p>
       </div>
     </main>

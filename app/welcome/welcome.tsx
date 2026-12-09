@@ -52,9 +52,9 @@ export function Welcome() {
               Certain non-Stand Users may be able to see or hurt Stands, by Narrator decision.
             </p>
             <p>
-              For the detailed rules on Stands, <a href="https://mangadex.org/chapter/24555/2" className="underline text-link-blue">read this chapter</a>.
+              For the detailed rules on Stands, <a href="https://mangadex.org/chapter/24555/2" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">read this chapter</a>.
               Text is read from right to left, as opposed to a typical book&apos;s left to right.
-              The television adaptation can be viewed on Crunchyroll <a href="http://www.crunchyroll.com/jojos-bizarre-adventure" className="underline text-link-blue">here</a>, or pirated on nyaa.si
+              The television adaptation can be viewed on Crunchyroll <a href="http://www.crunchyroll.com/jojos-bizarre-adventure" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>, or pirated on nyaa.si
             </p>
           </div>
           <h3 className="w-full text-gr-h2">Needed Materials</h3>
@@ -64,13 +64,13 @@ export function Welcome() {
               <br />
               A <span className="underline">pencil + paper</span> to write down stats and make maps.
               <br />
-              Alternatively, a paid account on <a href="https://roll20.net/" className="underline text-link-blue">Roll20</a> or <a href="https://foundryvtt.com/" className="underline text-link-blue">Foundry VTT</a> for online play.
+              Alternatively, a paid account on <a href="https://roll20.net/" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Roll20</a> or <a href="https://foundryvtt.com/" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Foundry VTT</a> for online play.
             </p>
             <p>
-              BAD6 <a href="https://discordapp.com/invite/2QVASDt" className="underline text-link-blue">Discord</a> now operational.
+              BAD6 <a href="https://discordapp.com/invite/2QVASDt" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Discord</a> now operational.
               <br />
-              Changelog <a href="https://docs.google.com/document/d/17T32edqs6SqHV7KYUpTuskYgDnnvjfjzvmJ_PGfKvUQ/view" className="underline text-link-blue">here</a>,
-              and v.0.75b can be found <a href="https://docs.google.com/document/d/1SfNOul18JrU_dAcTkiIVmvdY3tsSowobP-KP9EiIers/view" className="underline text-link-blue">here</a>.
+              Changelog <a href="https://docs.google.com/document/d/17T32edqs6SqHV7KYUpTuskYgDnnvjfjzvmJ_PGfKvUQ/view" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>,
+              and v.0.75b can be found <a href="https://docs.google.com/document/d/1SfNOul18JrU_dAcTkiIVmvdY3tsSowobP-KP9EiIers/view" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>.
               <br />
               Roll20 & Foundry content can be found in Additional Links.
             </p>
