@@ -306,7 +306,7 @@ export default function CharacterCreation() {
         <br />
         If a <U>Learning Burn</U> is <I>permanent</I>, add Advantages = Ranks Burnt to its Intro Scene.
       </p>
-      <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Luck Burn</h4>
+      <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal underline text-xl">Luck Burn</h4>
       <p className="mb-0!">
         <B>Feint</B> (-<B>1</B> Temp) - <B>Edit</B> your Action/Reaction <I>after</I> <U>hearing the enemy&apos;s</U>, <U>pre-roll</U>.
         <br />
@@ -332,7 +332,7 @@ export default function CharacterCreation() {
         <br />
         <I>See prior section on <Link to="/mechanics#gambits" className="text-link-blue underline">Gambits</Link> for more details.</I>
       </p>
-      <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Learning Burn</h4>
+      <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal underline text-xl">Learning Burn</h4>
       <p className="mb-0!">
         <B>Loophole</B> (-<B>1</B> Perm) - Unlocks a new <B>aspect</B> of the main Ability, adding a <U>new line</U>.
         <br />
@@ -391,7 +391,7 @@ export default function CharacterCreation() {
         They typically cost <B>1 - 3</B> points.
       </p>
       <div className="mt-4">
-        <h4 className="mb-0! text-right italic underline text-lg">Property Costs</h4>
+        <h4 className="mb-0! text-right underline text-xl">Property Costs</h4>
         <p className="mb-0! text-right"><B>1 Point</B> - An unrelated gift or attribute.
         <br />
         <I>e.g. Highway Star&apos;s scent tracking, Dark Blue Moon&apos;s swimming.</I>
@@ -450,7 +450,7 @@ export default function CharacterCreation() {
         </p>
         <div className="clear-both" />
       </div>
-      <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Ability Costs</h4>
+      <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal underline text-xl">Ability Costs</h4>
       <ul className="mb-0! pl-0!">
         <li>
           <B>&lt;0 Points</B> - Massive trade-off, unviable in most situations.
@@ -504,7 +504,7 @@ export default function CharacterCreation() {
       </p>
       <ul>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Natural</U> 👊</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Natural</IU> 👊</h4>
           <p className="mb-0! text-center">
             A standard Stand type, with a majorly <B>human or animal</B> physiology with limbs.
             <br />
@@ -512,7 +512,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Artificial</IU> 👾</h4>
           <p className="mb-0! text-center">
             As opposed to Natural, these Stands have a more <B>abstract or mechanical body</B>.
             <br />
@@ -520,7 +520,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Object</IU> 🎁</h4>
           <p className="mb-0! text-center">
             <B>Tools</B> with the Ability tied to them, which can be <I>summoned & withdrawn</I> at will.
             <br />
@@ -530,7 +530,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Bound</IU> 🔗</h4>
           <p className="mb-0! text-center">
             A Stand Ability that <B>assimilates</B> itself into another physical, tangible thing at will.
             <br />
@@ -541,7 +541,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Wearable</IU> 🥽</h4>
           <p className="mb-0! text-center">
             Stands <B>worn</B> by the User, often as a suit or accessory. 
             <br />
@@ -552,7 +552,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
+          <h4  className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Swarm</IU> 🦠</h4>
           <p className="mb-0! text-center"  >
             Cost: <B>1 Stand Point</B>
             <br />
@@ -566,7 +566,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
+          <h4  className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Integrated</IU> ⚙️</h4>
           <p className="mb-0! text-center">
             Adds: <B>+2 Stand Points</B>
             <br />
@@ -578,7 +578,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Automatic</IU> 📡</h4>
           <p className="mb-0! text-center">
             Cost: <B>Loss of control</B>
             <br />
@@ -594,7 +594,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Detached</IU> 🔕</h4>
           <p className="mb-0! text-center">
             Cost: <B>Stand desync</B>
             <br />
@@ -612,7 +612,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Independent</IU> 👺</h4>
           <p className="mb-0! text-center">
             Cost: <B>Learning Costs Double (2/4/6/8/10)</B>
             <br />
@@ -628,7 +628,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Act</IU> 🎭 </h4>
           <p className="mb-0! text-center">
             Cost: <B>Minimum Learning B, Lower Point Pools</B>
             <br />
@@ -668,7 +668,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Other</IU> 💡</h4>
           <p className="mb-0! text-center">
             Cost: <B>Variable</B>
             <br />
@@ -699,7 +699,7 @@ export default function CharacterCreation() {
       <h3 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative User Types</h3>
       <ul>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Freak</U> 😛</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Freak</IU> 😛</h4>
         <p className="mb-0! text-center">
           Cost: <B>1-3 User</B>
           <br />
@@ -709,7 +709,7 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal  text-lg text-center"><U>Ghost</U> 👻</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Ghost</IU> 👻</h4>
         <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
@@ -729,7 +729,7 @@ export default function CharacterCreation() {
         </ol>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Alien</U> 🛸</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Alien</IU> 🛸</h4>
         <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
@@ -744,7 +744,7 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Rock Human</U> 🗿</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Rock Human</IU> 🗿</h4>
         <p className="mb-0! text-center">
           Cost: <B>1 User</B>
           <br />
@@ -761,7 +761,7 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Pillar Man</U> 🕺</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Pillar Man</IU> 🕺</h4>
         <p className="mb-0! text-center">
           Cost: <B>4 User/4 Stand, Vampire, GM Approval Required</B>
           <br />
@@ -782,7 +782,7 @@ export default function CharacterCreation() {
       </li>
       </ul>
       <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Power sources</h3>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-xl text-center"><U>Hamon Warrior</U> 🌊</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Hamon Warrior</IU> 🌊</h4>
       <p>
         An ancient breathing technique, Hamon is drawn from the User's vital energy. 
         A Hamon User must maintain a consistent rhythm of breathing to use Hamon.
@@ -828,7 +828,7 @@ export default function CharacterCreation() {
           <li><B>Learning</B> = <B>Lung capacity</B>. Temporarily burnt when the Basic Abilities are used.</li>
         </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U> 🧛</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Vampire</IU> 🧛</h4>
       <p>
         A former human who came in contact with a <U>Stone Mask</U>, and rejected their humanity.
         Through <I>brain acupuncture</I>, these people have unlocked their <BI>inner potential</BI>.
@@ -871,7 +871,7 @@ export default function CharacterCreation() {
           <li><B>Learning</B> = <B>Vampiric essence</B>. Temporarily burnt for Basic Abilities.</li>
         </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin Master</U> 💫</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Spin Master</IU> 💫</h4>
       <p>
         Spin is drawn from the User's <U>life energy</U> as a battery, much like Hamon.
         However, <U>certain objects</U> infused with Spin can <I>maintain</I> the charge indefinitely.
@@ -915,7 +915,7 @@ export default function CharacterCreation() {
           <li><B>Learning</B> = <B>Vision</B>. Both temporarily and permanently burnt.</li>
         </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U> ☣️</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Armed Phenomenon</IU> ☣️</h4>
       <p>
         A lifeform infected with a <U>Parasite</U>, gaining power in exchange for a <BI>doomed future</BI>.
         <h5 className="underline italic text-lg">Basic Abilities</h5>
@@ -962,7 +962,7 @@ export default function CharacterCreation() {
           <li><B>Learning</B> = The parasite's <B>adaptability</B>. Burnt for instant regeneration and adaptation.</li>
         </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U> 🤖</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Cyborg</IU> 🤖</h4>
       <p>
         A mechanized being, surpassing their limits with the power of science.
         <h5 className="underline italic text-lg">Special Ability - Upgrades</h5>
@@ -999,7 +999,7 @@ export default function CharacterCreation() {
       <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
       <ul>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon</U></h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Hamon</IU></h4>
           <p>Range sets the <B>limits</B> of the Hamon Warrior's <U>conduction</U>.
             This affects what mediums can <IU>hold a charge</IU> of their Hamon, not just stop or pass.
             Matter <B>above Rank C</B> also requires a specialized <B>Overdrive</B> to be used as a medium.
@@ -1016,7 +1016,7 @@ export default function CharacterCreation() {
           </ul>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U></h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Vampire</IU></h4>
           <p>Each rank in Range <B>adds one organ system</B> the Vampire <U>controls</U> beyond Circulatory.
             A vampire must have control of each section that involves their Function(s).
             The <U>optional organ systems</U> are; 
@@ -1041,7 +1041,7 @@ export default function CharacterCreation() {
         </li>
         <B><U>Doubled for Pillar Men</U> (0/2/4/6/8/Infinite)</B>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin</U></h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Spin</IU></h4>
           <p>
             Range determines what level of <B>resistance</B> the Device will <U>maintain perpetual energy</U>.
             Against forces above its rank, it'll <I>succumb to entropy</I> alone, needing <IU>sustained</IU> Spin.
@@ -1063,7 +1063,7 @@ export default function CharacterCreation() {
           </ul>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U></h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Armed Phenomenon</IU></h4>
           <p>
             Range ranks add to the <B>sapience</B> of the Parasite, deciding how high a <U>Point Buy</U> it gets.
             It can be divided among the Parasite's User Stats as desired.
@@ -1081,7 +1081,7 @@ export default function CharacterCreation() {
           </ul>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U></h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Cyborg</IU></h4>
           <p>
             Determines the <B>sophistication</B> of the Cyborg's mechanical frame.
             This is the <U>point value</U> any given <U>Experimental Upgrade</U> can start at.
