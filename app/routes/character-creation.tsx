@@ -509,7 +509,7 @@ export default function CharacterCreation() {
       <p className="mb-0! text-center">
         Stands fall into a mix of these <U>archetypes</U>.
       </p>
-      <ul>
+      <ul className="pl-0!">
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Natural</IU> 👊</h4>
           <p className="mb-0! text-center">
@@ -704,7 +704,7 @@ export default function CharacterCreation() {
         Alternative Sources are <BI>Hamon, Vampire, Spin, Armed Phenomenon, & Cyborg.</BI>
       </p>
       <h3 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative User Types</h3>
-      <ul>
+      <ul className="pl-0!">
       <li>
         <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Freak</IU> 😛</h4>
         <p className="mb-0! text-center">
