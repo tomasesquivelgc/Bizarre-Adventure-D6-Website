@@ -709,7 +709,7 @@ export default function CharacterCreation() {
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Ghost</U> 👻</h4>
+        <h4 className="mt-5 scroll-mt-24 font-normal  text-lg text-center"><U>Ghost</U> 👻</h4>
         <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
@@ -781,8 +781,8 @@ export default function CharacterCreation() {
         </p>
       </li>
       </ul>
-      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Power sourcegts</h3>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon Warrior</U> 🌊</h4>
+      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Power sources</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal italic text-xl text-center"><U>Hamon Warrior</U> 🌊</h4>
       <p>
         An ancient breathing technique, Hamon is drawn from the User's vital energy. 
         A Hamon User must maintain a consistent rhythm of breathing to use Hamon.
@@ -819,18 +819,14 @@ export default function CharacterCreation() {
         <br />
         <h5 className="underline italic text-lg">Stats</h5>
         Stats are the <U>vigor</U> of a User's Hamon & Overdrive, applied directly to them.
-        <br />
-        <B>Power</B> =The <B>potency</B> of Hamon, User's <U>strength</U>.
-        <br />
-        <B>Speed</B> = The <B>responsiveness</B> of Hamon's effects, User's <U>agility</U>.
-        <br />
-        <B>Precision</B> =The <B>exactness</B> of Hamon's output variation, User's <U>control</U>.
-        <br />
-        <B>Durability</B> = The <B>hardness</B> given to infused objects, User's <U>defense</U>.
-        <br />
-        <B>Range</B> = The <B>conduction</B> of the Hamon, from flesh-only to steel bars to the intangible.
-        <br />
-        <B>Learning</B> = <B>Lung capacity</B>. Temporarily burnt when the Basic Abilities are used.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>potency</B> of Hamon, User's <U>strength</U>.</li>
+          <li><B>Speed</B> = The <B>responsiveness</B> of Hamon's effects, User's <U>agility</U>.</li>
+          <li><B>Precision</B> = The <B>exactness</B> of Hamon's output variation, User's <U>control</U>.</li>
+          <li><B>Durability</B> = The <B>hardness</B> given to infused objects, User's <U>defense</U>.</li>
+          <li><B>Range</B> = The <B>conduction</B> of the Hamon, from flesh-only to steel bars to the intangible.</li>
+          <li><B>Learning</B> = <B>Lung capacity</B>. Temporarily burnt when the Basic Abilities are used.</li>
+        </ul>
       </p>
       <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U> 🧛</h4>
       <p>
@@ -838,279 +834,266 @@ export default function CharacterCreation() {
         Through <I>brain acupuncture</I>, these people have unlocked their <BI>inner potential</BI>.
         <br />
         <br />
-        <span className="underline italic text-lg">Basic Abilities</span>
-        <BU>Inhuman Body</BU> - Vampiric minds are enhanced to allow extreme self-manipulation.
-        The versatility of this ability depends on the bodily systems added via the Range rank.
-        Common uses include vein control, Space Ripper Stingy Eyes, and reattaching limbs.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Inhuman Body</BU> - Vampiric minds are enhanced to allow extreme <B>self-manipulation</B>.
+        The versatility of this ability depends on the bodily systems added via the <I>Range</I> rank.
+        Common uses include <I>vein control</I>, <I>Space Ripper Stingy Eyes</I>, and <I>reattaching limbs</I>.
         <br />
         <br />
-        <BU>Zombification</BU> (-X Temp) - Vampires can turn a Retired lifeform into a Zombie.
-        Zombies have a Point Pool equal to (Ranks Burnt * 4), and Retire at 0.
-        Zombies have a None rank in Learning, only gaining ranks when using Blood Sucking.
+        <BU>Blood Sucking</BU> (<B>+1/2/3</B> Temp) - Inject veins into a victim, gaining <I>vampiric essence</I>.
+        This is the <B>only</B> way Vampires regain Temp Learning, it does <U>not</U> reset automatically.
+        Ranks gained depend on the level of harm. <B>1 = Injury, 2 = Lethal, 3 = Mass Casualty</B>.
+        <br />
+        <br />
+        <BU>Regeneration</BU> (<B>-2</B> Temp) - <U>Fully remove</U> an applicable Hit as an <IU>Action</IU>.
+        Hamon/Sun Hits are <BU>permanent</BU>, only healed with <B>massive</B> amounts of blood.
+        <br />
+        <br />
+        <BU>Zombification</BU> (-X Temp) - Vampires can turn a Retired lifeform into a <BU>Zombie</BU>.
+        Zombies have a Point Pool equal to <B>(Ranks Burnt * 4)</B>, and Retire at <B>0</B>.
+        Zombies have a <B>None</B> rank in <IU>Learning</IU>, only gaining ranks when using <U>Blood Sucking</U>.
         These ranks must be used during the act of feeding, or they are lost.
         <br />
         <br />
-        <span className="underline italic text-lg">Special Ability - Functions</span>
-        Functions are a superhuman bodily process, deforming natural biology for gimmicks.
-        e.g. Dio's Flesh Buds & Freezing, Nukesaku's Dual Faces, Wired Beck's Body Hair
+        <h5 className="underline italic text-lg">Special Ability - Functions</h5>
+        <BU>Functions</BU> are a <I>superhuman</I> bodily process, deforming <BI>natural biology</BI> for gimmicks.
+        <I>e.g. Dio's Flesh Buds & Freezing, Nukesaku's Dual Faces, Wired Beck's Body Hair</I>
         <br />
         <br />
-        <span className="underline italic text-lg">Stats</span>
-        The enhanced flesh of the Vampire. Stats apply directly to themselves, as with Hamon.
-        Power = The strength of the vampire.
-        Speed = The reflexes of the vampire.
-        Durability = The resilience of the vampire.
-        Precision = The senses of the vampire.
-        Range = The bodily control of the vampire, number of systems in voluntary command.
-        Learning = Vampiric essence. Temporarily burnt for Basic Abilities.
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>enhanced flesh</U> of the Vampire. Stats apply directly to themselves, as with Hamon.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>strength</B> of the vampire.</li>
+          <li><B>Speed</B> = The <B>reflexes</B> of the vampire.</li>
+          <li><B>Durability</B> = The <B>resilience</B> of the vampire.</li>
+          <li><B>Precision</B> = The <B>senses</B> of the vampire.</li>
+          <li><B>Range</B> = The <B>bodily control</B> of the vampire, number of systems in voluntary command.</li>
+          <li><B>Learning</B> = <B>Vampiric essence</B>. Temporarily burnt for Basic Abilities.</li>
+        </ul>
       </p>
       <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin Master</U> 💫</h4>
       <p>
-        Spin is drawn from the User's life energy as a battery, much like Hamon.
-        However, certain objects infused with Spin can maintain the charge indefinitely.
-        Unlike Hamon's vibration and wavelength, Spin controls rotation and kinetic energy. 
+        Spin is drawn from the User's <U>life energy</U> as a battery, much like Hamon.
+        However, <U>certain objects</U> infused with Spin can <I>maintain</I> the charge indefinitely.
+        Unlike Hamon's vibration and wavelength, Spin controls <B>rotation</B> and <B>kinetic energy</B>.
+        <h5 className="underline italic text-lg">Special Ability - Devices</h5>
+        <BU>Devices</BU> are the <U>tool</U> that the Spin Master relies on, without any Learning costs.
+        Devices are specifically <I>tailored</I> to certain uses of the spin to create an <B>Effect</B>.
         <br />
         <br />
-        <span className="underline italic text-lg">Special Ability - Devices</span>
-        Devices are the tool that the Spin Master relies on, without any Learning costs.
-        Devices are specifically tailored to certain uses of the spin to create an Effect.
-
-        The Device's Effect is an Ability based on physics or pseudoscience.
-        The canon example of a Device's Effect is Wrecking Ball's Sinistral Ataxia.
-
+        The Device's <B>Effect</B> is an Ability based on <BI>physics</BI> or <BI>pseudoscience</BI>.
+        The canon example of a Device's Effect is Wrecking Ball's <I>Sinistral Ataxia</I>.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Rotation</BU> (<B>-1</B> Temp) - Infusing Spin into <I>non-Device, improvised mediums</I>.
+        Stats besides Learning <IU>differ</IU> depending on the medium's properties.
+        Devices the User didn't make can be used, <U>if they know how it works</U> (cost still applies).
         <br />
         <br />
-        <span className="underline italic text-lg">Basic Abilities</span>
-        <BU>Rotation</BU> (-1 Temp) - Infusing Spin into non-Device, improvised mediums.
-        Stats besides Learning differ depending on the medium's properties.
-        Devices the User didn't make can be used, if they know how it works (cost still applies).
-        <br />
-        <br />
-        <BU>Kinetic Displacement</BU> (-1 Temp) - Shifts kinetic force from one area to another.
+        <BU>Kinetic Displacement</BU> (<B>-1</B> Temp) - Shifts kinetic force from one area to another.
         For example, punch a wall to hit the person behind it, or shift an injury's location.
         <br />
         <br />
-        <BU>Golden Spin</BU> (-X Temp) - Devices harness a mathematical truth, hidden in nature.
-        If a replication of it is found, boost a non-Learning Stat equal to ranks burnt, up to A.
-        This boost lasts until the Device's energy or the focus being used are interrupted.
+        <BU>Golden Spin</BU> (<B>-X</B> Temp) - Devices harness a <B>mathematical truth</B>, hidden in nature.
+        If a <U>replication</U> of it is found, boost a non-Learning <U>Stat</U> equal to ranks burnt, <U>up to A</U>.
+        This boost lasts <B>until</B> the Device's energy or the focus being used are <IU>interrupted</IU>.
         <br />
         <br />
-        <BU>Super Spin</BU> (-X-1 Perm, min. 1) - The perfected form of that Device's Golden Spin.
-        It is a unique, complicated technique that allows the device to tap into infinity.
-        A discounted Permanent burn is made, but it is only usable during Super Spin.
+        <BU>Super Spin</BU> (<B>-X-1</B> Perm, min. 1) - The <B>perfected form</B> of that Device's Golden Spin.
+        It is a unique, complicated technique that allows the device to <B>tap into infinity</B>.
+        A discounted Permanent burn is made, but it is <U>only</U> usable during Super Spin.
         If used multiple times, a different Super Spin technique must be made for each variant.
         <br />
         <br />
-        <span className="underline italic text-lg">Stats</span>
-        Stats (except Learning) are tied to the Device or improvised medium, not the User.
-        <br />
-        <B>Power</B> = The Device's mass and destructiveness.
-        <br />
-        <B>Speed</B> = The Device's travel time and velocity.
-        <br />
-        <B>Durability</B> = The Device's sturdiness and level of craftsmanship.
-        <br />
-        <B>Precision</B> = The Device's maneuverability and control.
-        <br />
-        <B>Range</B> = The Device's inertia and ability to maintain Spin in unfavorable conditions.
-        <br />
-        <B>Learning</B> = Vision. Both temporarily and permanently burnt. 
+        <h5 className="underline italic text-lg">Stats</h5>
+        Stats (except Learning) are tied to the <BU>Device</BU> or <BU>improvised medium</BU>, not the User.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The Device's <B>mass</B> and destructiveness.</li>
+          <li><B>Speed</B> = The Device's travel time and <B>velocity</B>.</li>
+          <li><B>Durability</B> = The Device's <B>sturdiness</B> and level of craftsmanship.</li>
+          <li><B>Precision</B> = The Device's <B>maneuverability</B> and control.</li>
+          <li><B>Range</B> = The Device's <B>inertia</B> and ability to maintain Spin in unfavorable conditions.</li>
+          <li><B>Learning</B> = <B>Vision</B>. Both temporarily and permanently burnt.</li>
+        </ul>
       </p>
       <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U> ☣️</h4>
       <p>
-        A lifeform infected with a Parasite, gaining power in exchange for a doomed future.
+        A lifeform infected with a <U>Parasite</U>, gaining power in exchange for a <BI>doomed future</BI>.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Sentient Parasite</BU> (<B>-1</B> Temp) - More than just a weapon, they have a <I>mind of their own</I>.
+        The Parasite gains User Stats (excluding Luck) with a pool of <B>(Range Ranks * 3)</B>
+        A host can use the Parasite's <U>Stats</U> <I>without</I> Learning burn, but loses control doing so.
         <br />
         <br />
-        <span className="underline italic text-lg">Basic Abilities</span>
-
-        <BU>Sentient Parasite</BU> (-1 Temp) - More than just a weapon, they have a mind of their own.
-        The Parasite gains User Stats (excluding Luck) with a pool of (Range Ranks * 3)
-        A host can use the Parasite's Stats without Learning burn, but loses control doing so.
+        <BU>Instant Regeneration</BU> (<B>-3</B> Temp) - One applicable Hit is <U>instantly healed</U>, not an Action.
+        Armed Phenomenon still Retire at 0, but can <I>only</I> die by fire or Hamon, and only at -2.
+        Parasite death or extraction <B>will</B> kill the Host as well, without exception.
         <br />
         <br />
-        <BU>Instant Regeneration</BU> (-3 Temp) - One applicable Hit is instantly healed, not an Action.
-        Armed Phenomenon still Retire at 0, but can only die by fire or Hamon, and only at -2.
-        Parasite death or extraction will kill the Host as well, without exception.
+        <h5 className="underline italic text-lg">Special Ability - Phenomena</h5>
+        A <BU>Phenomenon</BU> is similar to a vampiric Function, biologically based powers.
+        Each Phenomenon is added at a specific <B>Stage</B>, which advances with time or plot.
+        All Phenomena/Properties are <U>bought in advance at half cost</U> during character creation.
+        If the sum is odd, <U>round up</U> for the final cost. <I>e.g. (2 + 3 + 6) = <B>11</B>, 11/2 = 5.5, <B>6 Points</B></I>
         <br />
         <br />
-        <span className="underline italic text-lg">Special Ability - Phenomena</span>
-        A Phenomenon is similar to a vampiric Function, biologically based powers.
-        Each Phenomenon is added at a specific Stage, which advances with time or plot.
-        All Phenomena/Properties are bought in advance at half cost during character creation.
-        If the sum is odd, round up for the final cost. (e.g. (2 + 3 + 6) = 11, 11/2 = 5.5, 6 Points)
+        <BU>Stage 1</BU> - The Parasite <U>awakens</U>. The Host <I>unlocks</I> Phenomenon #1, but appears normal.
         <br />
         <br />
-        <BU>Stage 1</BU> - The Parasite awakens. The Host unlocks Phenomenon #1, but appears normal.
+        <BU>Stage 2</BU> - The Parasite <U>matures</U>. Phenomenon #2 is added, and a <B>Morph</B> form is made.
+        This transformation improves The Host's body and stats, but also <B>possesses</B> them.
+        A condition is needed to <U>activate</U> the Morph, to use all post-Stage 1 Phenomena/Stats.
+        The canon example of a <U>Morph Property</U> is Ikuro's <I>Armored Body</I>.
         <br />
         <br />
-        <BU>Stage 2</BU> - The Parasite matures. Phenomenon #2 is added, and a Morph form is made.
-        This transformation improves The Host's body and stats, but also possesses them.
-        A condition is needed to activate the Morph, to use all post-Stage 1 Phenomena/Stats.
-        The canon example of a Morph Property is Ikuro's Armored Body.
+        <BU>Stage 3</BU> - The Parasite & Host <U>merge</U>. The Morph is now <I>permanent</I>, no on/off switch.
+        Phenomenon #3 emerges. The Host is <B>synchronized</B> and <IU>Sentient Parasite</IU> has no cost.
         <br />
         <br />
-        <BU>Stage 3</BU> - The Parasite & Host merge. The Morph is now permanent, no on/off switch.
-        Phenomenon #3 emerges. The Host is synchronized and Sentient Parasite has no cost.
-        <br />
-        <br />
-        <BU>Stage 4</BU> - The Parasite is at critical level. It will soon reproduce, and The Host will die.
-        What happens during this depends on the Parasite's species, and is unknown.
-        <br />
-        <br />
-        <span className="underline italic text-lg">Stats</span>
-        The enhanced form of the Host. The first four stats are only accessible when morphed.
-        <br />
-        <B>Power</B> = The Host's strength when transformed.
-        <br />
-        <B>Speed</B> = The Host's agility when transformed.
-        <br />
-        <B>Durability</B> = The Host's endurance when transformed.
-        <br />
-        <B>Precision</B> = The Host's accuracy when transformed.
-        <br />
-        <B>Range</B> = The parasite's evolution. Used for their point buy.
-        <br />
-        <B>Learning</B> = The parasite's adaptability. Burnt for instant regeneration and adaptation.
+        <BU>Stage 4</BU> - The Parasite is at <U>critical level</U>. It will soon reproduce, and The Host <B>will die</B>.
+        What happens during this depends on the Parasite's species, and is <U>unknown</U>.
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>enhanced form</U> of the Host. The first four stats are only accessible when <U>morphed</U>.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The Host's <B>strength</B> when transformed.</li>
+          <li><B>Speed</B> = The Host's <B>agility</B> when transformed.</li>
+          <li><B>Durability</B> = The Host's <B>endurance</B> when transformed.</li>
+          <li><B>Precision</B> = The Host's <B>accuracy</B> when transformed.</li>
+          <li><B>Range</B> = The parasite's <B>evolution</B>. Used for their point buy.</li>
+          <li><B>Learning</B> = The parasite's <B>adaptability</B>. Burnt for instant regeneration and adaptation.</li>
+        </ul>
       </p>
       <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U> 🤖</h4>
       <p>
         A mechanized being, surpassing their limits with the power of science.
+        <h5 className="underline italic text-lg">Special Ability - Upgrades</h5>
+        An <BU>Upgrade</BU> is an enhancement, adding a <B>tool</B> or <B>property</B> to the Cyborg frame.
+        A Cyborg starts with <U>two</U> Base Upgrades, each worth up to <B>3</B> Points.
+        Cyborgs can have up to <U>five</U> total Upgrades, including Experimental Upgrades.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Experiment</BU> (<B>-3</B> Temp) <B>Permanently add</B> a new <U>Upgrade</U> to the Cyborg's arsenal.
+        The <I>maximum extent</I> of an Experimental Upgrade is decided by the Cyborg's Range.
+        <U>Retirement</U> will permanently <B>break</B> one Experimental Upgrade of the Cyborg's choice.
+        <U>Death</U> will <B>break</B> all Experimental Upgrades, but not Base Upgrades.
         <br />
         <br />
-        <span className="underline italic text-lg">Special Ability - Upgrades</span>
-        An Upgrade is an enhancement, adding a tool or property to the Cyborg frame.
-        A Cyborg starts with two Base Upgrades, each worth up to 3 Points.
-        Cyborgs can have up to five total Upgrades, including Experimental Upgrades.
+        <BU>Tweak</BU> (<B>-2</B> Temp) - <B>Modify</B> an existing <IU>Upgrade</IU>, increasing its point value by <B>+1</B>.
+        <IU>Tweaks</IU> can be burnt twice at once, to increase point value by <B>+2</B>.
+        Any given Upgrade can have a maximum point value of <B>3</B>.
+        If an Upgrade is <I>already</I> at 3 points, <IU>Tweak</IU> can modify it into a <U>different</U> 3-point ability.
         <br />
         <br />
-        <span className="underline italic text-lg">Basic Abilities</span>
-        <BU>Experiment</BU> (-3 Temp) Permanently add a new Upgrade to the Cyborg's arsenal.
-        The maximum extent of an Experimental Upgrade is decided by the Cyborg's Range.
-        Retirement will permanently break one Experimental Upgrade of the Cyborg's choice.
-        Death will break all Experimental Upgrades, but not Base Upgrades.
-        <br />
-        <br />
-        <BU>Tweak</BU> (-2 Temp) - Modify an existing Upgrade, increasing its point value by +1.
-        Tweaks can be burnt twice at once, to increase point value by +2.
-        Any given Upgrade can have a maximum point value of 3.
-        If an Upgrade is already at 3 points, Tweak can modify it into a different 3-point ability.
-        <br />
-        <br />
-        <BU>Rebuild</BU> (-X Perm) - When a Cyborg dies, they can be restored better than ever.
-        For each permanent rank spent, add one Experiment or two Tweaks.
-        For each rank spent past the first, gain one point to increase a non-Learning Stat. 
-        <br />
-        <br />
-        <span className="underline italic text-lg">Stats</span>
-        The improved prowess of the Cyborg. Applied directly to the User's mechanical body.
-        <br />
-        <B>Power</B> = The strength of the Cyborg frame.
-        <br />
-        <B>Speed</B> = The responsiveness of the Cyborg frame.
-        <br />
-        <B>Durability</B> = The reinforcement of the Cyborg frame.
-        <br />
-        <B>Precision</B> = The Cyborg frame's accuracy and senses.
-        <br />
-        <B>Range</B> = How advanced the Cyborg's Experimental Upgrades are.
-        <br />
-        <B>Learning</B> = Resources. How quickly a Cyborg can surpass their limits.
+        <BU>Rebuild</BU> (<B>-X</B> Perm) - When a Cyborg <U>dies</U>, they can be <B>restored</B> better than ever.
+        For each permanent rank spent, add one <BU>Experiment</BU> or two <BU>Tweaks</BU>.
+        For each rank spent <I>past the first</I>, gain <B>one point</B> to increase a non-Learning Stat.
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>improved prowess</U> of the Cyborg. Applied directly to the User's mechanical body.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>strength</B> of the Cyborg frame.</li>
+          <li><B>Speed</B> = The <B>reflexes</B> of the Cyborg frame.</li>
+          <li><B>Durability</B> = The <B>reinforcement</B> of the Cyborg frame.</li>
+          <li><B>Precision</B> = The Cyborg frame's <B>accuracy</B> and <B>senses</B>.</li>
+          <li><B>Range</B> = How <B>advanced</B> the Cyborg's Experimental Upgrades are.</li>
+          <li><B>Learning</B> = <B>Resources</B>. How quickly a Cyborg can <B>surpass their limits.</B></li>
+        </ul>
       </p>
       <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
       <ul>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon</U></h4>
-          <p>Range sets the limits of the Hamon Warrior's conduction.
-            This affects what mediums can hold a charge of their Hamon, not just stop or pass.
-            Matter above Rank C also requires a specialized Overdrive to be used as a medium.
+          <p>Range sets the <B>limits</B> of the Hamon Warrior's <U>conduction</U>.
+            This affects what mediums can <IU>hold a charge</IU> of their Hamon, not just stop or pass.
+            Matter <B>above Rank C</B> also requires a specialized <B>Overdrive</B> to be used as a medium.
             Regular Hamon cannot interact with B/A/∞ Ranked materials.
           </p>
           <ul>
-            <li>Ø: Self only</li>
-            <li>E: Organic matter (Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</li>
-            <li>D: Conductive/liquid matter (Carbon, wires, water, gas, McDonald's "meat")</li>
-            <li>C: Inorganic/solid matter (Stone, glass, steel, paper)</li>
-            <li>B: Abstract matter (Light, sound, radio waves, plasma, data)</li>
-            <li>A: Esoteric matter (Dark matter, gravitons, Higgs-Boson, supercooled)</li>
-            <li>∞: Insulated or anti-organic materials (Rubber, lead, mustard gas, nuclear waste)</li>
+            <li><B>Ø</B>: Self only</li>
+            <li><B>E</B>: Organic matter <I>(Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</I></li>
+            <li><B>D</B>: Conductive/liquid matter <I>(Carbon, wires, water, gas, McDonald's "meat")</I></li>
+            <li><B>C</B>: Inorganic/solid matter <I>(Stone, glass, steel, paper)</I></li>
+            <li><B>B</B>: Abstract matter <I>(Light, sound, radio waves, plasma, data)</I></li>
+            <li><B>A</B>: Esoteric matter <I>(Dark matter, gravitons, Higgs-Boson, supercooled)</I></li>
+            <li><B>∞</B>: Insulated or anti-organic materials <I>(Rubber, lead, mustard gas, nuclear waste)</I></li>
           </ul>
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U></h4>
-          <p>Each rank in Range adds one organ system the Vampire controls beyond Circulatory.
+          <p>Each rank in Range <B>adds one organ system</B> the Vampire <U>controls</U> beyond Circulatory.
             A vampire must have control of each section that involves their Function(s).
-            The optional organ systems are; 
-            Muscular (voluntary & reflex)
-            Skeletal (bones & teeth)
-            Nervous (sensory & autonomic)
-            Immune (white blood cells & lymphatics)
-            Endocrine (various hormones)
-            Integumentary (skin, nails, hair, intracellular matrix)
-            Respiratory-Spinal (gas exchange & pH)
-            Digestive-Renal (food & fluid processing)
+            The <U>optional organ systems</U> are; 
+            <B>Muscular</B> <I>(voluntary & reflex)</I>
+            <B>Skeletal</B> <I>(bones & teeth)</I>
+            <B>Nervous</B> <I>(sensory & autonomic)</I>
+            <B>Immune</B> <I>(white blood cells & lymphatics)</I>
+            <B>Endocrine</B> <I>(various hormones)</I>
+            <B>Integumentary</B> <I>(skin, nails, hair, intracellular matrix)</I>
+            <B>Respiratory-Spinal</B> <I>(gas exchange & pH)</I>
+            <B>Digestive-Renal</B> <I>(food & fluid processing)</I>
             </p>
           <ul>
-            <li>Ø: No special bodily control</li>
-            <li>E: Circulatory System only</li>
-            <li>D: 1 Optional Systems total</li>
-            <li>C: 2 Optional Systems total</li>
-            <li>B: 3 Optional Systems total</li>
-            <li>A: 4 Optional Systems total</li>
-            <li>∞: Every single cell.</li>
+            <li><B>Ø</B>: No special bodily control</li>
+            <li><B>E</B>: Circulatory System only</li>
+            <li><B>D</B>: 1 Optional Systems total</li>
+            <li><B>C</B>: 2 Optional Systems total</li>
+            <li><B>B</B>: 3 Optional Systems total</li>
+            <li><B>A</B>: 4 Optional Systems total</li>
+            <li><B>∞</B>: Every single cell.</li>
           </ul>
         </li>
-        <p>Doubled for Pillar Men (0/2/4/6/8/Infinite)</p>
+        <B><U>Doubled for Pillar Men</U> (0/2/4/6/8/Infinite)</B>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin</U></h4>
-          <p>Range determines what level of resistance the Device will maintain perpetual energy.
-Against forces above its rank, it'll succumb to entropy alone, needing sustained Spin.
-As a non-Learning Stat, Golden Spin can be used to increase Range as well.
-
-This is separate from Power, which decides how much energy there is.
-High-power low-range Devices may smash like dynamite, but fizzle away on their own.
-Low-power high-range Devices could be a single needle escaping a black hole.
-
-</p>
+          <p>
+            Range determines what level of <B>resistance</B> the Device will <U>maintain perpetual energy</U>.
+            Against forces above its rank, it'll <I>succumb to entropy</I> alone, needing <IU>sustained</IU> Spin.
+            As a non-Learning Stat, Golden Spin can be used to increase Range as well.
+            <br />
+            <br />
+            This is <I>separate</I> from Power, which decides how much energy there is.
+            <U>High-power low-range</U> Devices may smash like dynamite, but fizzle away on their own.
+            <U>Low-power high-range</U> Devices could be a single needle escaping a black hole.
+          </p>
           <ul>
-            <li>Ø: Can only be self-maintained in a vacuum.</li>
-            <li>E: Benign barriers (normal atmospheric pressure, lunar pull, humidity)</li>
-            <li>D: External variables (Loud winds, small impacts, own weight)</li>
-            <li>C: Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</li>
-            <li>B: Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</li>
-            <li>A: Universal barriers (Event horizons, thermodynamics, fundamental forces)</li>
-            <li>∞: Metaphysical forces (Space, time, dimensions, fate)</li>
+            <li><B>Ø</B>: Can only be self-maintained in a vacuum.</li>
+            <li><B>E</B>: Benign barriers (normal atmospheric pressure, lunar pull, humidity)</li>
+            <li><B>D</B>: External variables (Loud winds, small impacts, own weight)</li>
+            <li><B>C</B>: Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</li>
+            <li><B>B</B>: Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</li>
+            <li><B>A</B>: Universal barriers (Event horizons, thermodynamics, fundamental forces)</li>
+            <li><B>∞</B>: Metaphysical forces (Space, time, dimensions, fate)</li>
           </ul>
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U></h4>
-          <p>Range ranks add to the sapience of the Parasite, deciding how high a Point Buy it gets.
-It can be divided among the Parasite's User Stats as desired.
-Higher Parasite stats may prove a detriment, as they increase its influence.
-It could also be a boon, covering the User's weak points or adding to their strengths.
-</p>
+          <p>
+            Range ranks add to the <B>sapience</B> of the Parasite, deciding how high a <U>Point Buy</U> it gets.
+            It can be divided among the Parasite's User Stats as desired.
+            Higher Parasite stats may prove a detriment, as they increase its <I>influence</I>.
+            It could also be a boon, covering the User's weak points or adding to their strengths.
+          </p>
           <ul>
-            <li>Ø: 0 Points - Germ-like</li>
-            <li>E: 3 Points - Low animal (Koala)</li>
-            <li>D: 6 Points - High animal (Crow)</li>
-            <li>C: 9 Points - Human (Dull)</li>
-            <li>B: 12 Points - Human (Average)</li>
-            <li>A: 15 Points - Human (Bright)</li>
-            <li>∞: 21 Points - Higher Being (add Pillar Man first-stat double roll)</li>
+            <li><B>Ø</B>: 0 Points - <I>Germ-like</I></li>
+            <li><B>E</B>: 3 Points - <I>Low animal</I> (Koala)</li>
+            <li><B>D</B>: 6 Points - <I>High animal</I> (Crow)</li>
+            <li><B>C</B>: 9 Points - <I>Human</I> (Dull)</li>
+            <li><B>B</B>: 12 Points - <I>Human</I> (Average)</li>
+            <li><B>A</B>: 15 Points - <I>Human</I> (Bright)</li>
+            <li><B>∞</B>: 21 Points - <I>Higher Being (add Pillar Man first-stat double roll)</I></li>
           </ul>
         </li>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U></h4>
-          <p>Determines the sophistication of the Cyborg's mechanical frame.
-This is the point value any given Experimental Upgrade can start at.
-</p>
+          <p>
+            Determines the <B>sophistication</B> of the Cyborg's mechanical frame.
+            This is the <U>point value</U> any given <U>Experimental Upgrade</U> can start at.
+          </p>
           <ul>
-            <li>Ø: Hack Job (&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</li>
-            <li>E: Junk (-1 Point, actively a detriment to the Cyborg.)</li>
-            <li>D: Bootleg (0 Points, has a major trade-off.)</li>
-            <li>C: Aftermarket (1 Point, serves a basic function well.)</li>
-            <li>B: State-Of-The-Art (2 Points, can do something normal technology can't.)</li>
-            <li>A: Black Market (3 Points, top of the line performance or versatility.)</li>
-            <li>∞: Bleeding Edge (4 Points. Upgrades can be worth up to 5 Points.)</li>
+            <li><B>Ø</B>: Hack Job (&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</li>
+            <li><B>E</B>: Junk (-1 Point, actively a detriment to the Cyborg.)</li>
+            <li><B>D</B>: Bootleg (0 Points, has a major trade-off.)</li>
+            <li><B>C</B>: Aftermarket (1 Point, serves a basic function well.)</li>
+            <li><B>B</B>: State-Of-The-Art (2 Points, can do something normal technology can't.)</li>
+            <li><B>A</B>: Black Market (3 Points, top of the line performance or versatility.)</li>
+            <li><B>∞</B>: Bleeding Edge (4 Points. Upgrades can be worth up to 5 Points.)</li>
           </ul>
         </li>
       </ul>
