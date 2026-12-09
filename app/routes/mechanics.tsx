@@ -1,10 +1,16 @@
 import type { Route } from "./+types/home";
 import { Link } from "react-router";
 import { OnThisPage } from "../components/OnThisPage";
+import { pageMeta } from "../seo";
 import { B, BI, BIU, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Mechanics - Bizarre Adventure" }];
+  return pageMeta({
+    title: "Mechanics | BAD6 JoJo Tabletop RPG",
+    description:
+      "Dice, actions, hits, and Stand combat rules for Bizarre Adventures D6 (BAD6), a JoJo's Bizarre Adventure tabletop RPG.",
+    path: "/mechanics",
+  });
 }
 
 const sections = [

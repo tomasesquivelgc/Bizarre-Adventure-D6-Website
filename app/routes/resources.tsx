@@ -1,8 +1,14 @@
 import type { Route } from "./+types/home";
+import { pageMeta } from "../seo";
 import { B, BI, BIU, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Resources - Bizarre Adventure" }];
+  return pageMeta({
+    title: "Resources | BAD6 JoJo Tabletop RPG",
+    description:
+      "Sheets, links, and reference material for Bizarre Adventures D6 (BAD6), a JoJo's Bizarre Adventure tabletop RPG.",
+    path: "/resources",
+  });
 }
 
 export default function Resources() {
