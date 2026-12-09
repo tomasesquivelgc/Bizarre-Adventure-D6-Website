@@ -1,10 +1,16 @@
 import type { Route } from "./+types/home";
 import { Link } from "react-router";
 import { OnThisPage } from "../components/OnThisPage";
+import { pageMeta } from "../seo";
 import { B, BI, BIU, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Character Creation - Bizarre Adventure" }];
+  return pageMeta({
+    title: "Character Creation | BAD6 JoJo RPG",
+    description:
+      "Create a Stand user in Bizarre Adventures D6 (BAD6): stats, ranks, properties, and abilities for a JoJo tabletop RPG.",
+    path: "/character-creation",
+  });
 }
 
 const sections = [

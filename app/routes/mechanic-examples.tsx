@@ -1,8 +1,14 @@
 import type { Route } from "./+types/mechanic-examples";
+import { pageMeta } from "../seo";
 import { B, BI, BU, I, IU, U } from "../components/Text";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Mechanic Examples - Bizarre Adventure" }];
+  return pageMeta({
+    title: "Mechanic Examples | BAD6 JoJo RPG",
+    description:
+      "Worked examples of BAD6 rolls, actions, and Stand abilities for this JoJo's Bizarre Adventure tabletop RPG.",
+    path: "/mechanic-examples",
+  });
 }
 
 export default function MechanicExamples() {
