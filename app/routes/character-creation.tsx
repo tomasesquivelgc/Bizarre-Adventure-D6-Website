@@ -23,13 +23,19 @@ const sections = [
   ["alternative-source-range-stats", "Alternative Source Range Stats"],
 ] as const;
 
+const rankTable =
+  "mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[4.75rem_1fr] max-md:[&>li_span:last-child]:col-start-2";
+
+const rankTableWide =
+  "mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(0,1fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0";
+
 export default function CharacterCreation() {
   return (
     <>
       <OnThisPage
         sections={sections}
         ariaLabel="Character creation sections"
-        className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:w-[11.25rem] lg:overflow-y-auto [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
+        className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:w-45 lg:overflow-y-auto [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
       />
       <main id="character-content" className="mx-auto md:w-gr-big bg-bg pb-16 leading-[1.7]">
         <div className="w-full bg-bg-brown px-10">
@@ -57,7 +63,7 @@ export default function CharacterCreation() {
         <br />
         Some settings <I>invert</I> them, using the large pool for Users and small pool for Stands.
       </p>
-      <h3 id="point-buy-tiers" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Point buy tiers</h3>
+      <h3 id="point-buy-tiers" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">Point buy tiers</h3>
       <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[minmax(7rem,0.7fr)_minmax(7rem,1fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[1fr_1fr]" aria-label="Point buy tiers">
         <li><span>Sad</span><strong>12 / 12</strong></li>
         <li><span>Minion</span><strong>15 / 18</strong></li>
@@ -69,7 +75,7 @@ export default function CharacterCreation() {
         <li><span>Fabulous</span><strong>24 / 32</strong></li>
         <li><span>Over Heaven</span><strong>26 / 40</strong></li>
       </ul>
-      <h3 id="bios" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Bios</h3>
+      <h3 id="bios" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">Bios</h3>
       <div>
         <img
           src="/character_creation/bios.webp"
@@ -88,15 +94,15 @@ export default function CharacterCreation() {
         </p>
         <div className="clear-both" />
       </div>
-      <h3 id="user-stats" className="mt-12 scroll-mt-24 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">User Stats</h3>
-      <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[2rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[2rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="User stat ranks">
+      <h3 id="user-stats" className="mt-12 scroll-mt-24 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">User Stats</h3>
+      <ul className={rankTable} aria-label="User stat ranks">
         <li><B>E</B><span><B>1</B>d6 · 1 point</span><span>Very weak, possibly handicapped.</span></li>
         <li><B>D</B><span><B>2</B>d6 · 2 points</span><span>Substandard, lacking in that area.</span></li>
         <li><B>C</B><span><B>3</B>d6 · 3 points</span><span>Healthy, but nothing spectacular.</span></li>
         <li><B>B</B><span><B>4</B>d6 · 4 points</span><span>Adept, and it shows.</span></li>
         <li><B>A</B><span><B>5</B>d6 · 5 points</span><span>Talented, in a league of their own.</span></li>
       </ul>
-      <ul className="list-none !grid-cols-1 !pl-0">
+      <ul className="list-none grid-cols-1! pl-0!">
         <li className="flex items-start gap-4">
           <img
             src="/character_creation/body.webp"
@@ -182,9 +188,9 @@ export default function CharacterCreation() {
           </span>
         </li>
       </ul>
-      <h3 id="stand-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10">Stand Stats</h3>
+      <h3 id="stand-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">Stand Stats</h3>
       <div>
-        <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[4.75rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="Stand stat ranks">
+        <ul className={rankTable} aria-label="Stand stat ranks">
           <li><B>E</B><span><B>1</B>d6 (1 point)</span><span>Depressingly low, could barely crush a soda can.</span></li>
           <li><B>D</B><span><B>2</B>d6 (2 points)</span><span>Okay, could carry a heavy load.</span></li>
           <li><B>C</B><span><B>3</B>d6 (3 points)</span><span>Average, able to do grave harm in the right scenario.</span></li>
@@ -195,7 +201,7 @@ export default function CharacterCreation() {
           <li><B>SPECIAL</B><span>(Variable)</span><span>Reserved for <B>deviations</B> that defy numerical measure or can shift. Represented as S (X), <B>X</B> being the Point Cost. <I>e.g. S (<B>3</B>) for a 3 Point cost.</I></span></li>
         </ul>
 
-        <ul className="list-none !grid-cols-1 !pl-0">
+        <ul className="list-none grid-cols-1! pl-0!">
           <li className="flex items-start gap-4">
             <img
               src="/character_creation/power.webp"
@@ -287,8 +293,8 @@ export default function CharacterCreation() {
           <B>Ø/E/D/C/B/A/∞</B> = <B>0/1/2/3/4/5/15</B> Ranks.
         </p>
       </div>
-      <h3 id="rank-burns" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Rank Burns</h3>
-      <p className="!mb-0">
+      <h3 id="rank-burns" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-gr-h2 font-medium underline max-md:mt-10">Rank Burns</h3>
+      <p className="mb-0!">
         The <U>Luck</U> & <U>Learning</U> Ranks are a consumable resource for boons.
         <br />
         <B>Luck</B> burns are usually <U>temporary</U>, restored after the session ends.
@@ -301,13 +307,13 @@ export default function CharacterCreation() {
         <br />
         Even after perma-burning from an <B>A</B> to a <B>Ø</B>, those 5 ranks still exist for temp burns.
       </p>
-      <p className="!mb-0 mt-5">
+      <p className="mb-0! mt-5">
         <B>Adapt</B> is exclusive to Stand-Users, all other Learning uses are <U>universal</U>.
         <br />
         If a <U>Learning Burn</U> is <I>permanent</I>, add Advantages = Ranks Burnt to its Intro Scene.
       </p>
-      <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Luck Burn</h4>
-      <p className="!mb-0">
+      <h4 id="luckBurn" className="mt-5 scroll-mt-24 font-normal underline text-xl">Luck Burn</h4>
+      <p className="mb-0!">
         <B>Feint</B> (-<B>1</B> Temp) - <B>Edit</B> your Action/Reaction <I>after</I> <U>hearing the enemy&apos;s</U>, <U>pre-roll</U>.
         <br />
         <I>Instead of going for the left hook, I&apos;ll read their block and trip instead…</I>
@@ -332,8 +338,8 @@ export default function CharacterCreation() {
         <br />
         <I>See prior section on <Link to="/mechanics#gambits" className="text-link-blue underline">Gambits</Link> for more details.</I>
       </p>
-      <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Learning Burn</h4>
-      <p className="!mb-0">
+      <h4 id="learningBurn" className="mt-5 scroll-mt-24 font-normal underline text-xl">Learning Burn</h4>
+      <p className="mb-0!">
         <B>Loophole</B> (-<B>1</B> Perm) - Unlocks a new <B>aspect</B> of the main Ability, adding a <U>new line</U>.
         <br />
         These are rules or clauses added to existing abilities, answering niche &quot;what-ifs&quot;.
@@ -356,34 +362,29 @@ export default function CharacterCreation() {
         <br />
         <I><U>Stand Users only.</U> An Adaptive Invention would cost 5 Temp instead of 3 Permanent.</I>
       </p>
-      <h3 id="range-learning-ranks" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Range/Learning Ranks</h3>
+      <h3 id="range-learning-ranks" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-gr-h2 font-medium underline max-md:mt-10">Range/Learning Ranks</h3>
       <div>
         <img
           src="/character_creation/range_learning_ranks.webp"
           alt="A stand stat radar chart marked with power, speed, range, durability, precision, and potential"
-          className="mx-auto mb-4 block w-40 border-3 border-black md:float-right md:mx-0 md:mb-2 md:ml-4 md:w-48"
+          className="mx-auto mb-4 block w-40 border-3 border-black lg:float-right lg:mx-0 lg:mb-2 lg:ml-4 lg:w-48"
         />
-        <p className="!mb-0">
-          <B>E</B>: 1 Rank ~ 2 Meters or below
-          <br />
-          <B>D</B>: 2 Ranks ~ 6M
-          <br />
-          <B>C</B>: 3 Ranks ~ 15 M
-          <br />
-          <B>B</B>: 4 Ranks ~ 45 M
-          <br />
-          <B>A</B>: 5 Ranks ~ 100 M or above
-          <br />
-          <B>Ø</B>: 0 Ranks ~ 0 M
-          <br />
-          <B>∞</B>: 15 Ranks/Infinite Ranks ~ No Maximum Range Limit
-          <br />
+        <ul className={`${rankTable} md:max-lg:[&>li]:grid-cols-[4.75rem_1fr]! md:max-lg:[&>li_span:last-child]:col-start-2!`} aria-label="Range and learning ranks">
+          <li><B>E</B><span>1 Rank</span><span>~ 2 Meters or below</span></li>
+          <li><B>D</B><span>2 Ranks</span><span>~ 6M</span></li>
+          <li><B>C</B><span>3 Ranks</span><span>~ 15 M</span></li>
+          <li><B>B</B><span>4 Ranks</span><span>~ 45 M</span></li>
+          <li><B>A</B><span>5 Ranks</span><span>~ 100 M or above</span></li>
+          <li><B>Ø</B><span>0 Ranks</span><span>~ 0 M</span></li>
+          <li><B>∞</B><span>15 Ranks/Infinite Ranks</span><span>~ No Maximum Range Limit</span></li>
+        </ul>
+        <p className="mb-0!">
           Tiles are 2 meters each. 10 meters = 5 Tiles, while Movement is ~8-12 Tiles.
         </p>
         <div className="clear-both" />
       </div>
-      <h3 id="properties" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Properties</h3>
-      <p className="!mb-0">
+      <h3 id="properties" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-gr-h2 font-medium underline max-md:mt-10">Properties</h3>
+      <p className="mb-0!">
         Some Stands have unique <B>physiologies</B> or <B>affinities</B>, neither ability nor type.
         <br />
         These <B>Properties</B> open the door to otherwise unrealistic actions.
@@ -391,7 +392,7 @@ export default function CharacterCreation() {
         They typically cost <B>1 - 3</B> points.
       </p>
       <div className="mt-4">
-        <h4 className="mb-0! text-right italic underline text-lg">Property Costs</h4>
+        <h4 className="mb-0! text-right underline text-xl">Property Costs</h4>
         <p className="mb-0! text-right"><B>1 Point</B> - An unrelated gift or attribute.
         <br />
         <I>e.g. Highway Star&apos;s scent tracking, Dark Blue Moon&apos;s swimming.</I>
@@ -404,14 +405,14 @@ export default function CharacterCreation() {
         <br />
         <I>e.g. Justice&apos;s fog form, Hierophant Green&apos;s barriers.</I></p>
       </div>
-      <h3 id="abilities" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Abilities</h3>
+      <h3 id="abilities" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-gr-h2 font-medium underline max-md:mt-10">Abilities</h3>
       <div>
         <img
           src="/character_creation/abilities.webp"
           alt="A cluster of stands, including a white-armored figure and a purple creature"
           className="mb-4 block w-full max-w-sm border-4 border-black lg:float-right lg:mb-3 lg:ml-4 lg:w-72 lg:max-w-none"
         />
-        <p className="!mb-0">
+        <p className="mb-0!">
           Stands have a unique <U>Ability</U>, which bends reality to its will.
           <br />
           An <U>ideal</U> Ability is esoteric, being very <U>versatile</U> <I>or</I> <U>hyperspecific</U>.
@@ -430,7 +431,7 @@ export default function CharacterCreation() {
           alt="A green-haired man kneeling in a forest beside a tiny house"
           className="mb-4 block w-44 border-3 border-green-800 lg:float-left lg:mb-3 lg:mr-4 lg:w-52"
         />
-        <p className="!mb-0">
+        <p className="mb-0!">
           <B>Pricing</B> is based on flexibility & power, which is up to Narrator discretion.
           <br />
           <U>Activation requirements</U>, <U>limits</U>, and <U>drawbacks</U> will <B>lower</B> an Ability&apos;s cost.
@@ -439,7 +440,7 @@ export default function CharacterCreation() {
           <br />
           Some Abilities/Properties are actively <B>detrimental</B>, <U>adding extra points</U> instead.
         </p>
-        <p className="!mb-0 mt-5">
+        <p className="mb-0! mt-5">
           Player Stands should be limited to 6 Point abilities & <U>below</U>.
           <br />
           If multiple Abilities/Properties exist, limit the sum to ~8 points.
@@ -450,8 +451,8 @@ export default function CharacterCreation() {
         </p>
         <div className="clear-both" />
       </div>
-      <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal italic underline text-lg">Ability Costs</h4>
-      <ul className="!mb-0 pl-0!">
+      <h4 id="abilityCosts" className="mt-5 scroll-mt-24 font-normal underline text-xl">Ability Costs</h4>
+      <ul className="mb-0! pl-0!">
         <li>
           <B>&lt;0 Points</B> - Massive trade-off, unviable in most situations.
           <br />
@@ -498,30 +499,30 @@ export default function CharacterCreation() {
           <I>e.g. MiH's ability, GER's ability, TWOH's ability.</I>
         </li>
       </ul>
-      <h3 id="stand-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-xl font-medium underline max-md:mt-10">Stand Types</h3>
-      <p className="!mb-0 text-center">
+      <h3 id="stand-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-center text-gr-h2 font-medium underline max-md:mt-10">Stand Types</h3>
+      <p className="mb-0! text-center">
         Stands fall into a mix of these <U>archetypes</U>.
       </p>
       <ul>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Natural</U> 👊</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Natural</IU> 👊</h4>
+          <p className="mb-0! text-center">
             A standard Stand type, with a majorly <B>human or animal</B> physiology with limbs.
             <br />
             <I>e.g. Star Platinum, Hierophant Green, Grateful Dead, Clash.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Artificial</U> 👾</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Artificial</IU> 👾</h4>
+          <p className="mb-0! text-center">
             As opposed to Natural, these Stands have a more <B>abstract or mechanical body</B>.
             <br />
             <I>e.g. Hermit Purple, Ratt, Aerosmith, Manhattan Transfer.</I>
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Object</U> 🎁</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Object</IU> 🎁</h4>
+          <p className="mb-0! text-center">
             <B>Tools</B> with the Ability tied to them, which can be <I>summoned & withdrawn</I> at will.
             <br />
             These Stands are known to survive past even the User's death.
@@ -530,8 +531,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Bound</U> 🔗</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Bound</IU> 🔗</h4>
+          <p className="mb-0! text-center">
             A Stand Ability that <B>assimilates</B> itself into another physical, tangible thing at will.
             <br />
             <I>Non-users</I> <U>can</U> interact with it, as it's not a pure Stand-type manifestation.
@@ -541,8 +542,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Wearable</U> 🥽</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Wearable</IU> 🥽</h4>
+          <p className="mb-0! text-center">
             Stands <B>worn</B> by the User, often as a suit or accessory. 
             <br />
             These Stands, as with Object Stands, are usually <U>immobile</U>.
@@ -552,8 +553,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Swarm</U> 🦠</h4>
-          <p className="!mb-0 text-center"  >
+          <h4  className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Swarm</IU> 🦠</h4>
+          <p className="mb-0! text-center"  >
             Cost: <B>1 Stand Point</B>
             <br />
             Swarm Stands are a <B>conglomerate</B> of units, operated by the User at once.
@@ -566,8 +567,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4  className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Integrated</U> ⚙️</h4>
-          <p className="!mb-0 text-center">
+          <h4  className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Integrated</IU> ⚙️</h4>
+          <p className="mb-0! text-center">
             Adds: <B>+2 Stand Points</B>
             <br />
             These Stands have <B>no</B> or <B>minimal</B> manifestation.
@@ -578,8 +579,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Automatic</U> 📡</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Automatic</IU> 📡</h4>
+          <p className="mb-0! text-center">
             Cost: <B>Loss of control</B>
             <br />
             Stands with <B>scripted behavior</B>, instead of having the User in direct command.
@@ -594,8 +595,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Detached</U> 🔕</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Detached</IU> 🔕</h4>
+          <p className="mb-0! text-center">
             Cost: <B>Stand desync</B>
             <br />
             Stands that do <BU>not</BU> synchronize <I>senses</I> or <I>injuries</I> with their User.
@@ -612,8 +613,8 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Independent</U> 👺</h4>
-          <p className="!mb-0 text-center">
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Independent</IU> 👺</h4>
+          <p className="mb-0! text-center">
             Cost: <B>Learning Costs Double (2/4/6/8/10)</B>
             <br />
             Stands capable of <B>sentient</B> thought & action, having a mind of their own.
@@ -628,7 +629,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Act</U> 🎭 </h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Act</IU> 🎭 </h4>
           <p className="mb-0! text-center">
             Cost: <B>Minimum Learning B, Lower Point Pools</B>
             <br />
@@ -668,7 +669,7 @@ export default function CharacterCreation() {
           </p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Other</U> 💡</h4>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Other</IU> 💡</h4>
           <p className="mb-0! text-center">
             Cost: <B>Variable</B>
             <br />
@@ -678,391 +679,422 @@ export default function CharacterCreation() {
           </p>
         </li>
       </ul>
-      <h3 id="alternative-character-options" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl underline max-md:mt-10 text-center font-medium">Alternative Character Options</h3>
+      <h3 id="alternative-character-options" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 underline max-md:mt-10 text-center font-medium">Alternative Character Options</h3>
       <p>
-        Rather than a Stand, you have another boon to fight on-par with Stand Users. 
-        The Source uses the same Stats as Stands, and a Special Ability priced the same way.
-
-        Learning gains Source-specific burns in place of a Stand User's Adapt.
-        Range isn't strictly distance, but remains a non-rollable limit definer.
-
-        Alternative User Types would be a simple exchange of User Pool for its benefits.
-        Multiple Power Sources draw from the same point pool & ability cap.
-        It is recommended that Narrators allow other power types to see Stands, for balance.
-
-        Alternative User Types are Freak, Alien, Ghost, Rock Human, & Pillar Man.
-        Alternative Sources are Hamon, Vampire, Spin, Armed Phenomenon, & Cyborg.
+        Rather than a Stand, you have <U>another boon</U> to fight on-par with Stand Users. 
+        The <B>Source</B> uses the same <I>Stats</I> as Stands, and a <I>Special Ability</I> priced the same way.
+        <br />
+        <br />
+        <B>Learning</B> gains Source-specific burns in place of a Stand User's <U>Adapt</U>.
+        <B>Range</B> isn't strictly distance, but remains a non-rollable <U>limit definer</U>.
+        <br />
+        <br />
+        <IU>Alternative User Types</IU> would be a simple exchange of User Pool for its benefits.
+        <IU>Multiple Power Sources</IU> draw from the <B>same point pool</B> & <B>ability cap</B>.
+        It is recommended that Narrators allow other power types to <U>see</U> Stands, for balance.
+        <br />
+        <br />
+        Alternative User Types are <BI>Freak, Alien, Ghost, Rock Human, & Pillar Man.</BI>
+        Alternative Sources are <BI>Hamon, Vampire, Spin, Armed Phenomenon, & Cyborg.</BI>
       </p>
-      <h3 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">Alternative User Types</h3>
+      <h3 id="alternative-user-types" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative User Types</h3>
       <ul>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Freak</U> 😛</h4>
-        <p className="!mb-0 text-center">
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Freak</IU> 😛</h4>
+        <p className="mb-0! text-center">
           Cost: <B>1-3 User</B>
           <br />
-          Someone with anomalous powers that defy explanation, not tied to a Power Source.
-          Traits that are just strange do not need to be paid for, they can be included in a Bio.
-          e.g. Bruford's Danse Macab-Hair, Mrs. Robinson's bugs, Diavolo's dual souls.
+          Someone with <B>anomalous powers</B> that defy explanation, not tied to a Power Source.
+          Traits that are just <I>strange</I> do <U>not</U> need to be paid for, they can be included in a Bio.
+          <I>e.g. Bruford's Danse Macab-Hair, Mrs. Robinson's bugs, Diavolo's dual souls.</I>
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Ghost</U> 👻</h4>
-        <p className="!mb-0 text-center">
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Ghost</IU> 👻</h4>
+        <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
-          A spirit of the dead, tied to the mortal world by an unfulfilled purpose.
-          They typically keep whatever injury caused their death as a mark.
-          Ghosts must follow certain Rules.
+          A <B>spirit</B> of the dead, tied to the mortal world by an <U>unfulfilled</U> purpose.
+          They typically keep whatever injury caused their death as a <BU>mark</BU>.
+          Ghosts must follow certain <BU>Rules</BU>.
         </p>
-        <ul>
-          <li>Ghosts are on the same level of selective intangibility as Stands.</li>
+        <ol className="mt-3 list-decimal space-y-1 pl-6 marker:text-fg!">
+          <li>Ghosts are on the same level of <I>selective intangibility</I> as Stands.</li>
           <li>Animals and Stand Users can see Ghosts.</li>
-          <li>Ghosts cannot be seen by normal people, but can make themselves heard.</li>
-          <li>If a Ghost's limb unwillingly touches a living thing, it is severed but not lost.</li>
-          <li>Normal objects may be manipulated as normal, but not felt by the ghost.</li>
-          <li>When any object is destroyed, its previous form becomes a Ghost Object.</li>
-          <li>Ghost Objects can be used by Ghosts, and only affect other non-living spirits.</li>
-          <li>Ghosts may only enter a room if let inside, or it is empty.</li>
-        </ul>
+          <li>Ghosts cannot be <I>seen</I> by normal people, but can make themselves <BU>heard</BU>.</li>
+          <li>If a Ghost's limb <U>unwillingly</U> touches a living thing, it is <I>severed</I> but not lost.</li>
+          <li>Normal objects may be <U>manipulated</U> as normal, but not <I>felt</I> by the ghost.</li>
+          <li>When any object is destroyed, its previous form becomes a <B>Ghost Object</B>.</li>
+          <li>Ghost Objects can be used by Ghosts, and U<I>only affect</I> other <I>non-living</I> spirits.</li>
+          <li>Ghosts may <U>only</U> enter a room if let inside, or it is <B>empty</B>.</li>
+        </ol>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Alien</U> 🛸</h4>
-        <p className="!mb-0 text-center">
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Alien</IU> 🛸</h4>
+        <p className="mb-0! text-center">
           Cost: <B>2 User</B>
           <br />
-          A shapeshifting extraterrestrial, hailing from the Magellanic Clouds and lost on Earth.
+          A shapeshifting <B>extraterrestrial</B>, hailing from the Magellanic Clouds and lost on Earth.
 
-          These beings can Shapeshift into any non-complex object, of equal or lesser mass.
-          Aliens have a Sensitivity to high-pitched sounds, and take a Hit on exposure.
-          While exposed to sound, the alien's form will be unstable, and change rapidly.
+          These beings can <BU>Shapeshift</BU> into any non-complex object, of equal or lesser mass.
+          Aliens have a <BU>Sensitivity</BU> to <U>high-pitched sounds</U>, and take a Hit on exposure.
+          While exposed to sound, the alien's form will be <U>unstable</U>, and change rapidly.
 
           Aliens may also have access to foreign technologies and weapons based on setting.
-          This section is made under the assumption that Mikitaka is not a Stand User.
+          This section is made under the assumption that Mikitaka is <U>not</U> a Stand User.
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Rock Human</U> 🗿</h4>
-        <p className="!mb-0 text-center">
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Rock Human</IU> 🗿</h4>
+        <p className="mb-0! text-center">
           Cost: <B>1 User</B>
           <br />
-          A counterpart to Homo Sapiens, in tune with nature and attracted to "sacred ground".
-          Rock Form is used for months-long hibernation, resisting extreme conditions.
-          After hibernating, the Rock Human can stay awake for an equal amount of time.
+          A counterpart to <I>Homo Sapiens</I>, in tune with nature and attracted to "sacred ground".
+          <BU>Rock Form</BU> is used for months-long <U>hibernation</U>, resisting extreme conditions.
+          After hibernating, the Rock Human can <I>stay awake</I> for an equal amount of time.
 
-          They all have a mango allergy, and despite being Silicon-based, can eat a paleo diet.
-          Due to their Incubation, they lack legal identities, prosocial emotions, and childhoods.
+          They all have a <U>mango allergy</U>, and despite being <BU>Silicon-based</BU>, can eat a paleo diet.
+          Due to their <B>Incubation</B>, they lack legal identities, prosocial emotions, and childhoods.
 
-          All Rock Organisms can turn parts of their body into a chosen Material.
-          Rock Animals/Insects are known to Masquerade as human-made objects.
+          All Rock Organisms can turn parts of their body into a chosen <BU>Material</BU>.
+          Rock Animals/Insects are known to <BU>Masquerade</BU> as human-made objects.
           Rock Humans are more sophisticated at this, opting for identity theft and fake jobs.
         </p>
       </li>
       <li>
-        <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Pillar Man</U> 🕺</h4>
-        <p className="!mb-0 text-center">
+        <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Pillar Man</IU> 🕺</h4>
+        <p className="mb-0! text-center">
           Cost: <B>4 User/4 Stand, Vampire, GM Approval Required</B>
           <br />
-          A mesoamerican ultra-vampire, members of the bygone Tribe Of Darkness.
-
-          Higher Being grants double the organ systems from Range ranks, and superior minds.
-          The first User Stat roll has double dice, A Power B/Wit A roll would be 14d6 in total.
-          A Pillar Man that hasn't used a Stone Mask still ages, but lives for thousands of years.
-          Rock Form can negate instant death from Hamon/Sun exposure, and help hibernate.
-
-          After using a Stone Mask, a Pillar Man's innate vampirism and hunger increase greatly.
-          Superhuman Body lets Pillar Men rearrange their bodies or others at will.
-          Absorption upgrades Blood Sucking, assimilating live victims on any physical contact.
-          Functions evolve into Modes based on an element.
-          Vampirification - Creates Vampires with Learning, all Abilities, and (Ranks * 5) Points.
+          A mesoamerican <B>ultra-vampire</B>, members of the bygone Tribe Of Darkness.
+          <br />
+          <BU>Higher Being</BU> grants <U>double</U> the organ systems from Range ranks, and superior minds.
+          The <B>first</B> <U>User Stat</U> roll has <U>double dice</U>, A Power B/Wit A roll would be <I>14d6</I> in total.
+          A Pillar Man that hasn't used a Stone Mask still ages, but lives for <I>thousands</I> of years.
+          <BU>Rock Form</BU> can <I>negate</I> instant death from Hamon/Sun exposure, and help hibernate.
+          <br />
+          <br />
+          <U>After</U> using a Stone Mask, a Pillar Man's <I>innate vampirism</I> and <I>hunger</I> increase greatly.
+          <BU>Superhuman Body</BU> lets Pillar Men rearrange their bodies or others at will.
+          <BU>Absorption</BU> upgrades Blood Sucking, assimilating live victims on <U>any</U> physical contact.
+          Functions evolve into <B>Modes</B> based on an <I>element</I>.
+          <BU>Vampirification</BU> - Creates <U>Vampires</U> with Learning, all Abilities, and (Ranks * 5) Points.
         </p>
       </li>
       </ul>
-      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">「Alternative Power sources」</h3>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon Warrior</U> 🌊</h4>
+      <h3 id="alternative-power-sources" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Power sources</h3>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Hamon Warrior</IU> 🌊</h4>
       <p>
         An ancient breathing technique, Hamon is drawn from the User's vital energy. 
         A Hamon User must maintain a consistent rhythm of breathing to use Hamon.
-
-        Basic Abilities
-        Conduction - Hamon travels very well through liquids and organics, like oil or flesh.
-        Hamon can have positive/negative charges, to attract or repel in physics-defying ways.
-        Users can also infuse objects with this life energy, acting like a charged battery.
-        The effects of infusion depend on the User's Overdrive and Range.
-        Hamon disperses over large areas, small points of contact are strongly concentrated.
-
-        Sunlight Sendo (-X Temp Learning) - Tune User's breath to the frequency of sunlight
-        Actions against the undead get +1 Advantage for each Learning rank burnt.
-        Advantage added by Sunlight Sendo can stack with other Advantage to a max of +4.
-
-        Hamon Healing (-X Temp) - Reduces Severity of all applicable Hits on the target.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Conduction</BU> - Hamon travels very well through <B>liquids and organics</B>, like oil or flesh.
+        Hamon can have <I>positive/negative</I> charges, to attract or repel in physics-defying ways.
+        Users can also <I>infuse</I> objects with this life energy, acting like a charged battery.
+        The effects of infusion depend on the User's <U>Overdrive</U> and <U>Range</U>.
+        Hamon <I>disperses</I> over large areas, small points of contact are strongly <I>concentrated</I>.
+        <br />
+        <br />
+        <BU>Sunlight Sendo</BU> (-X Temp Learning) - Tune User's breath to the frequency of <U>sunlight</U>
+        Actions against the <BI>undead</BI> get <B>+1 Advantage</B> for each Learning rank burnt.
+        Advantage added by Sunlight Sendo can <B>stack with other Advantage</B> to a max of <B>+4</B>.
+        <br />
+        <br />
+        <BU>Hamon Healing</BU> (-X Temp) - <U>Reduces Severity</U> of all applicable Hits on the target.
         The reduction is equal to the Learning burnt. If a Hit is scaled down to 0, it is removed.
-        As an Action, a Reaction might intervene.
-
-        Rhythmic Breathing (Other) - Regain 1 Temp Learning/Round while breath is focused.
-        Situations that disrupt the Hamon Warrior's flow will burn 1 Temp Learning/Round.
-        Ranks decreasing to 0 cuts off all Hamon Abilities (including Stats) until restored.
-
-        Special Ability - Overdrives
-        Overdrives are unique techniques related in some way to vibrations or wavelength.
+        As an <IU>Action</IU>, a Reaction might intervene.
+        <br />
+        <br />
+        <BU>Rhythmic Breathing</BU> (Other) - <B>Regain</B> 1 Temp Learning/Round while breath is focused.
+        Situations that <U>disrupt</U> the Hamon Warrior's flow will <B>burn</B> 1 Temp Learning/Round.
+        Ranks decreasing to <B>0</B> cuts off <U>all</U> Hamon Abilities (including Stats) until restored.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Special Ability - Overdrives</h5>
+        <BU>Overdrives</BU> are unique <I>techniques</I> related in some way to <B>vibrations</B> or <B>wavelength</B>.
         This can range anywhere from sound waves, to water molecules, to string theory.
         Overdrives are the equivalent of a Stand Ability, as are all other "Special Abilities".
-
-        Stats
-        Stats are the vigor of a User's Hamon & Overdrive, applied directly to them.
-        Power =The potency of Hamon, User's strength.
-        Speed = The responsiveness of Hamon's effects, User's agility.
-        Precision =The exactness of Hamon's output variation, User's control.
-        Durability = The hardness given to infused objects, User's defense.
-        Range = The conduction of the Hamon, from flesh-only to steel bars to the intangible.
-        Learning = Lung capacity. Temporarily burnt when the Basic Abilities are used.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Stats</h5>
+        Stats are the <U>vigor</U> of a User's Hamon & Overdrive, applied directly to them.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>potency</B> of Hamon, User's <U>strength</U>.</li>
+          <li><B>Speed</B> = The <B>responsiveness</B> of Hamon's effects, User's <U>agility</U>.</li>
+          <li><B>Precision</B> = The <B>exactness</B> of Hamon's output variation, User's <U>control</U>.</li>
+          <li><B>Durability</B> = The <B>hardness</B> given to infused objects, User's <U>defense</U>.</li>
+          <li><B>Range</B> = The <B>conduction</B> of the Hamon, from flesh-only to steel bars to the intangible.</li>
+          <li><B>Learning</B> = <B>Lung capacity</B>. Temporarily burnt when the Basic Abilities are used.</li>
+        </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U> 🧛</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Vampire</IU> 🧛</h4>
       <p>
-        A former human who came in contact with a Stone Mask, and rejected their humanity.
-        Through brain acupuncture, these people have unlocked their inner potential.
-
-        Basic Abilities
-        Inhuman Body - Vampiric minds are enhanced to allow extreme self-manipulation.
-        The versatility of this ability depends on the bodily systems added via the Range rank.
-        Common uses include vein control, Space Ripper Stingy Eyes, and reattaching limbs.
-
-        Vampires cannot be Retired, still acting at 0 and -1 Hit Limit.
-        Vampires can still die from normal injuries if the death threshold of -2 is reached.
-        Hamon and Sunlight contact will instantly kill at 0 Hit Limit, sunlight is a Severity 9 Hit.
-
-        Blood Sucking (+1/2/3 Temp) - Inject veins into a victim, gaining vampiric essence.
-        This is the only way Vampires regain Temp Learning, it does not reset automatically.
-        Ranks gained depend on the level of harm. 1 = Injury, 2 = Lethal, 3 = Mass Casualty
-
-        Regeneration (-2 Temp) - Fully remove an applicable Hit as an Action.
-        Hamon/Sun Hits are permanent, only healed with massive amounts of blood.
-
-        Zombification (-X Temp) - Vampires can turn a Retired lifeform into a Zombie.
-        Zombies have a Point Pool equal to (Ranks Burnt * 4), and Retire at 0.
-        Zombies have a None rank in Learning, only gaining ranks when using Blood Sucking.
+        A former human who came in contact with a <U>Stone Mask</U>, and rejected their humanity.
+        Through <I>brain acupuncture</I>, these people have unlocked their <BI>inner potential</BI>.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Inhuman Body</BU> - Vampiric minds are enhanced to allow extreme <B>self-manipulation</B>.
+        The versatility of this ability depends on the bodily systems added via the <I>Range</I> rank.
+        Common uses include <I>vein control</I>, <I>Space Ripper Stingy Eyes</I>, and <I>reattaching limbs</I>.
+        <br />
+        <br />
+        <BU>Blood Sucking</BU> (<B>+1/2/3</B> Temp) - Inject veins into a victim, gaining <I>vampiric essence</I>.
+        This is the <B>only</B> way Vampires regain Temp Learning, it does <U>not</U> reset automatically.
+        Ranks gained depend on the level of harm. <B>1 = Injury, 2 = Lethal, 3 = Mass Casualty</B>.
+        <br />
+        <br />
+        <BU>Regeneration</BU> (<B>-2</B> Temp) - <U>Fully remove</U> an applicable Hit as an <IU>Action</IU>.
+        Hamon/Sun Hits are <BU>permanent</BU>, only healed with <B>massive</B> amounts of blood.
+        <br />
+        <br />
+        <BU>Zombification</BU> (-X Temp) - Vampires can turn a Retired lifeform into a <BU>Zombie</BU>.
+        Zombies have a Point Pool equal to <B>(Ranks Burnt * 4)</B>, and Retire at <B>0</B>.
+        Zombies have a <B>None</B> rank in <IU>Learning</IU>, only gaining ranks when using <U>Blood Sucking</U>.
         These ranks must be used during the act of feeding, or they are lost.
-
-        Special Ability - Functions
-        Functions are a superhuman bodily process, deforming natural biology for gimmicks.
-        e.g. Dio's Flesh Buds & Freezing, Nukesaku's Dual Faces, Wired Beck's Body Hair
-
-        Stats
-        The enhanced flesh of the Vampire. Stats apply directly to themselves, as with Hamon.
-        Power = The strength of the vampire.
-        Speed = The reflexes of the vampire.
-        Durability = The resilience of the vampire.
-        Precision = The senses of the vampire.
-        Range = The bodily control of the vampire, number of systems in voluntary command.
-        Learning = Vampiric essence. Temporarily burnt for Basic Abilities.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Special Ability - Functions</h5>
+        <BU>Functions</BU> are a <I>superhuman</I> bodily process, deforming <BI>natural biology</BI> for gimmicks.
+        <I>e.g. Dio's Flesh Buds & Freezing, Nukesaku's Dual Faces, Wired Beck's Body Hair</I>
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>enhanced flesh</U> of the Vampire. Stats apply directly to themselves, as with Hamon.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>strength</B> of the vampire.</li>
+          <li><B>Speed</B> = The <B>reflexes</B> of the vampire.</li>
+          <li><B>Durability</B> = The <B>resilience</B> of the vampire.</li>
+          <li><B>Precision</B> = The <B>senses</B> of the vampire.</li>
+          <li><B>Range</B> = The <B>bodily control</B> of the vampire, number of systems in voluntary command.</li>
+          <li><B>Learning</B> = <B>Vampiric essence</B>. Temporarily burnt for Basic Abilities.</li>
+        </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin Master</U> 💫</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Spin Master</IU> 💫</h4>
       <p>
-        Spin is drawn from the User's life energy as a battery, much like Hamon.
-        However, certain objects infused with Spin can maintain the charge indefinitely.
-        Unlike Hamon's vibration and wavelength, Spin controls rotation and kinetic energy. 
-
-        Special Ability - Devices
-        Devices are the tool that the Spin Master relies on, without any Learning costs.
-        Devices are specifically tailored to certain uses of the spin to create an Effect.
-
-        The Device's Effect is an Ability based on physics or pseudoscience.
-        The canon example of a Device's Effect is Wrecking Ball's Sinistral Ataxia.
-
-        Basic Abilities
-        Rotation (-1 Temp) - Infusing Spin into non-Device, improvised mediums.
-        Stats besides Learning differ depending on the medium's properties.
-        Devices the User didn't make can be used, if they know how it works (cost still applies).
-
-        Kinetic Displacement (-1 Temp) - Shifts kinetic force from one area to another.
+        Spin is drawn from the User's <U>life energy</U> as a battery, much like Hamon.
+        However, <U>certain objects</U> infused with Spin can <I>maintain</I> the charge indefinitely.
+        Unlike Hamon's vibration and wavelength, Spin controls <B>rotation</B> and <B>kinetic energy</B>.
+        <h5 className="underline italic text-lg">Special Ability - Devices</h5>
+        <BU>Devices</BU> are the <U>tool</U> that the Spin Master relies on, without any Learning costs.
+        Devices are specifically <I>tailored</I> to certain uses of the spin to create an <B>Effect</B>.
+        <br />
+        <br />
+        The Device's <B>Effect</B> is an Ability based on <BI>physics</BI> or <BI>pseudoscience</BI>.
+        The canon example of a Device's Effect is Wrecking Ball's <I>Sinistral Ataxia</I>.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Rotation</BU> (<B>-1</B> Temp) - Infusing Spin into <I>non-Device, improvised mediums</I>.
+        Stats besides Learning <IU>differ</IU> depending on the medium's properties.
+        Devices the User didn't make can be used, <U>if they know how it works</U> (cost still applies).
+        <br />
+        <br />
+        <BU>Kinetic Displacement</BU> (<B>-1</B> Temp) - Shifts kinetic force from one area to another.
         For example, punch a wall to hit the person behind it, or shift an injury's location.
-
-        Golden Spin (-X Temp) - Devices harness a mathematical truth, hidden in nature.
-        If a replication of it is found, boost a non-Learning Stat equal to ranks burnt, up to A.
-        This boost lasts until the Device's energy or the focus being used are interrupted.
-
-        Super Spin (-X-1 Perm, min. 1) - The perfected form of that Device's Golden Spin.
-        It is a unique, complicated technique that allows the device to tap into infinity.
-        A discounted Permanent burn is made, but it is only usable during Super Spin.
+        <br />
+        <br />
+        <BU>Golden Spin</BU> (<B>-X</B> Temp) - Devices harness a <B>mathematical truth</B>, hidden in nature.
+        If a <U>replication</U> of it is found, boost a non-Learning <U>Stat</U> equal to ranks burnt, <U>up to A</U>.
+        This boost lasts <B>until</B> the Device's energy or the focus being used are <IU>interrupted</IU>.
+        <br />
+        <br />
+        <BU>Super Spin</BU> (<B>-X-1</B> Perm, min. 1) - The <B>perfected form</B> of that Device's Golden Spin.
+        It is a unique, complicated technique that allows the device to <B>tap into infinity</B>.
+        A discounted Permanent burn is made, but it is <U>only</U> usable during Super Spin.
         If used multiple times, a different Super Spin technique must be made for each variant.
-
-        Stats
-        Stats (except Learning) are tied to the Device or improvised medium, not the User.
-        Power = The Device's mass and destructiveness.
-        Speed = The Device's travel time and velocity.
-        Durability = The Device's sturdiness and level of craftsmanship.
-        Precision = The Device's maneuverability and control.
-        Range = The Device's inertia and ability to maintain Spin in unfavorable conditions.
-        Learning = Vision. Both temporarily and permanently burnt. 
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Stats</h5>
+        Stats (except Learning) are tied to the <BU>Device</BU> or <BU>improvised medium</BU>, not the User.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The Device's <B>mass</B> and destructiveness.</li>
+          <li><B>Speed</B> = The Device's travel time and <B>velocity</B>.</li>
+          <li><B>Durability</B> = The Device's <B>sturdiness</B> and level of craftsmanship.</li>
+          <li><B>Precision</B> = The Device's <B>maneuverability</B> and control.</li>
+          <li><B>Range</B> = The Device's <B>inertia</B> and ability to maintain Spin in unfavorable conditions.</li>
+          <li><B>Learning</B> = <B>Vision</B>. Both temporarily and permanently burnt.</li>
+        </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U> ☣️</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Armed Phenomenon</IU> ☣️</h4>
       <p>
-        A lifeform infected with a Parasite, gaining power in exchange for a doomed future.
-
-        Basic Abilities
-        Sentient Parasite (-1 Temp) - More than just a weapon, they have a mind of their own.
-        The Parasite gains User Stats (excluding Luck) with a pool of (Range Ranks * 3)
-        A host can use the Parasite's Stats without Learning burn, but loses control doing so.
-
-        Instant Regeneration (-3 Temp) - One applicable Hit is instantly healed, not an Action.
-        Armed Phenomenon still Retire at 0, but can only die by fire or Hamon, and only at -2.
-        Parasite death or extraction will kill the Host as well, without exception.
-
-        Special Ability - Phenomena
-        A Phenomenon is similar to a vampiric Function, biologically based powers.
-        Each Phenomenon is added at a specific Stage, which advances with time or plot.
-        All Phenomena/Properties are bought in advance at half cost during character creation.
-        If the sum is odd, round up for the final cost. (e.g. (2 + 3 + 6) = 11, 11/2 = 5.5, 6 Points)
-
-        Stage 1 - The Parasite awakens. The Host unlocks Phenomenon #1, but appears normal.
-
-        Stage 2 - The Parasite matures. Phenomenon #2 is added, and a Morph form is made.
-        This transformation improves The Host's body and stats, but also possesses them.
-        A condition is needed to activate the Morph, to use all post-Stage 1 Phenomena/Stats.
-        The canon example of a Morph Property is Ikuro's Armored Body.
-
-        Stage 3 - The Parasite & Host merge. The Morph is now permanent, no on/off switch.
-        Phenomenon #3 emerges. The Host is synchronized and Sentient Parasite has no cost.
-
-        Stage 4 - The Parasite is at critical level. It will soon reproduce, and The Host will die.
-        What happens during this depends on the Parasite's species, and is unknown.
-
-        Stats
-        The enhanced form of the Host. The first four stats are only accessible when morphed.
-        Power = The Host's strength when transformed.
-        Speed = The Host's agility when transformed.
-        Durability = The Host's endurance when transformed.
-        Precision = The Host's accuracy when transformed.
-        Range = The parasite's evolution. Used for their point buy.
-        Learning = The parasite's adaptability. Burnt for instant regeneration and adaptation.
+        A lifeform infected with a <U>Parasite</U>, gaining power in exchange for a <BI>doomed future</BI>.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Sentient Parasite</BU> (<B>-1</B> Temp) - More than just a weapon, they have a <I>mind of their own</I>.
+        The Parasite gains User Stats (excluding Luck) with a pool of <B>(Range Ranks * 3)</B>
+        A host can use the Parasite's <U>Stats</U> <I>without</I> Learning burn, but loses control doing so.
+        <br />
+        <br />
+        <BU>Instant Regeneration</BU> (<B>-3</B> Temp) - One applicable Hit is <U>instantly healed</U>, not an Action.
+        Armed Phenomenon still Retire at 0, but can <I>only</I> die by fire or Hamon, and only at -2.
+        Parasite death or extraction <B>will</B> kill the Host as well, without exception.
+        <br />
+        <br />
+        <h5 className="underline italic text-lg">Special Ability - Phenomena</h5>
+        A <BU>Phenomenon</BU> is similar to a vampiric Function, biologically based powers.
+        Each Phenomenon is added at a specific <B>Stage</B>, which advances with time or plot.
+        All Phenomena/Properties are <U>bought in advance at half cost</U> during character creation.
+        If the sum is odd, <U>round up</U> for the final cost. <I>e.g. (2 + 3 + 6) = <B>11</B>, 11/2 = 5.5, <B>6 Points</B></I>
+        <br />
+        <br />
+        <BU>Stage 1</BU> - The Parasite <U>awakens</U>. The Host <I>unlocks</I> Phenomenon #1, but appears normal.
+        <br />
+        <br />
+        <BU>Stage 2</BU> - The Parasite <U>matures</U>. Phenomenon #2 is added, and a <B>Morph</B> form is made.
+        This transformation improves The Host's body and stats, but also <B>possesses</B> them.
+        A condition is needed to <U>activate</U> the Morph, to use all post-Stage 1 Phenomena/Stats.
+        The canon example of a <U>Morph Property</U> is Ikuro's <I>Armored Body</I>.
+        <br />
+        <br />
+        <BU>Stage 3</BU> - The Parasite & Host <U>merge</U>. The Morph is now <I>permanent</I>, no on/off switch.
+        Phenomenon #3 emerges. The Host is <B>synchronized</B> and <IU>Sentient Parasite</IU> has no cost.
+        <br />
+        <br />
+        <BU>Stage 4</BU> - The Parasite is at <U>critical level</U>. It will soon reproduce, and The Host <B>will die</B>.
+        What happens during this depends on the Parasite's species, and is <U>unknown</U>.
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>enhanced form</U> of the Host. The first four stats are only accessible when <U>morphed</U>.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The Host's <B>strength</B> when transformed.</li>
+          <li><B>Speed</B> = The Host's <B>agility</B> when transformed.</li>
+          <li><B>Durability</B> = The Host's <B>endurance</B> when transformed.</li>
+          <li><B>Precision</B> = The Host's <B>accuracy</B> when transformed.</li>
+          <li><B>Range</B> = The parasite's <B>evolution</B>. Used for their point buy.</li>
+          <li><B>Learning</B> = The parasite's <B>adaptability</B>. Burnt for instant regeneration and adaptation.</li>
+        </ul>
       </p>
-      <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U> 🤖</h4>
+      <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Cyborg</IU> 🤖</h4>
       <p>
         A mechanized being, surpassing their limits with the power of science.
-
-        Special Ability - Upgrades
-        An Upgrade is an enhancement, adding a tool or property to the Cyborg frame.
-        A Cyborg starts with two Base Upgrades, each worth up to 3 Points.
-        Cyborgs can have up to five total Upgrades, including Experimental Upgrades.
-
-        Basic Abilities
-        Experiment (-3 Temp) Permanently add a new Upgrade to the Cyborg's arsenal.
-        The maximum extent of an Experimental Upgrade is decided by the Cyborg's Range.
-        Retirement will permanently break one Experimental Upgrade of the Cyborg's choice.
-        Death will break all Experimental Upgrades, but not Base Upgrades.
-
-        Tweak (-2 Temp) - Modify an existing Upgrade, increasing its point value by +1.
-        Tweaks can be burnt twice at once, to increase point value by +2.
-        Any given Upgrade can have a maximum point value of 3.
-        If an Upgrade is already at 3 points, Tweak can modify it into a different 3-point ability.
-
-        Rebuild (-X Perm) - When a Cyborg dies, they can be restored better than ever.
-        For each permanent rank spent, add one Experiment or two Tweaks.
-        For each rank spent past the first, gain one point to increase a non-Learning Stat. 
-
-        Stats
-        The improved prowess of the Cyborg. Applied directly to the User's mechanical body.
-        Power = The strength of the Cyborg frame.
-        Speed = The responsiveness of the Cyborg frame.
-        Durability = The reinforcement of the Cyborg frame.
-        Precision = The Cyborg frame's accuracy and senses.
-        Range = How advanced the Cyborg's Experimental Upgrades are.
-        Learning = Resources. How quickly a Cyborg can surpass their limits.
+        <h5 className="underline italic text-lg">Special Ability - Upgrades</h5>
+        An <BU>Upgrade</BU> is an enhancement, adding a <B>tool</B> or <B>property</B> to the Cyborg frame.
+        A Cyborg starts with <U>two</U> Base Upgrades, each worth up to <B>3</B> Points.
+        Cyborgs can have up to <U>five</U> total Upgrades, including Experimental Upgrades.
+        <h5 className="underline italic text-lg">Basic Abilities</h5>
+        <BU>Experiment</BU> (<B>-3</B> Temp) <B>Permanently add</B> a new <U>Upgrade</U> to the Cyborg's arsenal.
+        The <I>maximum extent</I> of an Experimental Upgrade is decided by the Cyborg's Range.
+        <U>Retirement</U> will permanently <B>break</B> one Experimental Upgrade of the Cyborg's choice.
+        <U>Death</U> will <B>break</B> all Experimental Upgrades, but not Base Upgrades.
+        <br />
+        <br />
+        <BU>Tweak</BU> (<B>-2</B> Temp) - <B>Modify</B> an existing <IU>Upgrade</IU>, increasing its point value by <B>+1</B>.
+        <IU>Tweaks</IU> can be burnt twice at once, to increase point value by <B>+2</B>.
+        Any given Upgrade can have a maximum point value of <B>3</B>.
+        If an Upgrade is <I>already</I> at 3 points, <IU>Tweak</IU> can modify it into a <U>different</U> 3-point ability.
+        <br />
+        <br />
+        <BU>Rebuild</BU> (<B>-X</B> Perm) - When a Cyborg <U>dies</U>, they can be <B>restored</B> better than ever.
+        For each permanent rank spent, add one <BU>Experiment</BU> or two <BU>Tweaks</BU>.
+        For each rank spent <I>past the first</I>, gain <B>one point</B> to increase a non-Learning Stat.
+        <h5 className="underline italic text-lg">Stats</h5>
+        The <U>improved prowess</U> of the Cyborg. Applied directly to the User's mechanical body.
+        <ul className="pl-0!">
+          <li><B>Power</B> = The <B>strength</B> of the Cyborg frame.</li>
+          <li><B>Speed</B> = The <B>reflexes</B> of the Cyborg frame.</li>
+          <li><B>Durability</B> = The <B>reinforcement</B> of the Cyborg frame.</li>
+          <li><B>Precision</B> = The Cyborg frame's <B>accuracy</B> and <B>senses</B>.</li>
+          <li><B>Range</B> = How <B>advanced</B> the Cyborg's Experimental Upgrades are.</li>
+          <li><B>Learning</B> = <B>Resources</B>. How quickly a Cyborg can <B>surpass their limits.</B></li>
+        </ul>
       </p>
-      <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-xl font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
+      <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
       <ul>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Hamon</U></h4>
-          <p>Range sets the limits of the Hamon Warrior's conduction.
-            This affects what mediums can hold a charge of their Hamon, not just stop or pass.
-            Matter above Rank C also requires a specialized Overdrive to be used as a medium.
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Hamon</IU></h4>
+          <p>Range sets the <B>limits</B> of the Hamon Warrior's <U>conduction</U>.
+            This affects what mediums can <IU>hold a charge</IU> of their Hamon, not just stop or pass.
+            Matter <B>above Rank C</B> also requires a specialized <B>Overdrive</B> to be used as a medium.
             Regular Hamon cannot interact with B/A/∞ Ranked materials.
           </p>
-          <ul>
-            <li>Ø: Self only</li>
-            <li>E: Organic matter (Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</li>
-            <li>D: Conductive/liquid matter (Carbon, wires, water, gas, McDonald's "meat")</li>
-            <li>C: Inorganic/solid matter (Stone, glass, steel, paper)</li>
-            <li>B: Abstract matter (Light, sound, radio waves, plasma, data)</li>
-            <li>A: Esoteric matter (Dark matter, gravitons, Higgs-Boson, supercooled)</li>
-            <li>∞: Insulated or anti-organic materials (Rubber, lead, mustard gas, nuclear waste)</li>
+          <ul className={rankTableWide} aria-label="Hamon range ranks">
+            <li><B>Ø</B><span>Self only</span></li>
+            <li><B>E</B><span>Organic matter <I>(Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</I></span></li>
+            <li><B>D</B><span>Conductive/liquid matter <I>(Carbon, wires, water, gas, McDonald's "meat")</I></span></li>
+            <li><B>C</B><span>Inorganic/solid matter <I>(Stone, glass, steel, paper)</I></span></li>
+            <li><B>B</B><span>Abstract matter <I>(Light, sound, radio waves, plasma, data)</I></span></li>
+            <li><B>A</B><span>Esoteric matter <I>(Dark matter, gravitons, Higgs-Boson, supercooled)</I></span></li>
+            <li><B>∞</B><span>Insulated or anti-organic materials <I>(Rubber, lead, mustard gas, nuclear waste)</I></span></li>
           </ul>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Vampire</U></h4>
-          <p>Each rank in Range adds one organ system the Vampire controls beyond Circulatory.
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Vampire</IU></h4>
+          <p>Each rank in Range <B>adds one organ system</B> the Vampire <U>controls</U> beyond Circulatory.
             A vampire must have control of each section that involves their Function(s).
-            The optional organ systems are; 
-            Muscular (voluntary & reflex)
-            Skeletal (bones & teeth)
-            Nervous (sensory & autonomic)
-            Immune (white blood cells & lymphatics)
-            Endocrine (various hormones)
-            Integumentary (skin, nails, hair, intracellular matrix)
-            Respiratory-Spinal (gas exchange & pH)
-            Digestive-Renal (food & fluid processing)
+            The <U>optional organ systems</U> are; 
+            <B>Muscular</B> <I>(voluntary & reflex)</I>
+            <B>Skeletal</B> <I>(bones & teeth)</I>
+            <B>Nervous</B> <I>(sensory & autonomic)</I>
+            <B>Immune</B> <I>(white blood cells & lymphatics)</I>
+            <B>Endocrine</B> <I>(various hormones)</I>
+            <B>Integumentary</B> <I>(skin, nails, hair, intracellular matrix)</I>
+            <B>Respiratory-Spinal</B> <I>(gas exchange & pH)</I>
+            <B>Digestive-Renal</B> <I>(food & fluid processing)</I>
             </p>
-          <ul>
-            <li>Ø: No special bodily control</li>
-            <li>E: Circulatory System only</li>
-            <li>D: 1 Optional Systems total</li>
-            <li>C: 2 Optional Systems total</li>
-            <li>B: 3 Optional Systems total</li>
-            <li>A: 4 Optional Systems total</li>
-            <li>∞: Every single cell.</li>
+          <ul className={rankTableWide} aria-label="Vampire range ranks">
+            <li><B>Ø</B><span>No special bodily control</span></li>
+            <li><B>E</B><span>Circulatory System only</span></li>
+            <li><B>D</B><span>1 Optional Systems total</span></li>
+            <li><B>C</B><span>2 Optional Systems total</span></li>
+            <li><B>B</B><span>3 Optional Systems total</span></li>
+            <li><B>A</B><span>4 Optional Systems total</span></li>
+            <li><B>∞</B><span>Every single cell.</span></li>
           </ul>
-        </li>
-        <p>Doubled for Pillar Men (0/2/4/6/8/Infinite)</p>
-        <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Spin</U></h4>
-          <p>Range determines what level of resistance the Device will maintain perpetual energy.
-Against forces above its rank, it'll succumb to entropy alone, needing sustained Spin.
-As a non-Learning Stat, Golden Spin can be used to increase Range as well.
-
-This is separate from Power, which decides how much energy there is.
-High-power low-range Devices may smash like dynamite, but fizzle away on their own.
-Low-power high-range Devices could be a single needle escaping a black hole.
-
-</p>
-          <ul>
-            <li>Ø: Can only be self-maintained in a vacuum.</li>
-            <li>E: Benign barriers (normal atmospheric pressure, lunar pull, humidity)</li>
-            <li>D: External variables (Loud winds, small impacts, own weight)</li>
-            <li>C: Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</li>
-            <li>B: Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</li>
-            <li>A: Universal barriers (Event horizons, thermodynamics, fundamental forces)</li>
-            <li>∞: Metaphysical forces (Space, time, dimensions, fate)</li>
-          </ul>
+          <p><B><U>Doubled for Pillar Men</U> (0/2/4/6/8/Infinite)</B></p>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Armed Phenomenon</U></h4>
-          <p>Range ranks add to the sapience of the Parasite, deciding how high a Point Buy it gets.
-It can be divided among the Parasite's User Stats as desired.
-Higher Parasite stats may prove a detriment, as they increase its influence.
-It could also be a boon, covering the User's weak points or adding to their strengths.
-</p>
-          <ul>
-            <li>Ø: 0 Points - Germ-like</li>
-            <li>E: 3 Points - Low animal (Koala)</li>
-            <li>D: 6 Points - High animal (Crow)</li>
-            <li>C: 9 Points - Human (Dull)</li>
-            <li>B: 12 Points - Human (Average)</li>
-            <li>A: 15 Points - Human (Bright)</li>
-            <li>∞: 21 Points - Higher Being (add Pillar Man first-stat double roll)</li>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Spin</IU></h4>
+          <p>
+            Range determines what level of <B>resistance</B> the Device will <U>maintain perpetual energy</U>.
+            Against forces above its rank, it'll <I>succumb to entropy</I> alone, needing <IU>sustained</IU> Spin.
+            As a non-Learning Stat, Golden Spin can be used to increase Range as well.
+            <br />
+            <br />
+            This is <I>separate</I> from Power, which decides how much energy there is.
+            <U>High-power low-range</U> Devices may smash like dynamite, but fizzle away on their own.
+            <U>Low-power high-range</U> Devices could be a single needle escaping a black hole.
+          </p>
+          <ul className={rankTableWide} aria-label="Spin range ranks">
+            <li><B>Ø</B><span>Can only be self-maintained in a vacuum.</span></li>
+            <li><B>E</B><span>Benign barriers (normal atmospheric pressure, lunar pull, humidity)</span></li>
+            <li><B>D</B><span>External variables (Loud winds, small impacts, own weight)</span></li>
+            <li><B>C</B><span>Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</span></li>
+            <li><B>B</B><span>Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</span></li>
+            <li><B>A</B><span>Universal barriers (Event horizons, thermodynamics, fundamental forces)</span></li>
+            <li><B>∞</B><span>Metaphysical forces (Space, time, dimensions, fate)</span></li>
           </ul>
         </li>
         <li>
-          <h4 className="mt-5 scroll-mt-24 font-normal italic text-lg text-center"><U>Cyborg</U></h4>
-          <p>Determines the sophistication of the Cyborg's mechanical frame.
-This is the point value any given Experimental Upgrade can start at.
-</p>
-          <ul>
-            <li>Ø: Hack Job (&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</li>
-            <li>E: Junk (-1 Point, actively a detriment to the Cyborg.)</li>
-            <li>D: Bootleg (0 Points, has a major trade-off.)</li>
-            <li>C: Aftermarket (1 Point, serves a basic function well.)</li>
-            <li>B: State-Of-The-Art (2 Points, can do something normal technology can't.)</li>
-            <li>A: Black Market (3 Points, top of the line performance or versatility.)</li>
-            <li>∞: Bleeding Edge (4 Points. Upgrades can be worth up to 5 Points.)</li>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Armed Phenomenon</IU></h4>
+          <p>
+            Range ranks add to the <B>sapience</B> of the Parasite, deciding how high a <U>Point Buy</U> it gets.
+            It can be divided among the Parasite's User Stats as desired.
+            Higher Parasite stats may prove a detriment, as they increase its <I>influence</I>.
+            It could also be a boon, covering the User's weak points or adding to their strengths.
+          </p>
+          <ul className={rankTable} aria-label="Armed Phenomenon range ranks">
+            <li><B>Ø</B><span>0 Points</span><span><I>Germ-like</I></span></li>
+            <li><B>E</B><span>3 Points</span><span><I>Low animal</I> (Koala)</span></li>
+            <li><B>D</B><span>6 Points</span><span><I>High animal</I> (Crow)</span></li>
+            <li><B>C</B><span>9 Points</span><span><I>Human</I> (Dull)</span></li>
+            <li><B>B</B><span>12 Points</span><span><I>Human</I> (Average)</span></li>
+            <li><B>A</B><span>15 Points</span><span><I>Human</I> (Bright)</span></li>
+            <li><B>∞</B><span>21 Points</span><span><I>Higher Being (add Pillar Man first-stat double roll)</I></span></li>
+          </ul>
+        </li>
+        <li>
+          <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Cyborg</IU></h4>
+          <p>
+            Determines the <B>sophistication</B> of the Cyborg's mechanical frame.
+            This is the <U>point value</U> any given <U>Experimental Upgrade</U> can start at.
+          </p>
+          <ul className={rankTable} aria-label="Cyborg range ranks">
+            <li><B>Ø</B><span>Hack Job</span><span>(&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</span></li>
+            <li><B>E</B><span>Junk</span><span>(-1 Point, actively a detriment to the Cyborg.)</span></li>
+            <li><B>D</B><span>Bootleg</span><span>(0 Points, has a major trade-off.)</span></li>
+            <li><B>C</B><span>Aftermarket</span><span>(1 Point, serves a basic function well.)</span></li>
+            <li><B>B</B><span>State-Of-The-Art</span><span>(2 Points, can do something normal technology can't.)</span></li>
+            <li><B>A</B><span>Black Market</span><span>(3 Points, top of the line performance or versatility.)</span></li>
+            <li><B>∞</B><span>Bleeding Edge</span><span>(4 Points. Upgrades can be worth up to 5 Points.)</span></li>
           </ul>
         </li>
       </ul>
