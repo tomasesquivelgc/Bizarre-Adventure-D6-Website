@@ -23,6 +23,12 @@ const sections = [
   ["alternative-source-range-stats", "Alternative Source Range Stats"],
 ] as const;
 
+const rankTable =
+  "mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[4.75rem_1fr] max-md:[&>li_span:last-child]:col-start-2";
+
+const rankTableWide =
+  "mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(0,1fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0";
+
 export default function CharacterCreation() {
   return (
     <>
@@ -89,7 +95,7 @@ export default function CharacterCreation() {
         <div className="clear-both" />
       </div>
       <h3 id="user-stats" className="mt-12 scroll-mt-24 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">User Stats</h3>
-      <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[2rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[2rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="User stat ranks">
+      <ul className={rankTable} aria-label="User stat ranks">
         <li><B>E</B><span><B>1</B>d6 · 1 point</span><span>Very weak, possibly handicapped.</span></li>
         <li><B>D</B><span><B>2</B>d6 · 2 points</span><span>Substandard, lacking in that area.</span></li>
         <li><B>C</B><span><B>3</B>d6 · 3 points</span><span>Healthy, but nothing spectacular.</span></li>
@@ -184,7 +190,7 @@ export default function CharacterCreation() {
       </ul>
       <h3 id="stand-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium underline max-md:mt-10">Stand Stats</h3>
       <div>
-        <ul className="mb-6 grid list-none gap-0 overflow-hidden rounded-xl border border-fg/14 bg-bg-lt/58 p-0 [&>li]:grid [&>li]:grid-cols-[4.75rem_minmax(8rem,0.8fr)_minmax(0,2fr)] [&>li]:items-baseline [&>li]:gap-3 [&>li]:border-b [&>li]:border-fg/12 [&>li]:px-4 [&>li]:py-3 [&>li:last-child]:border-b-0 [&>li>strong]:tabular-nums max-md:[&>li]:grid-cols-[4.75rem_1fr] max-md:[&>li_span:last-child]:col-start-2" aria-label="Stand stat ranks">
+        <ul className={rankTable} aria-label="Stand stat ranks">
           <li><B>E</B><span><B>1</B>d6 (1 point)</span><span>Depressingly low, could barely crush a soda can.</span></li>
           <li><B>D</B><span><B>2</B>d6 (2 points)</span><span>Okay, could carry a heavy load.</span></li>
           <li><B>C</B><span><B>3</B>d6 (3 points)</span><span>Average, able to do grave harm in the right scenario.</span></li>
@@ -361,23 +367,18 @@ export default function CharacterCreation() {
         <img
           src="/character_creation/range_learning_ranks.webp"
           alt="A stand stat radar chart marked with power, speed, range, durability, precision, and potential"
-          className="mx-auto mb-4 block w-40 border-3 border-black md:float-right md:mx-0 md:mb-2 md:ml-4 md:w-48"
+          className="mx-auto mb-4 block w-40 border-3 border-black lg:float-right lg:mx-0 lg:mb-2 lg:ml-4 lg:w-48"
         />
+        <ul className={`${rankTable} md:max-lg:[&>li]:grid-cols-[4.75rem_1fr]! md:max-lg:[&>li_span:last-child]:col-start-2!`} aria-label="Range and learning ranks">
+          <li><B>E</B><span>1 Rank</span><span>~ 2 Meters or below</span></li>
+          <li><B>D</B><span>2 Ranks</span><span>~ 6M</span></li>
+          <li><B>C</B><span>3 Ranks</span><span>~ 15 M</span></li>
+          <li><B>B</B><span>4 Ranks</span><span>~ 45 M</span></li>
+          <li><B>A</B><span>5 Ranks</span><span>~ 100 M or above</span></li>
+          <li><B>Ø</B><span>0 Ranks</span><span>~ 0 M</span></li>
+          <li><B>∞</B><span>15 Ranks/Infinite Ranks</span><span>~ No Maximum Range Limit</span></li>
+        </ul>
         <p className="mb-0!">
-          <B>E</B>: 1 Rank ~ 2 Meters or below
-          <br />
-          <B>D</B>: 2 Ranks ~ 6M
-          <br />
-          <B>C</B>: 3 Ranks ~ 15 M
-          <br />
-          <B>B</B>: 4 Ranks ~ 45 M
-          <br />
-          <B>A</B>: 5 Ranks ~ 100 M or above
-          <br />
-          <B>Ø</B>: 0 Ranks ~ 0 M
-          <br />
-          <B>∞</B>: 15 Ranks/Infinite Ranks ~ No Maximum Range Limit
-          <br />
           Tiles are 2 meters each. 10 meters = 5 Tiles, while Movement is ~8-12 Tiles.
         </p>
         <div className="clear-both" />
@@ -1005,14 +1006,14 @@ export default function CharacterCreation() {
             Matter <B>above Rank C</B> also requires a specialized <B>Overdrive</B> to be used as a medium.
             Regular Hamon cannot interact with B/A/∞ Ranked materials.
           </p>
-          <ul>
-            <li><B>Ø</B>: Self only</li>
-            <li><B>E</B>: Organic matter <I>(Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</I></li>
-            <li><B>D</B>: Conductive/liquid matter <I>(Carbon, wires, water, gas, McDonald's "meat")</I></li>
-            <li><B>C</B>: Inorganic/solid matter <I>(Stone, glass, steel, paper)</I></li>
-            <li><B>B</B>: Abstract matter <I>(Light, sound, radio waves, plasma, data)</I></li>
-            <li><B>A</B>: Esoteric matter <I>(Dark matter, gravitons, Higgs-Boson, supercooled)</I></li>
-            <li><B>∞</B>: Insulated or anti-organic materials <I>(Rubber, lead, mustard gas, nuclear waste)</I></li>
+          <ul className={rankTableWide} aria-label="Hamon range ranks">
+            <li><B>Ø</B><span>Self only</span></li>
+            <li><B>E</B><span>Organic matter <I>(Corpses, skin, fresh food, oil, herbal medicine, saliva, bacteria)</I></span></li>
+            <li><B>D</B><span>Conductive/liquid matter <I>(Carbon, wires, water, gas, McDonald's "meat")</I></span></li>
+            <li><B>C</B><span>Inorganic/solid matter <I>(Stone, glass, steel, paper)</I></span></li>
+            <li><B>B</B><span>Abstract matter <I>(Light, sound, radio waves, plasma, data)</I></span></li>
+            <li><B>A</B><span>Esoteric matter <I>(Dark matter, gravitons, Higgs-Boson, supercooled)</I></span></li>
+            <li><B>∞</B><span>Insulated or anti-organic materials <I>(Rubber, lead, mustard gas, nuclear waste)</I></span></li>
           </ul>
         </li>
         <li>
@@ -1029,17 +1030,17 @@ export default function CharacterCreation() {
             <B>Respiratory-Spinal</B> <I>(gas exchange & pH)</I>
             <B>Digestive-Renal</B> <I>(food & fluid processing)</I>
             </p>
-          <ul>
-            <li><B>Ø</B>: No special bodily control</li>
-            <li><B>E</B>: Circulatory System only</li>
-            <li><B>D</B>: 1 Optional Systems total</li>
-            <li><B>C</B>: 2 Optional Systems total</li>
-            <li><B>B</B>: 3 Optional Systems total</li>
-            <li><B>A</B>: 4 Optional Systems total</li>
-            <li><B>∞</B>: Every single cell.</li>
+          <ul className={rankTableWide} aria-label="Vampire range ranks">
+            <li><B>Ø</B><span>No special bodily control</span></li>
+            <li><B>E</B><span>Circulatory System only</span></li>
+            <li><B>D</B><span>1 Optional Systems total</span></li>
+            <li><B>C</B><span>2 Optional Systems total</span></li>
+            <li><B>B</B><span>3 Optional Systems total</span></li>
+            <li><B>A</B><span>4 Optional Systems total</span></li>
+            <li><B>∞</B><span>Every single cell.</span></li>
           </ul>
+          <p><B><U>Doubled for Pillar Men</U> (0/2/4/6/8/Infinite)</B></p>
         </li>
-        <B><U>Doubled for Pillar Men</U> (0/2/4/6/8/Infinite)</B>
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Spin</IU></h4>
           <p>
@@ -1052,14 +1053,14 @@ export default function CharacterCreation() {
             <U>High-power low-range</U> Devices may smash like dynamite, but fizzle away on their own.
             <U>Low-power high-range</U> Devices could be a single needle escaping a black hole.
           </p>
-          <ul>
-            <li><B>Ø</B>: Can only be self-maintained in a vacuum.</li>
-            <li><B>E</B>: Benign barriers (normal atmospheric pressure, lunar pull, humidity)</li>
-            <li><B>D</B>: External variables (Loud winds, small impacts, own weight)</li>
-            <li><B>C</B>: Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</li>
-            <li><B>B</B>: Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</li>
-            <li><B>A</B>: Universal barriers (Event horizons, thermodynamics, fundamental forces)</li>
-            <li><B>∞</B>: Metaphysical forces (Space, time, dimensions, fate)</li>
+          <ul className={rankTableWide} aria-label="Spin range ranks">
+            <li><B>Ø</B><span>Can only be self-maintained in a vacuum.</span></li>
+            <li><B>E</B><span>Benign barriers (normal atmospheric pressure, lunar pull, humidity)</span></li>
+            <li><B>D</B><span>External variables (Loud winds, small impacts, own weight)</span></li>
+            <li><B>C</B><span>Environmental barriers (Planet's gravity, deep sea pressure, terminal velocity limits)</span></li>
+            <li><B>B</B><span>Molecular variables (Hardness, chemical bonds, melting point, electromagnetism)</span></li>
+            <li><B>A</B><span>Universal barriers (Event horizons, thermodynamics, fundamental forces)</span></li>
+            <li><B>∞</B><span>Metaphysical forces (Space, time, dimensions, fate)</span></li>
           </ul>
         </li>
         <li>
@@ -1070,14 +1071,14 @@ export default function CharacterCreation() {
             Higher Parasite stats may prove a detriment, as they increase its <I>influence</I>.
             It could also be a boon, covering the User's weak points or adding to their strengths.
           </p>
-          <ul>
-            <li><B>Ø</B>: 0 Points - <I>Germ-like</I></li>
-            <li><B>E</B>: 3 Points - <I>Low animal</I> (Koala)</li>
-            <li><B>D</B>: 6 Points - <I>High animal</I> (Crow)</li>
-            <li><B>C</B>: 9 Points - <I>Human</I> (Dull)</li>
-            <li><B>B</B>: 12 Points - <I>Human</I> (Average)</li>
-            <li><B>A</B>: 15 Points - <I>Human</I> (Bright)</li>
-            <li><B>∞</B>: 21 Points - <I>Higher Being (add Pillar Man first-stat double roll)</I></li>
+          <ul className={rankTable} aria-label="Armed Phenomenon range ranks">
+            <li><B>Ø</B><span>0 Points</span><span><I>Germ-like</I></span></li>
+            <li><B>E</B><span>3 Points</span><span><I>Low animal</I> (Koala)</span></li>
+            <li><B>D</B><span>6 Points</span><span><I>High animal</I> (Crow)</span></li>
+            <li><B>C</B><span>9 Points</span><span><I>Human</I> (Dull)</span></li>
+            <li><B>B</B><span>12 Points</span><span><I>Human</I> (Average)</span></li>
+            <li><B>A</B><span>15 Points</span><span><I>Human</I> (Bright)</span></li>
+            <li><B>∞</B><span>21 Points</span><span><I>Higher Being (add Pillar Man first-stat double roll)</I></span></li>
           </ul>
         </li>
         <li>
@@ -1086,14 +1087,14 @@ export default function CharacterCreation() {
             Determines the <B>sophistication</B> of the Cyborg's mechanical frame.
             This is the <U>point value</U> any given <U>Experimental Upgrade</U> can start at.
           </p>
-          <ul>
-            <li><B>Ø</B>: Hack Job (&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</li>
-            <li><B>E</B>: Junk (-1 Point, actively a detriment to the Cyborg.)</li>
-            <li><B>D</B>: Bootleg (0 Points, has a major trade-off.)</li>
-            <li><B>C</B>: Aftermarket (1 Point, serves a basic function well.)</li>
-            <li><B>B</B>: State-Of-The-Art (2 Points, can do something normal technology can't.)</li>
-            <li><B>A</B>: Black Market (3 Points, top of the line performance or versatility.)</li>
-            <li><B>∞</B>: Bleeding Edge (4 Points. Upgrades can be worth up to 5 Points.)</li>
+          <ul className={rankTable} aria-label="Cyborg range ranks">
+            <li><B>Ø</B><span>Hack Job</span><span>(&lt;-1 Points. Retirement forces a new Upgrade instead of breaking one.)</span></li>
+            <li><B>E</B><span>Junk</span><span>(-1 Point, actively a detriment to the Cyborg.)</span></li>
+            <li><B>D</B><span>Bootleg</span><span>(0 Points, has a major trade-off.)</span></li>
+            <li><B>C</B><span>Aftermarket</span><span>(1 Point, serves a basic function well.)</span></li>
+            <li><B>B</B><span>State-Of-The-Art</span><span>(2 Points, can do something normal technology can't.)</span></li>
+            <li><B>A</B><span>Black Market</span><span>(3 Points, top of the line performance or versatility.)</span></li>
+            <li><B>∞</B><span>Bleeding Edge</span><span>(4 Points. Upgrades can be worth up to 5 Points.)</span></li>
           </ul>
         </li>
       </ul>
