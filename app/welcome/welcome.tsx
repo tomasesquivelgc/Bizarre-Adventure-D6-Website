@@ -16,14 +16,14 @@ export function Welcome() {
       </section>
 
       {/* Main content remains constrained and centered */}
-      <main className="mx-auto flex flex-1 flex-col bg-bg pb-4 md:w-gr-big">
-        <div className="w-full bg-bg-purple px-4 py-5 sm:py-6">
+      <main className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
+        <div className="w-full bg-bg-purple px-4 py-5 sm:py-6 md:px-[9%]">
           <h2 className="w-full text-center text-gr-h1">
             What Is This?
           </h2>
         </div>
 
-        <div className="mx-auto flex w-full flex-col items-center justify-center px-4 md:px-[9%] pt-8">
+        <div className="page-content mx-auto flex w-full flex-col px-4 pt-8 md:px-[9%]">
           <div className="flex w-full flex-col gap-6 leading-[1.7]">
             <p>
               A <span className="italic">Tabletop RPG System</span>, made with the intention of emulating <span className="underline">JoJo&apos;s Bizarre Adventure,</span> a popular Manga and Anime series.
@@ -57,7 +57,7 @@ export function Welcome() {
               The television adaptation can be viewed on Crunchyroll <a href="http://www.crunchyroll.com/jojos-bizarre-adventure" className="underline text-link-blue">here</a>, or pirated on nyaa.si
             </p>
           </div>
-          <h3 className="w-full pt-12 pb-4 text-gr-h2">Needed Materials</h3>
+          <h3 className="w-full text-gr-h2">Needed Materials</h3>
           <div className="flex w-full flex-col gap-6 leading-[1.7]">
             <p>
               A handful of <span className="underline">six-sided dice</span> <span className="font-bold underline">(D6)</span> to roll when needed.

@@ -98,8 +98,47 @@
 @layer base {
   h2 {
     font-family: "SF Fedora", ui-sans-serif, system-ui, sans-serif;
+    text-align: center;
     @apply tracking-tight /*bg-linear-to-b from-jojo-pink via-jojo-rose to-white bg-clip-text text-transparent*/ [-webkit-text-stroke:2px_black];
     color: white;
+  }
+
+  @media (min-width: 48rem) {
+    h2 {
+      text-align: right;
+    }
+  }
+
+  .page-content :is(h1, h2, h3, h4, h5, h6) {
+    @apply pb-2;
+  }
+
+  .page-content :is(h4, h5, h6) {
+    @apply mt-5 pt-1;
+  }
+
+  .page-content h3 {
+    @apply mt-10 scroll-mt-24 border-t border-fg/18 pt-4 md:mt-12;
+  }
+
+  /* Stacked sections already use a gap, so only a later h3 inside the same section needs its own top margin. */
+  .page-content > section h3 {
+    @apply mt-0;
+  }
+
+  .page-content > section h3 ~ h3,
+  .page-content > section h3 ~ * h3 {
+    @apply mt-10 md:mt-12;
+  }
+
+  /* An h3 that opens the page content has no previous section to divide. */
+  .page-content > h3:first-child,
+  .page-content > section:first-child > h3:first-child,
+  .page-content > :first-child > h3:first-child,
+  .page-content > :first-child > :first-child > h3:first-child,
+  .page-content > :first-child > :first-child > :first-child > h3:first-child,
+  .page-content .content-panel h3:first-child {
+    @apply mt-0 border-t-0 pt-0;
   }
 }
 

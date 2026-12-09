@@ -37,11 +37,11 @@ export default function CharacterCreation() {
         ariaLabel="Character creation sections"
         className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:w-45 lg:overflow-y-auto [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
       />
-      <main id="character-content" className="mx-auto md:w-gr-big bg-bg pb-16 leading-[1.7]">
-        <div className="w-full bg-bg-brown px-10">
-          <h2 className="text-gr-h1 text-right">Character Creation</h2>
+      <main id="character-content" className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
+        <div className="w-full bg-bg-brown px-4 py-5 sm:py-6 md:px-[9%]">
+          <h2 className="text-gr-h1">Character Creation</h2>
         </div>
-      <div className="mx-auto max-w-7xl px-10">
+      <div className="page-content mx-auto flex w-full flex-col px-4 pt-8 leading-[1.7] md:px-[9%]">
         <div className="min-w-0 [&_p]:mb-5 [&_p]:whitespace-pre-line [&_li]:whitespace-pre-line [&_ul]:mb-6 [&_ul]:grid [&_ul]:gap-3 [&_ul]:pl-5 [&_li::marker]:text-brand [&_ul_ul]:mt-3">
       <p>
         <U>Stats</U> determine the dice pool for their uses, and are different for Users and Stands.
@@ -998,7 +998,7 @@ export default function CharacterCreation() {
         </ul>
       </p>
       <h3 id="alternative-source-range-stats" className="mt-12 scroll-mt-4 border-t border-fg/18 pt-4 text-gr-h2 font-medium max-md:mt-10 underline text-center">Alternative Source Range Stats</h3>
-      <ul>
+      <ul className="pl-0!">
         <li>
           <h4 className="mt-5 scroll-mt-24 font-normal text-xl text-center"><IU>Hamon</IU></h4>
           <p>Range sets the <B>limits</B> of the Hamon Warrior's <U>conduction</U>.
