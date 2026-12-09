@@ -8,11 +8,11 @@ export function meta({}: Route.MetaArgs) {
 export default function MechanicExamples() {
   return (
     <main className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
-      <div className="w-full bg-bg-brown px-4 py-5 sm:px-10 sm:py-6">
-        <h2 className="w-full text-right text-gr-h1">Mechanic Examples</h2>
+      <div className="w-full bg-bg-brown px-4 py-5 sm:py-6 md:px-[9%]">
+        <h2 className="w-full text-gr-h1">Mechanic Examples</h2>
       </div>
 
-      <div className="mx-auto flex w-full flex-col gap-8 px-4 pt-8 leading-[1.7] sm:px-10">
+      <div className="page-content mx-auto flex w-full flex-col gap-10 px-4 pt-8 leading-[1.7] md:px-[9%]">
         <section className="flex w-full flex-col gap-1 italic">
           <p>
             <BU>Action</BU> - Throw sand into the enemy&apos;s eyes, then punch the

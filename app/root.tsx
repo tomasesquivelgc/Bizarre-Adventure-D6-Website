@@ -75,14 +75,16 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
   }
 
   return (
-    <main className="mx-auto w-full max-w-7xl bg-bg p-4 pt-16">
+    <main className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
+      <div className="page-content mx-auto w-full px-4 pt-8 md:px-[9%]">
       <h1>{message}</h1>
       <p>{details}</p>
       {stack && (
-        <pre className="w-full p-4 overflow-x-auto">
+        <pre className="w-full overflow-x-auto">
           <code>{stack}</code>
         </pre>
       )}
+      </div>
     </main>
   );
 }

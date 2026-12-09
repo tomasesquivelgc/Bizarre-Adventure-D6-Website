@@ -16,14 +16,14 @@ export function Welcome() {
       </section>
 
       {/* Main content remains constrained and centered */}
-      <main className="mx-auto flex flex-1 flex-col bg-bg pb-4 md:w-gr-big">
-        <div className="w-full bg-bg-purple px-4 py-5 sm:py-6">
+      <main className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
+        <div className="w-full bg-bg-purple px-4 py-5 sm:py-6 md:px-[9%]">
           <h2 className="w-full text-center text-gr-h1">
             What Is This?
           </h2>
         </div>
 
-        <div className="mx-auto flex w-full flex-col items-center justify-center px-4 md:px-[9%] pt-8">
+        <div className="page-content mx-auto flex w-full flex-col px-4 pt-8 md:px-[9%]">
           <div className="flex w-full flex-col gap-6 leading-[1.7]">
             <p>
               A <span className="italic">Tabletop RPG System</span>, made with the intention of emulating <span className="underline">JoJo&apos;s Bizarre Adventure,</span> a popular Manga and Anime series.
@@ -52,25 +52,25 @@ export function Welcome() {
               Certain non-Stand Users may be able to see or hurt Stands, by Narrator decision.
             </p>
             <p>
-              For the detailed rules on Stands, <a href="https://mangadex.org/chapter/24555/2" className="underline text-link-blue">read this chapter</a>.
+              For the detailed rules on Stands, <a href="https://mangadex.org/chapter/24555/2" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">read this chapter</a>.
               Text is read from right to left, as opposed to a typical book&apos;s left to right.
-              The television adaptation can be viewed on Crunchyroll <a href="http://www.crunchyroll.com/jojos-bizarre-adventure" className="underline text-link-blue">here</a>, or pirated on nyaa.si
+              The television adaptation can be viewed on Crunchyroll <a href="http://www.crunchyroll.com/jojos-bizarre-adventure" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>, or pirated on nyaa.si
             </p>
           </div>
-          <h3 className="w-full pt-12 pb-4 text-gr-h2">Needed Materials</h3>
+          <h3 className="w-full text-gr-h2">Needed Materials</h3>
           <div className="flex w-full flex-col gap-6 leading-[1.7]">
             <p>
               A handful of <span className="underline">six-sided dice</span> <span className="font-bold underline">(D6)</span> to roll when needed.
               <br />
               A <span className="underline">pencil + paper</span> to write down stats and make maps.
               <br />
-              Alternatively, a paid account on <a href="https://roll20.net/" className="underline text-link-blue">Roll20</a> or <a href="https://foundryvtt.com/" className="underline text-link-blue">Foundry VTT</a> for online play.
+              Alternatively, a paid account on <a href="https://roll20.net/" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Roll20</a> or <a href="https://foundryvtt.com/" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Foundry VTT</a> for online play.
             </p>
             <p>
-              BAD6 <a href="https://discordapp.com/invite/2QVASDt" className="underline text-link-blue">Discord</a> now operational.
+              BAD6 <a href="https://discordapp.com/invite/2QVASDt" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">Discord</a> now operational.
               <br />
-              Changelog <a href="https://docs.google.com/document/d/17T32edqs6SqHV7KYUpTuskYgDnnvjfjzvmJ_PGfKvUQ/view" className="underline text-link-blue">here</a>,
-              and v.0.75b can be found <a href="https://docs.google.com/document/d/1SfNOul18JrU_dAcTkiIVmvdY3tsSowobP-KP9EiIers/view" className="underline text-link-blue">here</a>.
+              Changelog <a href="https://docs.google.com/document/d/17T32edqs6SqHV7KYUpTuskYgDnnvjfjzvmJ_PGfKvUQ/view" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>,
+              and v.0.75b can be found <a href="https://docs.google.com/document/d/1SfNOul18JrU_dAcTkiIVmvdY3tsSowobP-KP9EiIers/view" className="underline text-link-blue" target="_blank" rel="noopener noreferrer">here</a>.
               <br />
               Roll20 & Foundry content can be found in Additional Links.
             </p>

@@ -34,11 +34,11 @@ export default function Mechanics() {
         className="z-40 mx-auto mb-4 w-[calc(100%-2rem)] rounded-xl border border-fg/14 bg-bg-lt/72 p-4 md:w-gr-big lg:fixed lg:top-24 lg:left-[max(0.5rem,calc(19.1%-12.25rem))] lg:mb-0 lg:w-[11.25rem] [&_a]:rounded-md [&_a]:px-2 [&_a]:py-1.5 [&_a]:text-sm [&_a]:text-fg [&_a]:no-underline [&_a:hover]:bg-bg-hl [&_a:focus-visible]:bg-bg-hl [&_a:focus-visible]:outline-none [&_nav]:grid [&_nav]:gap-0.5 max-lg:[&_nav]:grid-cols-2"
       />
       <main className="mx-auto flex w-full flex-1 flex-col bg-bg pb-8 md:w-gr-big">
-        <div className="w-full bg-bg-green md:px-[9%] py-5 sm:px-10 sm:py-6">
-          <h2 className="w-full text-right text-gr-h1">Mechanics</h2>
+        <div className="w-full bg-bg-green px-4 py-5 sm:py-6 md:px-[9%]">
+          <h2 className="w-full text-gr-h1">Mechanics</h2>
         </div>
 
-        <div className="mx-auto px-4 flex w-full flex-col gap-10 md:px-[9%] pt-8 leading-[1.7]">
+        <div className="page-content mx-auto flex w-full flex-col gap-10 px-4 pt-8 leading-[1.7] md:px-[9%]">
           <section className="flex w-full flex-col gap-4">
             <h3 id="rolling" className={sectionHeading}>
               Rolling
@@ -120,7 +120,7 @@ export default function Mechanics() {
               className="mx-auto mt-6 block w-full max-w-lg border-4 border-red-900 xl:hidden"
             />
 
-            <div className="mt-8 space-y-4">
+            <div className="flex flex-col gap-4">
               <h3 id="actions" className={`${sectionHeading} text-center`}>
                 Actions
               </h3>
